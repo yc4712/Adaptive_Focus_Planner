@@ -16,7 +16,7 @@ def run_all_planners(user_id: str, task_type: str, time_of_day: str, energy: int
         energy=energy,
         last_outcome=last_outcome,
         memory_path=MEMORY_PATH,
-        heuristics_path=HEURISTICS_PATH,
+        heuristics_path=HEURISTICS_PATH, 
     )
 
     return (
