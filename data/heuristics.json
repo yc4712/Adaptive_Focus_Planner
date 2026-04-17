@@ -1,0 +1,22 @@
+[
+  {
+    "tags": ["coding", "morning", "high_energy"],
+    "text": "Deep work tasks usually benefit from longer uninterrupted morning blocks."
+  },
+  {
+    "tags": ["reading", "low_energy"],
+    "text": "Lower-energy reading sessions are often more sustainable in shorter blocks."
+  },
+  {
+    "tags": ["admin", "afternoon"],
+    "text": "Administrative work is often best grouped into shorter low-friction sessions."
+  },
+  {
+    "tags": ["writing", "high_energy"],
+    "text": "Writing quality often improves when users start with a medium-long focused block."
+  },
+  {
+    "tags": ["low_energy"],
+    "text": "When energy is low, shorten focus blocks and keep breaks consistent."
+  }
+]

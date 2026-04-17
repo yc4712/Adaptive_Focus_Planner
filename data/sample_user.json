@@ -1,0 +1,12 @@
+{
+  "u1": {
+    "coding_morning": 45,
+    "writing_evening": 30,
+    "reading_afternoon": 25
+  },
+  "u2": {
+    "coding_morning": 50,
+    "reading_evening": 20,
+    "admin_afternoon": 15
+  }
+}
