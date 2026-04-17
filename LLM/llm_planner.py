@@ -179,7 +179,6 @@ def _generate_structured_plan(
     parsed = message.content
     if isinstance(parsed, str):
         # In some SDK setups, content may still arrive as text.
-        # If that happens for you, switch this to json.loads(parsed).
         raise ValueError(
             "Expected structured JSON output, but got plain text content. "
             "Check your SDK version and response handling."
