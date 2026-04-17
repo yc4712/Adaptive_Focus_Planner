@@ -4,19 +4,57 @@ from planner import fixed_pomodoro, fixed_long_focus, rule_based_planner, adapti
 from planner.block_generator import format_plan
 from config import MEMORY_PATH, HEURISTICS_PATH
 
+from llm.generic_llm_planner import generate_generic_llm_plan
+from llm.personalized_llm_planner import generate_personalized_llm_plan
+from planner.adaptive_planner import load_json, get_memory_focus, retrieve_heuristics
+
+
+def safe_llm_call(fn, *args, **kwargs):
+    try:
+        plan, rationale = fn(*args, **kwargs)
+        return format_plan(plan), rationale
+    except Exception as e:
+        return f"LLM planner error: {str(e)}", f"LLM planner error: {str(e)}"
+
 
 def run_all_planners(user_id: str, task_type: str, time_of_day: str, energy: int, last_outcome: str):
     plan_fixed_25 = fixed_pomodoro(task_type)
     plan_fixed_50 = fixed_long_focus(task_type)
     plan_rule_based = rule_based_planner(task_type, time_of_day, energy, last_outcome)
-    plan_adaptive, rationale = adaptive_planner(
+
+    plan_adaptive, adaptive_rationale = adaptive_planner(
         user_id=user_id,
         task_type=task_type,
         time_of_day=time_of_day,
         energy=energy,
         last_outcome=last_outcome,
         memory_path=MEMORY_PATH,
-        heuristics_path=HEURISTICS_PATH, 
+        heuristics_path=HEURISTICS_PATH,
+    )
+
+    memory = load_json(MEMORY_PATH, {})
+    heuristics = load_json(HEURISTICS_PATH, [])
+    memory_focus = get_memory_focus(memory, user_id, task_type, time_of_day)
+    matched_heuristics = retrieve_heuristics(heuristics, task_type, energy, time_of_day)
+
+    generic_llm_output, generic_llm_rationale = safe_llm_call(
+        generate_generic_llm_plan,
+        user_id=user_id,
+        task_type=task_type,
+        time_of_day=time_of_day,
+        energy=energy,
+        last_outcome=last_outcome,
+    )
+
+    personalized_llm_output, personalized_llm_rationale = safe_llm_call(
+        generate_personalized_llm_plan,
+        user_id=user_id,
+        task_type=task_type,
+        time_of_day=time_of_day,
+        energy=energy,
+        last_outcome=last_outcome,
+        memory_focus=memory_focus,
+        retrieved_heuristics=matched_heuristics,
     )
 
     return (
@@ -24,14 +62,19 @@ def run_all_planners(user_id: str, task_type: str, time_of_day: str, energy: int
         format_plan(plan_fixed_50),
         format_plan(plan_rule_based),
         format_plan(plan_adaptive),
-        rationale,
+        adaptive_rationale,
+        generic_llm_output,
+        generic_llm_rationale,
+        personalized_llm_output,
+        personalized_llm_rationale,
     )
 
 
 with gr.Blocks() as demo:
     gr.Markdown("# Adaptive Focus Planner")
     gr.Markdown(
-        "Compare fixed baselines, a rule-based planner, and a personalized adaptive planner."
+        "Compare fixed baselines, rule-based planning, hard-coded personalized planning, "
+        "a generic LLM baseline, and a personalized LLM planner."
     )
 
     with gr.Row():
@@ -71,8 +114,15 @@ with gr.Blocks() as demo:
     fixed_25_output = gr.Textbox(label="Baseline A: Fixed 25/5", lines=6)
     fixed_50_output = gr.Textbox(label="Baseline B: Fixed 50/10", lines=6)
     rule_based_output = gr.Textbox(label="Baseline C: Rule-Based Adaptive", lines=6)
-    adaptive_output = gr.Textbox(label="Personalized Adaptive Planner", lines=6)
-    rationale_output = gr.Textbox(label="Rationale", lines=8)
+
+    adaptive_output = gr.Textbox(label="Hard-Coded Personalized Planner", lines=6)
+    adaptive_rationale_output = gr.Textbox(label="Hard-Coded Planner Rationale", lines=6)
+
+    generic_llm_output = gr.Textbox(label="Baseline D: Generic LLM Planner", lines=6)
+    generic_llm_rationale_output = gr.Textbox(label="Generic LLM Rationale", lines=6)
+
+    personalized_llm_output = gr.Textbox(label="Personalized LLM Planner", lines=6)
+    personalized_llm_rationale_output = gr.Textbox(label="Personalized LLM Rationale", lines=6)
 
     run_button.click(
         fn=run_all_planners,
@@ -82,7 +132,11 @@ with gr.Blocks() as demo:
             fixed_50_output,
             rule_based_output,
             adaptive_output,
-            rationale_output,
+            adaptive_rationale_output,
+            generic_llm_output,
+            generic_llm_rationale_output,
+            personalized_llm_output,
+            personalized_llm_rationale_output,
         ],
     )
 
