@@ -1,6 +1,5 @@
 from typing import Any, Dict, List, Tuple
 
-
 PLAN_SCHEMA: Dict[str, Any] = {
     "name": "focus_plan_response",
     "strict": True,
@@ -79,7 +78,8 @@ def validate_plan_response(
     first_task = normalized[0]["task"].strip().lower()
     if first_task != primary_task.lower():
         raise ValueError(
-            f"First block task '{normalized[0]['task']}' did not match primary task '{primary_task}'."
+            f"First block task '{normalized[0]['task']}'"
+            "did not match primary task '{primary_task}'."
         )
 
     return normalized, rationale

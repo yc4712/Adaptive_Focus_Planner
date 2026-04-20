@@ -24,12 +24,14 @@ def build_adaptive_rationale(
 ) -> str:
     parts = [
         f"Task type is '{task_type}', time of day is '{time_of_day}', and energy is {energy}/5.",
-        f"Last session outcome was '{last_outcome}', so the planner adjusted block intensity accordingly.",
+        f"Last session outcome was '{last_outcome}', "
+        "so the planner adjusted block intensity accordingly.",
     ]
 
     if memory_focus is not None:
         parts.append(
-            f"Personal memory found a preferred {task_type} focus length of {memory_focus} minutes for this time of day."
+            f"Personal memory found a preferred {task_type} focus length of "
+            f"{memory_focus} minutes for this time of day."
         )
     else:
         parts.append("No matching personal memory was found, so default adaptive rules were used.")
