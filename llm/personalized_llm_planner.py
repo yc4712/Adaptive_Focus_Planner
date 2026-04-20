@@ -45,7 +45,10 @@ def build_user_prompt(
         memory_focus=memory_focus,
     )
 
-    heuristics_text = "\n".join(f"- {h}" for h in retrieved_heuristics) if retrieved_heuristics else "- None"
+    if retrieved_heuristics:
+        heuristics_text = "\n".join(f"- {h}" for h in retrieved_heuristics)  
+    else:
+        heuristics_text = "- None"
 
     return f"""
 Create the next 3 focus/break blocks for this user.

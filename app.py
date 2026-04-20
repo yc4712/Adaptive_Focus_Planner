@@ -1,12 +1,11 @@
 import gradio as gr
 
-from planner import fixed_pomodoro, fixed_long_focus, rule_based_planner, adaptive_planner
-from planner.block_generator import format_plan
-from config import MEMORY_PATH, HEURISTICS_PATH
-
+from config import HEURISTICS_PATH, MEMORY_PATH
 from llm.generic_llm_planner import generate_generic_llm_plan
 from llm.personalized_llm_planner import generate_personalized_llm_plan
-from planner.adaptive_planner import load_json, get_memory_focus, retrieve_heuristics
+from planner import adaptive_planner, fixed_long_focus, fixed_pomodoro, rule_based_planner
+from planner.adaptive_planner import get_memory_focus, load_json, retrieve_heuristics
+from planner.block_generator import format_plan
 
 
 def safe_llm_call(fn, *args, **kwargs):
@@ -17,7 +16,13 @@ def safe_llm_call(fn, *args, **kwargs):
         return f"LLM planner error: {str(e)}", f"LLM planner error: {str(e)}"
 
 
-def run_all_planners(user_id: str, task_type: str, time_of_day: str, energy: int, last_outcome: str):
+def run_all_planners(
+        user_id: str, 
+        task_type: str, 
+        time_of_day: str, 
+        energy: int, 
+        last_outcome: str
+    ):
     plan_fixed_25 = fixed_pomodoro(task_type)
     plan_fixed_50 = fixed_long_focus(task_type)
     plan_rule_based = rule_based_planner(task_type, time_of_day, energy, last_outcome)

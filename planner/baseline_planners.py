@@ -1,4 +1,5 @@
-from typing import List, Dict
+from typing import Dict, List
+
 from .block_generator import generate_three_block_plan
 
 

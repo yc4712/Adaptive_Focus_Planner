@@ -1,4 +1,4 @@
-from typing import List, Dict
+from typing import Dict, List
 
 
 def make_block(focus: int, break_minutes: int, task: str) -> Dict:
