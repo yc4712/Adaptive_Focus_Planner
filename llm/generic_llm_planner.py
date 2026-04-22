@@ -4,6 +4,7 @@ import json
 from typing import Any, Dict, List, Tuple
 
 from planner.baseline_planners import rule_based_planner
+
 from .client import get_openai_client
 from .schemas import PLAN_SCHEMA, validate_plan_response
 
@@ -79,11 +80,22 @@ def generate_generic_llm_plan(
     try:
         client = get_openai_client()
         response = client.chat.completions.create(model=model, 
-                                                  messages=[{'role': 'system', 'content': build_system_prompt()}, 
-                                                            {'role': 'user', 'content': build_user_prompt(user_id, task_type, time_of_day, energy, last_outcome)}], 
-                                                            response_format={'type': 'json_schema', 'json_schema': PLAN_SCHEMA}, temperature=0.2)
+                                                  messages=[{'role': 'system', 
+                                                             'content': build_system_prompt()}, 
+                                                            {'role': 'user', 
+                                                             'content': 
+                                                             build_user_prompt(user_id, 
+                                                                                task_type, 
+                                                                                time_of_day, 
+                                                                                energy, 
+                                                                                last_outcome)}], 
+                                                            response_format={'type': 'json_schema', 
+                                                                             'json_schema': 
+                                                                             PLAN_SCHEMA}, 
+                                                                             temperature=0.2)
         data = _extract_structured_data(response)
         return validate_plan_response(data, task_type)
     except Exception:
         return rule_based_planner(task_type, time_of_day, energy, last_outcome), 
-    'Fallback generic planner used rule-based scheduling because the LLM client or API response was unavailable.'
+    'Fallback generic planner used rule-based scheduling '
+    'because the LLM client or API response was unavailable.'
