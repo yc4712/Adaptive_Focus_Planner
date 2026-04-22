@@ -1,6 +1,10 @@
+from __future__ import annotations
+
 import json
 from typing import Any, Dict, List, Optional, Tuple
 
+from config import HEURISTICS_PATH, MEMORY_PATH
+from planner.adaptive_planner import adaptive_planner
 from .client import get_openai_client
 from .schemas import PLAN_SCHEMA, validate_plan_response
 
@@ -111,31 +115,48 @@ def generate_personalized_llm_plan(
     retrieved_heuristics: List[str],
     model: str = "gpt-4.1-mini",
 ) -> Tuple[List[Dict[str, Any]], str]:
-    client = get_openai_client()
+    try:
+        client = get_openai_client()
 
-    response = client.chat.completions.create(
-        model=model,
-        messages=[
-            {"role": "system", "content": build_system_prompt()},
-            {
-                "role": "user",
-                "content": build_user_prompt(
-                    user_id=user_id,
-                    task_type=task_type,
-                    time_of_day=time_of_day,
-                    energy=energy,
-                    last_outcome=last_outcome,
-                    memory_focus=memory_focus,
-                    retrieved_heuristics=retrieved_heuristics,
-                ),
+        response = client.chat.completions.create(
+            model=model,
+            messages=[
+                {"role": "system", "content": build_system_prompt()},
+                {
+                    "role": "user",
+                    "content": build_user_prompt(
+                        user_id=user_id,
+                        task_type=task_type,
+                        time_of_day=time_of_day,
+                        energy=energy,
+                        last_outcome=last_outcome,
+                        memory_focus=memory_focus,
+                        retrieved_heuristics=retrieved_heuristics,
+                    ),
+                },
+            ],
+            response_format={
+                "type": "json_schema",
+                "json_schema": PLAN_SCHEMA,
             },
-        ],
-        response_format={
-            "type": "json_schema",
-            "json_schema": PLAN_SCHEMA,
-        },
-        temperature=0.2,
-    )
+            temperature=0.2,
+        )
 
-    data = _extract_structured_data(response)
-    return validate_plan_response(data, task_type)
+        data = _extract_structured_data(response)
+        return validate_plan_response(data, task_type)
+    except Exception:
+        plan, rationale = adaptive_planner(
+            user_id,
+            task_type,
+            time_of_day,
+            energy,
+            last_outcome,
+            MEMORY_PATH,
+            HEURISTICS_PATH,
+        )
+        return (
+            plan,
+            rationale
+            + "\nLLM fallback: used the deterministic personalized planner "
+            "because the LLM client or API response was unavailable.",
+        )
