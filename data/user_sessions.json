@@ -1,0 +1,29 @@
+[
+  {
+    "user_id": "u1",
+    "task_type": "coding",
+    "time_of_day": "morning",
+    "recommended_focus": 45,
+    "actual_sustainable_focus": 50,
+    "outcome": "completed",
+    "notes": "Good momentum before checking messages."
+  },
+  {
+    "user_id": "u1",
+    "task_type": "reading",
+    "time_of_day": "afternoon",
+    "recommended_focus": 30,
+    "actual_sustainable_focus": 22,
+    "outcome": "interrupted",
+    "notes": "Lost focus after lunch."
+  },
+  {
+    "user_id": "u2",
+    "task_type": "admin",
+    "time_of_day": "afternoon",
+    "recommended_focus": 20,
+    "actual_sustainable_focus": 18,
+    "outcome": "completed",
+    "notes": "Short admin blocks worked well."
+  }
+]
