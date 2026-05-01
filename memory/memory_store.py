@@ -3,7 +3,6 @@ from __future__ import annotations
 from pathlib import Path
 from typing import Any
 
-from config import MEMORY_EMBEDDINGS_PATH
 from retrieval.embed_index import rank_by_similarity
 from utils.io import load_json
 
@@ -99,10 +98,12 @@ def build_memory_items(
 
     return items
 
+
 def format_memory_for_prompt(memory_items: list[dict[str, Any]]) -> str:
     if not memory_items:
-        return 'No relevant memory found.'
-    return ' '.join(f"- {item['text']}" for item in memory_items)
+        return "No relevant memory found."
+    return " ".join(f"- {item['text']}" for item in memory_items)
+
 
 def retrieve_memory(
     memory_path: Path,
@@ -133,5 +134,4 @@ def retrieve_memory(
         query_text=query,
         candidate_items=memory_items,
         top_k=top_k,
-        cache_path=MEMORY_EMBEDDINGS_PATH
     )
