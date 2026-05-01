@@ -15,7 +15,19 @@ def load_json(path: Path, default: Any) -> Any:
         return default
 
 
-def save_json(path: Path, data: Any) -> None:
+def save_json(
+    path: Path,
+    data: Any,
+    *,
+    indent: int = 2,
+    ensure_ascii: bool = False,
+) -> None:
+    """
+    Write `data` to `path` as JSON.
+
+    Defaults to ensure_ascii=False so non-ASCII characters in academic text
+    (curly quotes, em dashes, etc.) survive a round-trip readably.
+    """
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", encoding="utf-8") as file:
-        json.dump(data, file, indent=2)
+        json.dump(data, file, indent=indent, ensure_ascii=ensure_ascii)
