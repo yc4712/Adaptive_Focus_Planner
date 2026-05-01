@@ -1,0 +1,1426 @@
+Journal of Vocational Behavior 137 (2022) 103747
+Available online 11 June 2022
+0001-8791/© 2022 Elsevier Inc. All rights reserved.
+A systematic review of at-work recovery and a framework for 
+future research 
+Phoenix H.H. Chan
+*
+, Joshua Howard , Nathan Eva , Herman H.M. Tse 
+Monash University, Building N, Caulfield Campus, 900 Dandenong Road, Caulfield East, VIC 3145, Australia   
+ARTICLE INFO  
+Keywords: 
+Recovery 
+At-work recovery 
+Work breaks 
+Wellbeing 
+Systematic review 
+ABSTRACT  
+Over the last 20 years, the importance of work recovery has been well-documented in the 
+organizational behavior field, with accumulated findings demonstrating the significant implica -
+tions of recovery for employee work attitudes, behaviors, and wellbeing. However, this line of 
+research has primarily focused on investigating the implications of recovery outside of work 
+hours, overlooking the need for recovery at-work to maintain energy for daily work demands. To 
+advance the overall work recovery research, it is timely to conduct a systematic review of at-work 
+recovery research. The goal of the systematic review is to address several emerging issues that 
+have hampered the development, both practical and theoretical, of at-work recovery by (1) 
+clarifying how at-work recovery fits within the broader recovery field, (2) organizing and aligning 
+the inconsistent terminology and constructs used within at-work recovery, (3) detailing the 
+nomological network of constructs surrounding at-work recovery, and (4) presenting a novel 
+framework to guide future research. In doing so, we bring together the organizational behavior 
+and ergonomics disciplines in this comprehensive review of recovery at work.   
+1. Introduction 
+Recovery from work has become an increasingly important topic of interest over the last two decades for vocational and organi -
+zational behavior (OB) scholars (e.g., Bennett, Bakker, & Field, 2018 ) and practitioners alike ( World Health Organization, 2019 ). 
+Meta-analytic (e.g., Bennett et al., 2018 ; Steed, Swider, Keem, & Liu, 2021 ) and systematic reviews (e.g., Sonnentag, 2018 ; Sonnentag, 
+Venz, & Casper, 2017 ) have shown that recovery plays a vital role in mitigating the negative outcomes such as work stress and fatigue, 
+and improving psychological wellbeing and general health. However, the recovery studies have largely focused on the nature, 
+characteristics, and implications of leisure time recovery contexts (i.e., away from work). By focusing exclusively on leisure time 
+recovery, previous studies have limited the scope of their investigations and have overlooked how recovery occurs during work hours 
+and within the work context ( de Bloom, Kinnunen, & Korpela, 2014 ; Rhee & Kim, 2016 ; Trougakos & Hideg, 2009 ). Given increasing 
+work complexity, rapidly changing work roles, and continuous advancement in work technology, employees are spending more time 
+working than ever ( Kim, Cho, & Park, 2022 ; Trougakos & Hideg, 2009 ). Therefore, recovery during work hours has become a practical 
+imperative for both organizations and employees. This article presents a systematic literature review that clarifies different concep -
+tualizations of at-work recovery, aligns relevant theories and research methods with measurements, presents a nomological network of 
+relevant constructs, and proposes an agenda for future research. 
+* Corresponding author. 
+E-mail addresses: phoenix.chan@monash.edu (P.H.H. Chan), josh.howard@monash.edu (J. Howard), nathan.eva@monash.edu (N. Eva), 
+herman.tse@monash.edu (H.H.M. Tse).  
+Contents lists available at ScienceDirect 
+Journal of Vocational Behavior 
+journal homepag e: www.el sevier.com/loc ate/jvb 
+https://doi.org/10.1016/j.jvb.2022.103747 
+Received 6 August 2021; Received in revised form 8 May 2022; Accepted 8 June 2022
+
+Journal of Vocational Behavior 137 (2022) 103747
+2
+The recovery process (whether at work or during leisure time) is an “ unwinding and restoration processes during which a person's 
+strain level that has increased as a reaction to a stressor or any other demand returns to its prestressor level ” ( Sonnentag et al., 2017 , p. 
+366). In that way, work recovery is an undoing process that removes or mitigates employees' negative load reactions when they face 
+various job demands ( Kim, Park, & Niu, 2017 ; Meijman & Mulder, 1998 ; Sonnentag & Fritz, 2015 ). By engaging in a recovery process, 
+employees can recover their energy and subsequently function at full capacity (i.e., pre-stressor levels; Bosch, Sonnentag, & Pinck, 
+2018 ). Energy here is synonymous with the concept of energetic activation put forward by Quinn, Spreitzer, and Lam (2012) , which 
+implies that the recovery process can occur during daily work hours within the workplace setting and does not necessarily need to 
+occur outside of a physical work environment ( de Bloom, Kinnunen, & Korpela, 2015 ; van den Berg & Roosen, 2018 ). Therefore, the 
+recovery literature can be divided into two main streams ( Geurts & Sonnentag, 2006 ; Steed et al., 2021 ); namely, 1) off-work recovery , 
+which is the recovery that happens outside of work hours, outside employees' workplace environment, and when job demands are not 
+present (e.g., leisure time, evenings, weekends, vacations), and 2) at-work recovery , which is the recovery that occurs during daily work 
+hours, within the vicinity of the employees' workplace, and/or when not distanced from job demands (e.g., lunch, coffee, and 
+voluntary breaks). 
+We argue that it is timely and important to systematically review the emerging at-work recovery research for three main reasons. 
+First, as noted, the distinction between at-work recovery and the broader recovery literature is oftentimes unclear (e.g., Bosch et al., 
+2018 ; Demerouti, Bakker, Sonnentag, & Fullagar, 2012 ), with many viewing at-work recovery as entirely distinct, while others who 
+examine at-work recovery borrow concepts and theoretical support from non-work recovery studies. Hence, this review aims to 
+examine how at-work recovery fits into the broader recovery literature. Second, when examining at-work recovery specifically, 
+progress has been hindered by inconsistent definitions and terminology used in the literature. Breaks and break activities are two 
+central concepts studied in the at-work recovery literature but have had inconsistent characterization and operationalization across 
+studies. Given the maturing nature of the recovery field, a more standardized and methodical approach to the study of recovery- 
+inducing workplace breaks is needed. Thus, we present a conceptual framework to depict the at-work recovery process. Third, the 
+research on at-work recovery has been conducted across several disciplines, including OB and ergonomics, with little integration. Each 
+discipline views at-work recovery through different theoretical frameworks and methodological approaches and each examines 
+different outcome variables and mechanisms. Our review covers both fields and seeks to integrate findings and approaches to develop a 
+model of recovery that emphasizes the strengths of both fields. 
+Therefore, this review article is set out in the following way. First, we outline the literature search procedures. Second, we clarify 
+definitions and concepts in the literature to better align at-work recovery with the broader recovery literature. This includes high -
+lighting different recovery experiences and discussing how employees achieve recovery at work. Third, we review the existing 
+nomological network, the methodological approaches used, and the theoretical underpinnings of the at-work recovery literature. 
+Finally, based on the reviewed literature, we provide a reconceptualization of the recovery process and provide directions for future 
+research based on this framework. 
+2. Literature search procedures 
+To be included in this systematic review, each article must have examined at-work recovery as the primary variable or a subject 
+topic. Following Short's (2009) suggestions on best practices for conducting a systematic literature review, we searched for the articles 
+using six major databases that index OB and ergonomics research (i.e., EBSCOhost, Emerald, Google Scholar, ProQuest, Scopus, and 
+Web of Science). The keywords used for our search included “ work ” and “ recover* ” / “ break* ” ; “ microbreak* ” ; and “ micro break* ” and 
+the time span set was 2001 to 2021 inclusive. The year 2001 was an appropriate year to commence our review as Sonnentag's (2001) 
+seminal article on recovery was published that year. To identify further articles, we undertook a backward and forward citation search 
+of the articles identified. This included examining the reference lists of the identified articles and using the Google Scholar ‘cited by ’ 
+function to identify additional articles referenced in the identified articles. In total, we identified 93 scholarly refereed publications for 
+this review article. The sample consisted of 87 quantitative, two qualitative, and four conceptual/theoretical articles. All four con -
+ceptual/theoretical articles were presented within the OB setting. Among the 89 empirical articles, 42 articles were in the field of OB, 
+while 45 quantitative and two qualitative articles were from ergonomics. The empirical studies relied on predominantly Western 
+samples ( N = 75) collected primarily in Europe ( N = 40), North America ( N = 29), and Australia ( N = 7), with fewer samples orig -
+inating from Asian countries ( N = 12) – primarily in China ( N = 4), South Korea ( N = 3), and Japan ( N = 2). The remaining two articles 
+were multi-country data samples. Table S1 in the supplementary materials shows that scholarly interest in at-work recovery spans a 
+wide array of journals, demonstrating the multidisciplinary nature of the topic. 
+3. Conceptual clarification of at-work recovery 
+This section draws broadly on the work recovery literature to highlight the wealth of different recovery-related concepts and 
+identify what specifically distinguishes at-work recovery from related concepts. We begin by examining the context where recovery 
+occurs (i.e., outside or within the workplace). After clarifying the overlap and distinctions between at-work and off-work contexts and 
+definitions, we examine psychological recovery experiences as the mechanisms that enable the recovery process. Finally, we critique the 
+terminology and conceptual approaches (i.e., breaks and energy management strategies ) used within the at-work recovery literature. 
+P.H.H. Chan et al.
+
+Journal of Vocational Behavior 137 (2022) 103747
+3
+3.1. Context 
+At-work and off-work recovery are distinctive yet complementary to each other (de Bloom et al., 2015), as each have differing 
+impacts on employees' outcomes (Demerouti et al., 2012). However, the distinction between at-work and off-work is not always clear 
+in the literature, and the relationships between the two contexts are often not specified or adequately studied (de Bloom et al., 2014; 
+Schulz, de Bloom, & Kinnunen, 2017; Sonnentag et al., 2017). This is problematic as the boundary between at-work and off-work 
+contexts has become increasingly blurred in knowledge-based economies (Basile & Beauregard, 2016) and is especially true during 
+the post-COVID work environment, as working from home has become commonplace (i.e., telework or remote work; Allen, Merlo, 
+Lawrence, Slutsky, & Gray, 2021). To facilitate the development of at-work recovery research, it is necessary to clarify the two contexts 
+to outline the commonalities and distinctions between them. 
+Traditionally, the distinction between at-work and off-work recovery could be seen in either the physical environment or temporal 
+context. For example, any recovery occurring at a physical workplace or during dedicated work hours has fallen into the category of at- 
+work recovery, such as stretching at one's workstation during a spontaneous break, taking a coffee break, or chatting with a colleague 
+during a lunch break (Bennett, Gabriel, & Calderwood, 2020; Geurts & Sonnentag, 2006; Trougakos & Hideg, 2009). On the other 
+hand, the recovery that occurs outside the workplace setting and/or after set workhours has been defined as off-work recovery, for 
+example, going to a fitness center after work, having dinner at a restaurant, or spending time with family over the weekend (Geurts & 
+Sonnentag, 2006; Sonnentag, 2003; Sonnentag et al., 2017). 
+However, distinguishing the literature in this way has two major limitations. First, the boundary between work and home is 
+becoming more difficult to define. Not only do more people work from outside of traditional workspaces (e.g., factories or offices), but 
+the mental distinction between work and life has deteriorated or become more flexible (Kelliher, Richardson, & Boiarintseva, 2019). 
+While attending a physical workplace and clocking in for designated work shifts remain valid indicators of being at-work for many 
+people, for others, work can be completed from many locations at any time. As such, a more inclusive definition needs to be formulated 
+to account for recent workplaces trends. We consider an employee “at-work” when an individual views themselves as subject to job 
+demands aimed at achieving organizational goals. Job demands can be induced by supervisors, pressures from work peers, or from the 
+employee themselves. In this respect, we agree with researchers studying breaks who indicate that the perception of job-related de -
+mands is a key distinguishing feature of being at-work (Hunter & Wu, 2016; Trougakos, Beal, Green, & Weiss, 2008). This definition 
+implies that ultimately, whether a given employee is recovering at-work or off-work is largely a matter of self-definition based upon 
+their current mindset and boundaries between work and life. 
+The second issue that confounds the distinction between at-work and off-work recovery is the likelihood that a similar psycho -
+logical process underlies the recovery process, whether recovery is studied within a workplace context or elsewhere. It seems 
+reasonable to assume that humans evolved psychological systems to foster energy recovery (i.e., energetic activation; Quinn et al., 
+2012), but it seems highly unlikely that we developed separate systems pertaining to at-work and off-work contexts. As such, we argue 
+that the psychological and physiological experience of energy loss and recovery function as a single system, regardless of where the 
+straining or rejuvenating forces come from. For example, a leisure activity such as dining at a restaurant and a workplace activity such 
+as taking a coffee break will influence the individual through the same psychological mechanisms (e.g., relaxation and socialization). 
+Consider also the instance of dining at a restaurant with work colleagues either during a lunch break or after work. We might define 
+these as at-work or off-work occurrences respectively, but regardless, the same psychological and physiological mechanisms will be 
+involved. Therefore, we propose that the psychological and physiological aspects of the recovery process are shared and are therefore 
+identical regardless of context. 
+This conclusion has meaningful implications for recovery research, particularly the less developed at-work recovery field, because 
+it indicates that much of our understanding of recovery is directly transferable between these literatures. In other words, these re -
+covery experiences and their impact on an individual's energy levels and other outcomes will function similarly and in a summative 
+manner across contexts. This helps explain the spillover effects noted in the leisure time recovery literature (Sonnentag & Binnewies, 
+2013) and is increasingly important in contemporary society with shifting boundaries between work and life (Kelliher et al., 2019). 
+Given this, we propose that recovery experiences, as defined by Sonnentag and Fritz (2007), represent an important shared point of 
+connection between at-work and off-work recovery literatures. 
+3.2. Recovery experiences 
+Recovery experiences are the experiences or mechanisms that employees go through during the recovery process, regardless of the 
+context or preceding activities. Research examining at-work recovery has not studied these experiences closely. However, within the 
+broader recovery literature, four recovery experiences are commonly accepted: psychological detachment from work, relaxation, 
+mastery, and control (Bennett et al., 2018). Evidence from off-work recovery has supported the presence and importance of these 
+psychological mechanisms as predictors of a wide range of outcomes (Bennett et al., 2018; Sonnentag et al., 2017; Steed et al., 2021). 
+However, the relevance or prevalence of each has been questioned in the at-work recovery context. For example, some have argued 
+that detaching from work may be less feasible during short work breaks (Bosch et al., 2018) and that achieving mastery experiences 
+during breaks may be unlikely (Trougakos, Hideg, Cheng, & Beal, 2014). Alternately, others have suggested different mechanisms that 
+are more likely to apply to at-work recovery. For example, de Bloom et al. (2017) introduced enjoyment (synonymous with positive 
+affect) as a key psychological mechanism of recovery at work, whereas, Bosch et al. (2018) argued for the importance of relatedness. 
+Virtanen, Van Laethem, de Bloom, and Kinnunen (2021) additionally measured meaningfulness alongside other recovery experiences. 
+While the psychological process may be shared, at-work recovery has an important defining feature inherent to the workplace 
+P.H.H. Chan et al.
+
+Journal of Vocational Behavior 137 (2022) 103747
+4
+context. Specifically, the requirement that employees work towards organizationally defined goals, abide by externally set deadlines, 
+and potentially be under the supervision of an authority figure. In other words, organizations have more control and influence over 
+employees' breaks within the work context ( Sonnentag & Fritz, 2015 ). In fact, organizations have vested interests in the practical 
+implications of at-work recovery, both in minimizing wasted work hours and inefficiency, but also ensuring employees are sufficiently 
+supported to help sustain employee performance and wellbeing during work hours ( Fritz, Lam, & Spreitzer, 2011 ). Accordingly, or -
+ganizations actively design recovery interventions, including setting rules and regulations on breaks and modifications to job designs 
+( Bourdeau, Ollier-Malaterre, & Houlfort, 2019 ) to manage employee performance. This contextual factor, in which employees are 
+responsible to an external supervisor (or other organizational forces), means that the methods through which someone attains the 
+psychological experiences necessary for recovery differ significantly in workplaces compared to off-work situations. This imposition of 
+job demands and organizational constraints, limiting the nature of work behaviors and break taking, is the defining feature separating 
+at-work recovery from off-work recovery. 
+As such, at-work recovery serves a unique and useful role in the overall recovery literature by examining specifically how em -
+ployees' energy can be maintained in the face of organizational constraints. In other words, while parts of the recovery process 
+(including recovery experiences and the energetic resources being recovered) are shared and therefore need not be discussed as 
+contextually different, the workplace events, including break taking and break activities, are meaningfully unique to the workplace 
+context and therefore are worthy of examination. 
+3.3. Methods of at-work recovery: breaks and energy management 
+3.3.1. Break types 
+The literature on at-work recovery has used various terms to characterize and examine breaks. A break is generally defined as a 
+period of time when an employee is at work (i.e., subject to imminent job demands) but is not facing job-related demands ( Hunter & 
+Wu, 2016 ; Trougakos et al., 2008 ). Unlike general leisure time as examined in off-work recovery studies, breaks are subject to con -
+straining contextual factors, including the monitored duration of breaks, knowledge of imminent return to work tasks, and social/ 
+contextual norms that influence the types of activities deemed acceptable. This distinguishes work breaks from evenings, weekends, 
+and holidays in which employees are not subject to strict social norms, or tight time constraints, or supervision. 
+In the existing literature, a formal break has been described as “ an (official) period of time during which work-relevant tasks are not 
+required or expected ” ( Trougakos & Hideg, 2009 , p. 42). Formal breaks may include morning/afternoon tea breaks, lunch breaks, or 
+any other breaks that the organization either officially schedules or permits employees to take at their discretion. As the construct label 
+and definition imply, the temporal factors (e.g., timing, duration, and frequency) for formal breaks are relatively strict. For example, 
+organizations may offer a one-hour lunch break and two 15-minute morning and afternoon coffee breaks. In contrast, microbreaks have 
+been defined as “ short and informal breaks/respite activities taken voluntarily between tasks ” ( Kim, Park, & Headrick, 2018 , p. 773). 
+They are generally considered more flexible in timing, duration, and frequency and are typically self-initiated. These two categories are 
+intuitive but not without fault. For example, if an employee is permitted to take two short coffee breaks at their discretion throughout 
+the day, should these be considered formal or micro-breaks? Given the maturing nature of at-work recovery research, it may be time to 
+move beyond broad categories and instead examine the constituent, more tangible characteristics of breaks. Studies from ergonomics 
+may prove useful in extending this line of consideration. 
+Research in ergonomics takes a different approach to the study of breaks by focusing more closely on the objective characteristics of 
+breaks. Researchers in this discipline have found that temporal factors (e.g., accumulated break time, break length, and work-rest 
+cycle) were related to employees' wellbeing, physical health, and performance ( Arlinghaus et al., 2012 ; Lim & Kwok, 2016 ; Tucker, 
+Folkard, & Macdonald, 2003 ). For example, studies have compared the effects of longer breaks with shorter but more frequent breaks 
+and found varying results. While some studies have found that shorter breaks (e.g., 30 s per 15 min) had stronger positive effects than 
+longer breaks (e.g., 10 min per 60 min; Balci & Aghazadeh, 2003, 2004 ), other studies have found that longer breaks (9 min per 51 min 
+vs. 3 min per 27 min) were more effective and more welcomed by employees ( Dababneh, Swanson, & Shell, 2001 ). 
+Similar findings were demonstrated by several vocational and OB studies, indicating that break duration and frequency interact 
+with different recovery activities to influence employees' wellbeing and somatic symptoms ( Bennett, Gabriel, & Calderwood, 2020 ; 
+Hunter & Wu, 2016 ). Hunter and Wu (2016) showed that post-break resources mediated the relationship between a temporal factor (i. 
+e., time of break) and employees' self-reported somatic symptoms. In addition, environmental factors such as being outdoors (e.g., 
+walking in the park) or indoors (e.g., office) during a lunch break were also shown to influence employees' outcomes ( de Bloom et al., 
+2017 ; Hyv ¨onen et al., 2018 ; Lee, Williams, Sargent, Williams, & Johnson, 2015 ). 
+In summary, the existing literature indicates that the duration, frequency, self-initiation and location of breaks are relevant var -
+iables of interest. The categorical definitions of breaks (e.g., formal and microbreaks) are likely to be superfluous once these objective 
+characteristics are considered. While objective break characteristics may have a direct effect on employees' recovery outcomes ( Hunter 
+& Wu, 2016 ), it must also be noted that employees engage in various recovery activities during breaks, and the nature of these ac -
+tivities will influence the recovery experiences differently, necessitating the examination of break activities. 
+3.3.2. Break activities 
+A great deal of work recovery research has examined the effects of certain activities taken by employees during breaks ( Sonnentag 
+et al., 2017 ; Zhu, Kuykendall, & Zhang, 2019 ). Recovery activities describe what employees do to recover during their breaks 
+( Sonnentag et al., 2017 ). These activities can include relaxing (e.g., listening to music), social (e.g., chatting with colleagues), and 
+cognitive (e.g., using the internet) activities. However, the full range of studied activities is expansive and can range from resting to 
+P.H.H. Chan et al.
+
+Journal of Vocational Behavior 137 (2022) 103747
+5
+playing sports ( Fritz et al., 2011 ). As such, studying individual break activities comes with significant limitations that make this 
+approach prohibitively difficult to infer knowledge from. For example, measuring all potential break activities is an infeasible task with 
+a near-infinite number of potential activities and has led to the creation of many different scales with little standardization or vali -
+dation evidence (see Table S2 in the supplementary materials for details on the 23 different measures used in existing research). 
+Furthermore, while two people may engage in a similar break activity (e.g., internet use), their experience may vary greatly (e.g., 
+reading news, consuming entertainment, or using social media). Interestingly, Trougakos et al. (2014) found that while break activities 
+themselves may be experienced as fatiguing, perceived autonomy was an important moderator such that activities experienced to be 
+high in autonomy were uniformly better for recovery. This indicates that rather than studying lists of activities, it may be more 
+beneficial to study the degree to which activities support recovery experiences. As such, we agree with Sonnentag et al. (2017) , who 
+argue that the nature and felt experiences of break activities are more important than the specifics of the activities themselves. Stated 
+otherwise, break activities are only important to the extent they promote adaptive recovery experiences. 
+While various at-work recovery activities have been shown to have a positive impact on employees' wellbeing ( Kim et al., 2017 ; 
+Trougakos et al., 2014 ), some researchers have contended that recovery activities that go through a reactive mechanism of strain 
+removal (i.e., breaks) are not as effective as activities that undergo a proactive mechanism of resources recovery ( de Bloom et al., 2015 ; 
+Op den Kamp, Tims, Bakker, & Demerouti, 2018 ). These active mechanisms of recovery have been termed energy management 
+strategies. 
+3.3.3. Energy management strategies 
+Employees use energy management strategies to manage or sustain their energy throughout a workday ( Fritz et al., 2011 ; Parker, 
+Zacher, de Bloom, Verton, & Lentink, 2017 ; Zacher, Brailsford, & Parker, 2014 ). For example, employees may take time to focus on the 
+enjoyable or rewarding aspects of their work as a means of recovery. Alternatively, employees might engage in more effortful, work- 
+Table 1 
+At-work recovery and correlates (between-person level organizational behavior studies) – sorted by DVs, IVs, and authors.  
+Independent variables Dependent variables Moderators Authors 
+Attitudinal Outcomes 
+High exposure to nature during break Burnout –  
+  Hyv ¨onen et al. (2018) 
+Physical microbreaks Emotional exhaustion –  
+  Schulz et al. (2017) 
+Post-break resources Emotional exhaustion –  
+  Hunter and Wu (2016) 
+Private microbreaks Emotional exhaustion Compulsiveness  
+  Schulz et al. (2017) 
+Work-related EMS Emotional exhaustion –  
+  Schulz et al. (2017) 
+Micro-breaks activities Fatigue –  
+  Fritz et al. (2011) 
+Respite intervention Fatigue –  
+  Steidle et al. (2017) 
+Work-related EMS Fatigue –  
+  Fritz et al. (2011) 
+Post-break resources Job satisfaction –  
+  Hunter and Wu (2016) 
+Detachment during break time Need for recovery –  
+  Coffeng et al. (2015) 
+Stair climbing at work Need for recovery –  
+  Coffeng et al. (2015) 
+Active EMS Vigor –  
+  Kinnunen, Feldt, de Bloom, and 
+Korpela (2015) 
+Causal EMS Vigor –  
+  Kinnunen et al. (2015) 
+Respite intervention Vigor –  
+  Steidle et al. (2017) 
+Active EMS Vitality –  
+  Kinnunen et al. (2015) 
+Causal EMS Vitality –  
+  Kinnunen et al. (2015) 
+Microbreaks activities Vitality –  
+  Fritz et al. (2011) 
+Work-related EMS Vitality –  
+  Fritz et al. (2011) 
+High exposure to nature during break Work engagement –  
+  Hyv ¨onen et al. (2018) 
+Work-related EMS Work engagement –  
+  de Bloom et al. (2015) 
+Behavioral Outcomes 
+Work-related EMS Job performance –  
+  de Bloom et al. (2015) 
+Post-break resources OCB –  
+  Hunter and Wu (2016) 
+Physical health-related Oucomes 
+Work-related EMS Health –  
+  de Bloom et al. (2015) ; Schulz et al. 
+(2017) 
+Mental microbreaks activities Health –  
+  de Bloom et al. (2015) 
+Physical microbreaks activities Health –  
+  de Bloom et al. (2015) 
+Physical microbreaks Health –  
+  Schulz et al. (2017) 
+Private microbreaks Health Compulsiveness  
+  Schulz et al. (2017) 
+Psychological detachment during use of 
+social media 
+Mental health –  
+  Wu et al. (2020) 
+Antecedents 
+Social cyberloafing Psychological detachment during use of 
+social media 
+–  
+  Wu et al. (2020) 
+NOTE: OCB is organizational citizenship behavior. 
+P.H.H. Chan et al.
+
+Journal of Vocational Behavior 137 (2022) 103747
+6
+related tasks as energy management strategies, such as making a to-do list or switching work tasks, both of which positively contribute 
+to resource replenishment ( de Bloom et al., 2015 ; Geurts & Sonnentag, 2006 ; Trougakos et al., 2014 ). Thus, two employees working in 
+the same organization, completing identical jobs, and having identical breaks may still experience different levels of fatigue during the 
+day depending on a range of energy management strategies they undertake. 
+Researchers argue that employees can mitigate energy losses (Conservation of Resources Theory [COR] and Effort Recovery Model 
+[ERM]) or even restore the energy resources (Self-Determination Theory [SDT]; Parker, Dawson, Van den Broeck, Sonnentag, & Neal, 
+2021 ) that enable their functionality through the use of energy management strategies ( de Bloom et al., 2017 ; Zacher et al., 2014 ). 
+Based on a resource-based perspective, employees can pursue long-term work goals and resources by investing resources in hand 
+( Hobfoll, 1989, 2002 ). Thus, by engaging in energy management strategies, employees may use their energy as a form of a personal 
+Table 2 
+At-work recovery and its correlates (ergonomics studies) – sorted by IVs, DVs, and authors.  
+Independent variables Dependent variables Authors 
+Accumulated break time Time to injury  
+  Arlinghaus et al. (2012) 
+Additional breaks Experienced fatigue  
+  Lilley et al. (2002) ; Phipps-Nelson et al. (2011) 
+Additional breaks Musculoskeletal discomfort  
+  Dababneh et al. (2001) ; Faucett et al. (2007) ; Galinsky et al. (2007) ; van 
+den Heuvel et al. (2003) 
+Additional breaks Performance  
+  Dababneh et al. (2001) ; Jaber and Neumann (2010) 
+Additional breaks Posture  
+  Chaikumarn, Nakphet, and Janwantanakul (2018) 
+Additional breaks Stress  
+  Dababneh et al. (2001) ; Largo-Wight, Wlyudka, Merten, and Cuvelier 
+(2017) 
+Additional breaks Time to injury  
+  Lombardi et al. (2014) 
+Booster breaks BMI  
+  Taylor et al. (2016) 
+Booster breaks Physical activity  
+  Taylor et al. (2016) 
+Booster breaks Sedentary behavior  
+  Taylor et al. (2016) 
+Break length Attention (Reaction time)  
+  Lim and Kwok (2016) 
+Exercise break Musculoskeletal discomfort  
+  Osama et al. (2015) 
+Exercise break Neuro-cognitive performance  
+  Wollseiffen et al. (2016) 
+Experienced fatigue Injury risk  
+  Lilley et al. (2002) 
+Green views Attention (Error & consistent 
+responding)  
+  Lee et al. (2015) 
+Movement intervention when 
+standing 
+Musculoskeletal discomfort  
+  Baker et al. (2018) 
+Microbreaks Musculoskeletal discomfort  
+  Hallbeck et al. (2017) ; McLean, Tingley, Scott, and Rickards (2001) 
+Microbreaks Performance  
+  McLean et al. (2001) 
+Microbreaks Psychological stress  
+  Engelmann et al. (2011) 
+Microbreaks during surgery Fatigue  
+  Dorion and Darveau (2013) 
+Microbreaks during surgery Musculoskeletal discomfort  
+  Park et al. (2017) 
+Nature sound Muscle tension  
+  Largo-Wight et al. (2016) 
+Nature sound Pulse rate  
+  Largo-Wight et al. (2016) 
+Nature sound Self-reported stress  
+  Largo-Wight et al. (2016) 
+Neuroendocrine reactivity Perceived health status  
+  Sluiter et al. (2001) 
+Neuroendocrine reactivity Subjective need for recovery  
+  Sluiter et al. (2001) 
+Park walks during lunch breaks Blood pressure  
+  Torrente et al. (2017) 
+Post-lunch nap Alertness  
+  Takahashi et al. (2004) 
+Power break Job satisfaction  
+  Kennedy and Ball (2007) 
+Power break Mood  
+  Kennedy and Ball (2007) 
+Power break Physical health  
+  Kennedy and Ball (2007) 
+Rest break Musculoskeletal discomfort  
+  Osama et al. (2015) 
+Rest break intention End of workday distress  
+  Blasche et al. (2017) 
+Rest break intention End of workday fatigue  
+  Blasche et al. (2017) 
+Rest break intention Rest break frequency  
+  Blasche et al. (2017) 
+Sensory-enriched break Arousal  
+  Sona, Dietl, and Steidle (2019) 
+Sensory-enriched break Fatigue  
+  Sona et al. (2019) 
+Sensory-enriched break Musculoskeletal discomfort  
+  Sona et al. (2019) 
+Short Nap (20-min) Deterioration on performance  
+  Hayashi, Chikazawa, and Hori (2004) 
+Short Nap (20-min) Mental fatigue  
+  Hayashi et al. (2004) 
+Short Nap (20-min) Sleepiness  
+  Hayashi et al. (2004) ; Watling et al. (2014) 
+Short Nap (20-min) Subjective alertness  
+  Hayashi et al. (2004) 
+Work-rest cycle Injury risk  
+  Tucker et al. (2003) ; Tucker, Lombardi, Smith, and Folkard (2006) 
+Work-rest cycle Low back pain  
+  Sheahan et al. (2016) 
+Work-rest cycle Musculoskeletal discomfort  
+  Balci and Aghazadeh (2003) ; Balci and Aghazadeh (2004) 
+Work-rest cycle Performance  
+  Balci and Aghazadeh (2003) ; Balci and Aghazadeh (2004) 
+NOTE: BMI is body mass index. 
+P.H.H. Chan et al.
+
+Journal of Vocational Behavior 137 (2022) 103747
+7
+Table 3 
+At-work recovery and correlates (within-person level) – sorted by DVs, IVs, and authors.  
+Independent variables Mediators Dependent variables Moderators Authors 
+Well-being 
+Meaning-related EMS – Emotional 
+exhaustion 
+Job demands  
+  Park et al. (2017) 
+Organizing EMS – Emotional 
+exhaustion 
+Job demands  
+  Park et al. (2017) 
+Psychological detachment 
+during break 
+– Emotional 
+exhaustion 
+Smart-phone breaks  
+  Rhee and Kim (2016) 
+Prosocial EMS – Emotional 
+exhaustion 
+Job demands  
+  Park et al. (2017) 
+Workday respite activities Psychological detachment 
+during respite & negative 
+affect 
+Emotional 
+exhaustion 
+Mindfulness  
+  Chong et al. (2020) 
+Control experience during 
+lunch break 
+– Exhaustion –  
+  Bosch et al. (2018) 
+Enjoyment experience at 
+work 
+– Exhaustion Recovery experience at 
+work  
+  Demerouti et al. (2012) 
+Relatedness experience 
+during lunch break 
+– Exhaustion –  
+  Bosch et al. (2018) 
+Relaxation experience 
+during lunch break 
+– Exhaustion –  
+  Bosch et al. (2018) 
+Enjoyment during lunch 
+break 
+– Fatigue –  
+  Sianoja, Syrek, de Bloom, 
+Korpela, and Kinnunen 
+(2018) 
+Exercise break – Fatigue –  
+  Blasche et al. (2017) 
+Microbreaks activities – Fatigue –  
+  Zacher et al. (2014) 
+Microbreaks activities – Fatigue Break duration  
+  Bennett, Gabriel, & 
+Calderwood, 2020 
+Microbreaks frequency – Fatigue –  
+  Kim, Cho, & Park, 2022 
+Park walks during lunch 
+break 
+– Fatigue –  
+  de Bloom et al. (2014) 
+Relaxing activities during 
+lunch break 
+– Fatigue Lunch break autonomy  
+  Trougakos et al. (2014) 
+Relaxing exercises during 
+lunch break 
+– Fatigue –  
+  de Bloom et al. (2014) ; 
+Sianoja et al. (2018) 
+Relaxation break – Fatigue –  
+  Blasche et al. (2017) 
+Social activities during 
+lunch break 
+– Fatigue –  
+  Trougakos et al. (2014) 
+Taking microbreak – Fatigue –  
+  Bennett, Gabriel, & 
+Calderwood, 2020 
+Work activities during 
+lunch break 
+– Fatigue –  
+  Trougakos et al. (2014) 
+Workday breaks – (Post-break) fatigue –  
+  Zhu et al. (2019) 
+Organizing EMS – Job satisfaction Job demands  
+  Park et al. (2017) 
+Prosocial EMS – Job satisfaction –  
+  Park et al. (2017) 
+Preferred activities during 
+break 
+– Post-break resources –  
+  Hunter and Wu (2016) 
+Enjoyment during lunch 
+break 
+– Strain –  
+  Sianoja et al. (2018) 
+Park walks during lunch 
+break 
+– Strain –  
+  Sianoja et al. (2018) 
+Progressive muscle 
+relaxation during lunch 
+break 
+– Strain –  
+  Krajewski et al. (2010) 
+Relaxation exercise during 
+lunch break 
+– Strain –  
+  Sianoja et al. (2018) 
+Small talk during lunch 
+break 
+– Strain –  
+  Krajewski et al. (2010) 
+Enjoyment – Vigor Recovery experience at 
+work  
+  Demerouti et al. (2012) 
+Exercise break – Vigor –  
+  Blasche et al. (2017) 
+Lunch break 
+companionship 
+– Vigor –  
+  von Dreden and Binnewies 
+(2017) 
+Lunch break conversation – Vigor –  
+  von Dreden and Binnewies 
+(2017) 
+Microbreaks activities – Vigor –  
+  Zacher et al. (2014) 
+Microbreaks activities – Vigor Break duration 
+( continued on next page ) 
+P.H.H. Chan et al.
+
+Journal of Vocational Behavior 137 (2022) 103747
+8
+Table 3 ( continued ) 
+Independent variables Mediators Dependent variables Moderators Authors  
+  Bennett, Gabriel, & 
+Calderwood, 2020 
+Psychological detachment 
+during break 
+– Vigor Smart-phone breaks  
+  Rhee and Kim (2016) 
+Psychological detachment 
+during lunch break 
+– Vigor –  
+  von Dreden and Binnewies 
+(2017) 
+Relaxation break – Vigor –  
+  Blasche et al. (2017) 
+Unstructured break – Vigor –  
+  Blasche et al. (2017) 
+Work-related EMS – Vigor –  
+  Zacher et al. (2014) 
+Microbreaks frequency – Work engagement –  
+  Kim, Cho, & Park, 2022 
+Control experience during 
+lunch break 
+– Work engagement –  
+  Bosch et al. (2018) 
+Relatedness experience 
+during lunch break 
+– Work engagement –  
+  Bosch et al. (2018) 
+Relaxation experience 
+during lunch break  
+Work engagement –  
+  Bosch et al. (2018) 
+Self-initiated break  Work engagement –  
+  Kühnel, Zacher, De Bloom, 
+and Bledow (2017) 
+Workday respite activities Psychological detachment 
+during respite & positive affect 
+Work engagement Mindfulness  
+  Chong et al. (2020) 
+Workday respite activities Psychological detachment 
+during respite & negative 
+affect 
+Work stress Mindfulness  
+  Chong et al. (2020) 
+Affective outcomes 
+Break autonomy Person-break fit Post-break negative 
+affect 
+Chronic exhaustion  
+  Venz, Bosch, Pinck, and 
+Sonnentag (2019) 
+Emotional job demands Psychological detachment 
+during work break 
+End of workday 
+negative affect 
+–  
+  Virtanen et al. (2021) 
+Emotional job demands Meaningful break activities End of workday 
+negative affect 
+–  
+  Virtanen et al. (2021) 
+Work demand – End of workday 
+negative affect 
+Caffeine-intake activities 
+during microbreaks  
+  Kim et al. (2017) 
+Work demand – End of workday 
+negative affect 
+Cognitive activities during 
+break  
+  Kim et al. (2017) 
+Work demand – End of workday 
+negative affect 
+Relaxing activities during 
+microbreaks  
+  Kim et al. (2017) 
+Work demand – End of workday 
+negative affect 
+Social activities during 
+microbreaks  
+  Kim et al. (2017) 
+Psychological detachment 
+during work break 
+End of workday negative affect Evening negative 
+affect 
+–  
+  Virtanen et al. (2021) 
+Meaningful break activities End of workday negative affect Evening negative 
+affect 
+–  
+Chore activities during 
+break 
+– Negative emotion –  
+  Trougakos et al. (2008) 
+Workday breaks – (Post-break) 
+positive affect 
+–  
+  Zhu et al. (2019) 
+Emotional job demands Psychological detachment 
+during work break 
+End of workday 
+positive affect 
+–  
+  Virtanen et al. (2021) 
+Emotional job demands Meaningful break activities End of workday 
+positive affect 
+–  
+  Virtanen et al. (2021) 
+Psychological detachment 
+during work break 
+End of workday positive affect Evening positive 
+affect 
+–  
+  Virtanen et al. (2021) 
+Meaningful break activities End of workday positive affect Evening positive 
+affect 
+–  
+  Virtanen et al. (2021) 
+Respite activities during 
+break 
+– Positive emotion –  
+  Trougakos et al. (2008) 
+Behavioral outcomes 
+Respite activities during 
+break 
+– Positive affective 
+display 
+–  
+  Trougakos et al. (2008) 
+Cognitive outcomes 
+Detachment during lunch 
+break 
+– Concentration –  
+  Sianoja et al. (2018) 
+Enjoyment during lunch 
+break 
+– Concentration –  
+  Sianoja et al. (2018) 
+Park walks during lunch 
+break 
+– Concentration –  
+  Sianoja et al. (2018) 
+Relaxation exercise during 
+lunch break 
+– Concentration –  
+  Sianoja et al. (2018) 
+( continued on next page ) 
+P.H.H. Chan et al.
+
+Journal of Vocational Behavior 137 (2022) 103747
+9
+resource to improve their wellbeing and productivity ( Parker, Zacher, et al., 2017 ; Zacher et al., 2014 ). Energy management strategies 
+shift the perspective of recovery from a reactive view where employees need to recover energy when it is depleted to a proactive effort 
+to maintain or even increase energy. 
+The study of energy management practices is still in its infancy within the recovery literature but shows much promise. Research 
+from off-work recovery found that tasks that might appear stressful or inconvenient (i.e., household chores, work activities, or caring 
+for others) did not negatively impact recovery when these tasks were intrinsically motivated ( ten Brummelhuis & Trougakos, 2014 ). 
+However, these same tasks are fatiguing when extrinsically motivated ( ten Brummelhuis & Trougakos, 2014 ). This indicates that the 
+degree of strain varies greatly due to situational factors. Recent research by Parker et al. (2021) provide an excellent example to 
+distinguish breaks and energy management by indicating that employees with autonomous motivation were more likely to use energy 
+management strategies and feel less need for recovery, therefore taking fewer breaks. Those who were amotivated or externally 
+motivated instead chose to take more breaks to fulfill their greater need for recovery. This highlights that individuals are likely to use 
+different approaches to recovery depending on aspects of job design. 
+It is worth noting here that energy management strategies appear closely aligned with the literatures on job design ( Parker, Van den 
+Broeck, & Holman, 2017 ), and job crafting ( Oprea, Barzin, Vîrg ˘a, Iliescu, & Rusu, 2019 ; Rudolph, Katz, Lavigne, & Zacher, 2017 ). 
+Dating back to early approaches to job design ( Hackman & Oldham, 1976 ) it can be argued that variables including job autonomy, task 
+significance, and task variety are almost synonymous with the mechanisms of energy management. As such, integrating job design and 
+job crafting literatures ( Parker, Van den Broeck, et al., 2017 ) into this area of research will provide a wealth of empirically supported 
+evidence to further our understanding of energy conservation and the recovery process. SDT ( Ryan & Deci, 2017 ) represents another 
+theoretical perspective that may contribute substantially to our knowledge of energy management. Based on preliminary theorizing 
+( Fritz et al., 2011 ) and early results ( Parker et al., 2021 ; Trougakos et al., 2014 ), it appears that jobs designed or crafted to increase 
+employee autonomy, competence, relatedness, meaning and enjoyment will be experienced as less straining for employees, resulting in 
+better maintenance of energy resources, and less need for recovery. As such, we see great potential for integrating these literatures in 
+furthering our understanding of at-work recovery, and energy management specifically, as discussed later. 
+4. Nomological network of at-work recovery 
+In the following section, we review the covariates that have been studied in relation to at-work recovery across two levels of 
+analysis (between-person and within-person). An overview of the research findings can be found in Tables 1-3 . 
+Table 3 ( continued ) 
+Independent variables Mediators Dependent variables Moderators Authors 
+Workday respite activities Psychological detachment 
+during respite & positive affect 
+Intrinsic motivation Mindfulness  
+  Chong et al. (2020) 
+Prior to end of workday 
+physical steps 
+End of workday vigor Family absorption –  
+  Calderwood et al. (2020) 
+Prior to end of workday 
+physical steps 
+End of workday vigor Post-work 
+relaxation 
+–  
+  Calderwood et al. (2020) 
+Prior to end of workday 
+physical steps 
+End of workday vigor Post-work mastery –  
+  Calderwood et al. (2020) 
+Prior to end of workday 
+physical steps 
+Vigor → Family absorption Satisfaction with 
+WLB 
+–  
+  Calderwood et al. (2020) 
+Prior to end of workday 
+physical steps 
+Vigor → Post-work relaxation Satisfaction with 
+WLB 
+–  
+  Calderwood et al. (2020) 
+Prior to end of workday 
+physical steps 
+Vigor → Post-work mastery Satisfaction with 
+WLB 
+–  
+  Calderwood et al. (2020) 
+Performance-related outcomes 
+Cognitive activities during 
+microbreaks 
+– Sales performance Trait work engagement  
+  Kim et al. (2018) 
+Relaxing activities during 
+microbreaks 
+– Sales performance Trait work engagement  
+  Kim et al. (2018) 
+Socialization activities 
+during microbreaks 
+– Sales performance Trait work engagement  
+  Kim et al. (2018) 
+Physical health-related outcomes 
+Progressive muscle 
+relaxation 
+– Awaking –  
+  Krajewski et al. (2010) 
+Progressive muscle 
+relaxation 
+– Cortisol response –  
+  Hyv ¨onen et al. (2018) 
+Post-break resources – Somatic symptoms –  
+  Hunter and Wu (2016) 
+Antecedent 
+Poor sleep quality Morning fatigue Microbreaks 
+frequency 
+Perceived health climate → 
+Microbreaks autonomy  
+  Kim, Cho, & Park, 2022 
+Abusive supervisory 
+behavior 
+– Recovery level  
+1. Empathic concern  
+2. Job demands  
+  Qin, Huang, Johnson, Hu, 
+and Ju (2018) 
+Task aversiveness Desire to self-reward Taking a microbreak –  
+  Bosch and Sonnentag (2019) 
+NOTE: EMS is energy management strategies. WLB is work-life balance. 
+P.H.H. Chan et al.
+
+Journal of Vocational Behavior 137 (2022) 103747
+10
+4.1. Between-person studies 
+The majority of the between-person level vocational and OB studies examined whether recovery activities or energy management 
+strategies are beneficial to employees' attitudes, behaviors, and psychological health (see Table 1 ). Attitudinally, at-work work re -
+covery has been shown to increase employee wellbeing (e.g., enhanced vigor and reduced emotional exhaustion; Kinnunen et al., 
+2015 ; Schulz et al., 2017 ), job satisfaction ( Hunter & Wu, 2016 ), and work engagement ( de Bloom et al., 2015 ). Additionally, Hyv ¨onen 
+et al. (2018) demonstrated that nature exposure during breaks lessens the effects of burnout. Behaviorally, Hunter and Wu (2016) 
+showed that aggregated post-break resources induce more organizational citizenship behaviors (OCB), while de Bloom et al. (2015) 
+found that work-related energy management strategies during work time are positively correlated with job performance. Finally, 
+health-related outcomes, such as participants' self-reported health, have also shown to increase through energy management strategies 
+( de Bloom et al., 2015 ; Schulz et al., 2017 ). 
+Ergonomics research (see Table 2 ) has found that recovery through break activities has positive effects on short-term wellbeing 
+( Hayashi et al., 2004 ; Sona et al., 2019 ), long-term health ( Kennedy & Ball, 2007 ; Taylor et al., 2016 ), and performance ( McLean et al., 
+2001 ; Wollseiffen et al., 2016 ). In addition, the work-rest cycle (i.e., temporal factors of breaks) reduces physical symptoms ( Balci & 
+Aghazadeh, 2003, 2004 ; Chaikumarn et al., 2018 ), injury risk ( Arlinghaus et al., 2012 ; Tucker et al., 2003 ; Tucker et al., 2006 ), and 
+restores attention ( Lim & Kwok, 2016 ). Interestingly, findings indicate that additional breaks, above and beyond regular scheduled 
+breaks (e.g., lunch breaks), mitigate musculoskeletal discomfort and stress ( Largo-Wight et al., 2017 ), improve posture ( Chaikumarn 
+et al., 2018 ), and enhance performance ( Jaber & Neumann, 2010 ). 
+The research in these two fields is complementary, with vocational and OB examining psychological processes and outcomes, and 
+ergonomics focusing on physiological outcomes. Ultimately, they point towards significant health and wellbeing effects of recovery, 
+whether discussed in terms of breaks or energy management strategies. However, the division between these fields is not inherent and 
+vocational and OB research may benefit from including more physiological outcomes alongside the more common attitudinal mea -
+sures. Additionally, while these fields are concerned with employee wellbeing and health, it was surprising to find relatively few 
+studies assessing performance, especially through objective measures. This is a notable direction for future research as performance 
+(broadly defined) is highly salient for organizations and may be critical in instigating interventions and change in the future. 
+4.2. Within-person studies 
+Within-person studies have been used to examine and evaluate questions relating to the episodic nature of at-work recovery (see 
+Table 3 ). Various recovery activities and energy management strategies have demonstrated positive effects on employees' end-of- 
+workday wellbeing (e.g., Bosch et al., 2018 ; Zacher et al., 2014 ). Further, several researchers have also studied the effect of at-work 
+recovery activities on affective (e.g., positive and negative emotions; Trougakos et al., 2008 ), behavioral (e.g., acting behaviors; 
+Trougakos et al., 2008 ), cognitive (e.g., concentration; Sianoja et al., 2018 ), performance (e.g., sales performance; Kim et al., 2018 ), 
+and health-related (e.g., self-reported somatic symptoms; Hunter & Wu, 2016 ) outcomes. As most of these investigations on outcomes 
+beyond employees' wellbeing have only emerged in recent years, this trend of nomological network expansion indicates that re -
+searchers have begun to recognize the broad potential of at-work recovery. 
+Research on the moderating influences of recovery is progressing. At the within-person level, there have been several attempts to 
+test the effects of boundary conditions on the at-work recovery-outcomes relationships, such as job-demands ( Parker, Zacher, et al., 
+2017 ; Qin et al., 2018 ), self-control demands ( Rivkin, Diestel, & Schmidt, 2015, 2018 ), autonomy ( Trougakos et al., 2014 ), break 
+characteristics ( Bennett, Gabriel, & Calderwood, 2020 ; Rhee & Kim, 2016 ), and individual differences ( Kim et al., 2018 ; Venz et al., 
+2019 ). However, when examining between-person effects, only one study has examined the moderating effects of individual differ -
+ences (e.g., compulsiveness) on the relationships between microbreaks and their outcomes ( Schulz et al., 2017 ). Further work is 
+needed to expand this area of study. 
+While the outcomes of at-work recovery have been quite well established, this review indicates that more can be done to under -
+stand the organizational impacts on employee recovery (as also noted by Sonnentag et al., 2017 ). Influences of leaders, human 
+resource policies, and organizational culture will likely influence employee break taking and energy management strategies. For 
+example, Qin et al. (2018) found that abusive supervision, which they argued was a non-taxing behavior, was positively related to the 
+leaders' recovery level over short timeframes, however, less is known about how leadership behaviors influence employee recovery. It 
+Table 4 
+Summary of at-work recovery research designs.  
+Theory Number of manuscripts Percentage Example study 
+Experiment 43 46.24 % Baker et al. (2018) 
+ESM 26 27.96 % Trougakos et al. (2014) 
+Cross-sectional survey 11 11.83 % Fritz et al. (2011) 
+Meta-data analysis * 5 5.38 % Dai, Milkman, Hofmann, and Staats (2015) 
+Conceptual 4 4.30 % Fritz (2012) 
+Interviews 3 3.23 % Taylor et al. (2013) 
+Longitudinal 1 1.08 % Venz et al. (2019) 
+NOTE: ESM is experience sampling methodology. * These studies used archival data, logbook data (self-reported), or objective data (captured by radio 
+frequency identification technique) to conduct analyses. 
+P.H.H. Chan et al.
+
+Journal of Vocational Behavior 137 (2022) 103747
+11
+is likely that abusive supervision would negatively impact the recovery of employees, however, other leadership styles that emphasize 
+follower support (e.g., servant leadership), may have a positive impact through the provision of resources (i.e., COR) or the satisfaction 
+of basic psychological needs (i.e., SDT). Organizational policies on break taking and organizational culture have yet to be studied in 
+relation to recovery. 
+5. Research designs in at-work recovery 
+Table 4 delineates the different research methodologies applied in existing research. The majority of articles used quantitative 
+methods ( N = 81), with one article using mixed-methods (i.e., Bennett, Gabriel, & Calderwood, 2020 ), and two articles employing 
+qualitative methods to understand the at-work recovery process (i.e., Berman & West, 2016 ; Taylor et al., 2013 ). Within the 81 
+quantitative and one mixed-methods article, half utilized experimental designs ( N = 43), typically from the ergonomics field. Although 
+not widely adopted in vocational and OB recovery studies, experimental research should be of interest to vocational and OB scholars as 
+experimentation remains the strongest method of establishing causality through scenario control and manipulation ( de Bloom et al., 
+2015 ; Kim et al., 2018 ). Specifically, given that vocational and OB studies are better positioned to explain the psychological mech -
+anisms of recovery, this leaves a potential area of future research involving experiments to examine recovery experiences. 
+Thirty-three articles (38 %) used a survey methodology, 23 of which utilized experience-sampling methodology (ESM), nine used 
+cross-sectional surveys, and the remaining used a two-time point longitudinal design. ESM offers an insightful approach to analysis due 
+to its ability to accommodate repeated measures and separation of time, allowing researchers to capture within-person variations 
+surrounding their breaks, strain, and recovery over time ( Beal, 2015 ; Fisher & To, 2012 ). Typical at-work recovery ESM studies have 
+analyzed the intrapersonal relationships between at-work recovery and employees' wellbeing (e.g., Trougakos et al., 2014 ), behaviors 
+(e.g., Trougakos et al., 2008 ), and performance (e.g., Kim et al., 2018 ). Given that recovery is a process that occurs continually over 
+time ( Sonnentag, 2001 ), it is appropriate that methodologies such as ESM are common in this field. However, while ESM is a strong 
+methodology for the study or recovery, we note that steps still need to be taken to conduct effective ESM studies (see Gabriel et al., 
+2019 , as well as Fisher & To, 2012 for comprehensive guidelines). Additionally, other longitudinal designs covering longer time 
+periods, ideally including interventions may be valuable (e.g., Hahn, Binnewies, Sonnentag, & Mojza, 2011 ). Specifically, as our 
+knowledge of the recovery process develops it will be ideal to design break and energy management strategy interventions that can be 
+introduced to workplaces and organizations to establish (quasi-)causal relationships in a natural and generalizable context. 
+The remaining five articles conducted meta-data analyses using archival data (e.g., Tucker et al., 2003 ), logbook data (e.g., Rogers, 
+Hwang, & Scott, 2004 ), and objective data (e.g., data collected by radio frequency identification technique; Dai et al., 2015 ). The use of 
+objective and/or multi-source data can protect research findings against common method bias ( Cooper et al., 2020 ) and open up 
+practically meaningful research questions. For example, monitoring heart rate, calorie consumption, and cortisol, among other 
+physiological indicators are relatively easy to achieve through smartwatches. This type of data will be essential to help distinguish 
+between physiological energy and energetic activation (i.e., the resource typically alluded to in recovery research; Quinn et al., 2012 ) 
+and in doing so help clarify the nature of the energy resources recovery is impacting. It may also be useful for recovery researchers to 
+borrow methodologies from sleep science, for example Electroencephalography (EEG), to better understand neuropsychology of re -
+covery. Other forms of objective behavioral data such as the amount of time spent at work could be useful in connecting the psy -
+chological process of recovery with observable outcomes. These data types will help complement traditional survey data to connect the 
+physiological and psychological aspects of energy management. 
+Table 5 
+Overview of at-work recovery theory adoption.  
+Theory Number of manuscripts Percentage Example study 
+Effort-recovery model 16 46.15 % Kim et al. (2018) 
+Conservation of resources theory 15 43.59 % Qin et al. (2018) 
+Ego-depletion theory 9 23.08 % Trougakos et al. (2014) 
+Attention restoration theory 7 17.95 % Sianoja et al. (2018) 
+Broaden-and-build theory 5 12.82 % Kim et al. (2018) 
+Self-determination theory 5 12.82 % Trougakos et al. (2014) 
+Stress recovery theory 2 5.13 % Hyv ¨onen et al. (2018) 
+Affective event theory 1 2.56 % Chong et al. (2020) 
+Cognition activation theory of stress 1 2.56 % Demerouti et al. (2012) 
+Cognitive-behavioral model of relaxation 1 2.56 % Krajewski et al. (2010) 
+Compensatory (motivational) control theory of fatigue 1 2.56 % Blasche et al. (2017) 
+Job demands-resources model 1 2.56 % Calderwood et al. (2020) 
+Mindfulness-to-meaning theory 1 2.56 % Chong et al. (2020) 
+Self-regulation theory 1 2.56 % Kim et al. (2019) 
+Work-home model 1 2.56 % Virtanen et al. (2021) 
+NOTE: Out of the 89 empirical articles, only 39 used theory, of which 24 articles used multiple theories. Therefore, the percentage has been calculated 
+out of 39 while the numerator is larger than 39. 
+P.H.H. Chan et al.
+
+Journal of Vocational Behavior 137 (2022) 103747
+12
+6. Theories relating to at-work recovery 
+Of the 89 empirical articles covered in this review, only 39 used a theory to explain how recovery operates in their research model 
+(see Table 5 ). While there have been 15 theories used, ERM ( Meijman & Mulder, 1998 ) and COR ( Hobfoll, 1989, 2002 ) are the most 
+prevalent in the literature. Specifically, 46 % and 44 % of the articles that used theory adopted ERM and COR, respectively. These 
+initial observations suggest a relatively underdeveloped theoretical backing for the emerging recovery literature. While detailed ex -
+aminations of ERM and COR are available elsewhere ( Hunter & Wu, 2016 ; Kühnel et al., 2017 ; Trougakos & Hideg, 2009 ), in the 
+following section we draw more heavily from various emerging theories, specifically highlighting the promise of self-determination 
+theory and broaden-and-build theory. 
+7. Reconceptualizing the recovery process and directions for future research 
+The preceding review has led us to propose the following reconceptualization and depiction of the recovery process at work (see 
+Fig. 1 ). Based on this reconceptualization, we propose a range of research questions to guide future research development, which we 
+detail below. 
+First, our conceptualization in Fig. 1 implies that large sections of the recovery process are shared between the at-work and off-work 
+contexts. An individual has a single pool of energetic activation/resources, shared across contexts, which lead to a range of outcomes 
+including wellbeing and job performance. Likewise, the recovery experiences (i.e., psychological mechanisms) through which re -
+covery occurs are the same regardless of the context. This implies that with sufficient off-work recovery, an employee will enter work 
+with a high energy levels. Assuming their work is taxing, they will leave work with a lower level of energy, thus necessitating further 
+leisure time recovery. Accordingly, we propose that recovery across the at-work and off-work contexts are additive by nature. It is 
+unlikely that they would yield interactive or compensatory effects.  
+RQ1 Are at-work and off-work recovery processes summative or interactive? 
+Second, there is a need to validate the set of psychological recovery experiences examined across the recovery literatures. Currently 
+there are seven potential mechanisms (i.e., detachment, relaxation, mastery, control, relatedness, enjoyment, and meaning), though no 
+comprehensive work has examined the mechanisms simultaneously and demonstrated their incremental validity. Additionally, as 
+discussed above, each potentially serves a different purpose with some more prominent in break taking (e.g., relaxation) and others 
+possibly more central to proactive energy management practices (e.g., control and relatedness). Further research needs to solidify this 
+taxonomy of recovery experiences, including the refinement of various measures used across the recovery literature.  
+RQ2 How many recovery experiences are necessary to capture the psychological process of recovery?  
+RQ3 Do these recovery experiences serve different roles in relation to reactive breaks and proactive energy management practices at 
+work? 
+It is commonly believed that most recovery happens during work breaks ( Fritz, Ellis, Demsky, Lin, & Guros, 2013 ), however, Fig. 1 
+distinguishes energy management strategies from breaks to a greater extent and emphasizes their importance. While we acknowledge 
+Fig. 1. Model of the recovery process within work.  
+P.H.H. Chan et al.
+
+Journal of Vocational Behavior 137 (2022) 103747
+13
+that break taking could be considered an energy management strategy initiated by the employee, hence the partially overlapping boxes 
+in Fig. 1, we theorize that these are suitably distinct, yet complementary processes through which employees can maintain and recover 
+energy. In addition to the proactive and reactive nature of energy management and breaks, further distinction can be seen in the 
+psychological mechanisms each of these approaches are likely to use. For example, some have questioned whether certain recovery 
+experiences such as mastery are possible during breaks in workplace settings (Trougakos et al., 2014). Energy management strategies 
+on the other hand will be unlikely to use mechanisms such as relaxation, and instead function primarily through the psychological 
+experiences of control and mastery. Further research will be required to better explain the pathways through which these reactive and 
+proactive pathways function.  
+RQ4 Do active energy management strategies and breaks function through different recovery experiences? 
+In a similar vein, while psychological detachment may not be viable as an active energy management strategy (Bosch et al., 2018), it 
+has been argued that psychological detachment is the defining element of a break (Sonnentag & Fritz, 2015). If, as according to our 
+definition, a break is a period of time in which work demands have ceased with the intention of recovering energy, psychological 
+detachment from work might be a necessary prerequisite of break taking, thus potentially eliminating detachment as a mechanisms of 
+recovery and instead situating it as a characteristic of a break.  
+RQ5 Is psychological detachment a characteristic of a break, or a mechanism through which recovery occurs? 
+Our Fig. 1 conceptualization also provides guidance on how breaks can be examined. We recommend more attention be paid to 
+objective break characteristics such as duration and frequency, especially in relation to psychological mechanisms and objective 
+performance outcomes. Longer and more frequent breaks will lead to greater recovery (e.g., Dababneh et al., 2001), but at some point, 
+break taking will negatively impact an employee's ability to complete work in a timely manner. As such, we encourage research to 
+further consider the linear and curvilinear effects of different break characteristics on recovery outcomes. For example, it may be the 
+case that a one-hour lunch break is equally as effective as a 30-minute break in terms of recovery due to a plateau of effect after 30 min, 
+and thus two 30-minute breaks spread throughout the day may have a greater overall impact on employees and require no additional 
+break time allocation.  
+RQ6 What is the optimum duration and frequency of breaks throughout a day? 
+Additionally, there is sufficient evidence to indicate that objective characteristics alone are not sufficient to explain recovery. 
+Therefore, further research is needed to examine the interactions between objective break characteristics and break activities, as well 
+as the associated recovery experiences that result. For example, while social activities such as a positively valanced conversation with 
+colleagues may be expected to enhance an employees' sense of relatedness, this effect is likely dependent in part on the duration (i.e., 
+socializing for too short or too long may be unfulfilling). It may also be that relaxation activities can have a greater impact over shorter 
+times (e.g., a few minutes of meditation) whereas mastery or control experiences may require longer durations to be effective. This 
+interaction is an inherently practical issue that has implications for employee wellbeing and organizations aiming to maximize pro -
+ductive output.  
+RQ7 How do recovery activities and break characteristics interact to produce recovery experiences?  
+RQ8 How can break activities be measured parsimoniously? 
+At-work recovery has focused primarily on break taking and break activities but mitigating energy loss represents a second and 
+equally important pathway to recovery. As such, Fig. 1 emphasizes the importance of energy management strategies and the scope to 
+expand this area of research. To guide the exploration of energy management practices, we recommend researchers look to adjacent 
+fields such as job design and crafting (see Oprea et al., 2019; Rudolph et al., 2017), new fields such as play at work (Celestine & Yeo, 
+2021; Petelczyc, Capezio, Wang, Restubog, & Aquino, 2018), and various motivation theories (e.g., SDT; Ryan & Deci, 2017). We see 
+this as one of the most promising and immediately effective directions for future research.  
+RQ9 How can jobs be designed to optimize energy management strategies?  
+RQ10 How can job crafting be encouraged and applied to facilitate optimal break taking behavior and energy management strategies?  
+RQ11 How can forces known to facilitate basic psychological need satisfaction and motivation (e.g., autonomy support) be applied to 
+improve use of energy management strategies? 
+It is also interesting to note that when examining recovery outside of work, it has been found that vacations improve recovery, but this 
+effect fades very quickly after the individual returns to work (de Bloom et al., 2008). This may indicate that the impact of break taking 
+is somewhat limited, and that well designed jobs that allow for effective energy management may be more important in the long term.  
+RQ12 Do breaks or active energy management strategies contribute more to higher overall recovery? How can they be used 
+concurrently to maximize recovery? 
+P.H.H. Chan et al.
+
+Journal of Vocational Behavior 137 (2022) 103747
+14
+Affect (or mood) is known to be associated with recovery. For example, broaden-and-build theory ( Fredrickson, 2004 ) stresses that 
+positive emotions can be recognized as psychological resources beneficial for employee wellbeing and performance. Specifically, an 
+experience of positive emotions may broaden the episodic thought-action repertoires such that an initial experience of positive 
+emotion at work may encourage a positive cycle of affect and recovery experiences. Employees may also have greater resilience and 
+resources against taxing activities and work demands ( Demerouti et al., 2012 ; Sianoja et al., 2018 ), and positive emotions can 
+furthermore alleviate negative emotions and counteract their harmful consequences ( Rivkin et al., 2015 ; van Hooff & Geurts, 2015 ). 
+Within the existing literature, affect has been conceptualized and measured as a predictor of recovery, a mechanism (i.e., recovery 
+experiences), and as an outcome of effective recovery. Yet others treat mood as a methodological confound to be removed from 
+analysis (see Gabriel et al., 2019 ). The role of affect is likely to be complex, potentially including reciprocal relationships occurring 
+over time, and its exact role in the recovery process remains obscured. The specific role of affect must be addressed in future research.  
+RQ13 What role does affect play in the recovery process? 
+Another potential shortcoming of the existing at-work recovery literature is the assumption that the effects of at-work recovery are 
+the same for all people. This includes individual differences as well as cultural aspects. For example, only 14 % of studies reviewed 
+included employees from outside of a western context. However, at-work recovery may be influenced by legal requirements, 
+governmental policies, and cultural values. For example, individuals from cultures with a long-term orientation may be prone to delay 
+gratification for a future they look forward to ( Hofstede, Hofstede, & Minkov, 2005 ). Hence, those with a long-term orientation may 
+find at-work recovery less useful than those with a short-term orientation. It would benefit the literature to examine more closely the 
+differences (or similarities) across a more diverse range of contexts. Similarly, as COR suggests, individuals who preserve a higher level 
+of resources are less vulnerable to the threat of resource loss since they have more resources to invest ( Hobfoll, 1989, 2002 ). Therefore, 
+individual differences between employees, such as levels of self-control capacity, workaholism ( Bakker, Demerouti, Oerlemans, & 
+Sonnentag, 2013 ), and age ( Sonnentag et al., 2017 ), may impact the relationship between at-work recovery and employee wellbeing, 
+work engagement, and job performance ( Steed et al., 2021 ; Venz et al., 2019 ).  
+RQ14 To what extent do individual differences moderate the recovery process? 
+While energetic activation is separated from physical energy reserves in the literature ( Quinn et al., 2012 ), it would be interesting 
+for future research to incorporate physiological aspects into the at-work recovery literature. For example, there is ample evidence to 
+indicate that sleep ( Sonnentag, Binnewies, & Mojza, 2008 ; Steed et al., 2021 ) and physical activity ( Wiese, Kuykendall, & Tay, 2018 ) 
+are effective methods for restoring energy and attaining recovery outside of work hours, though these remain difficult to implement in 
+workplaces. The physiological impact of nutrition and stimulants, most notably caffeine (e.g., Kim et al., 2017 ; Kim et al., 2018 ), on 
+recovery may be more applicable directions for future physiological research. These are often given as examples of break activities, 
+though the implication is consistently that these activities are helpful because they engender detachment from work and potentially 
+relatedness and enjoyment experiences ( Kim et al., 2017 ). However, considering both recovery and nutritional intake are closely tied 
+to physical energy, it would be interesting to draw the links between these topics more clearly. For example, drinking coffee in an office 
+may be a social break activity that brings about recovery experiences, but the simulating effects of caffeine may influence perceived 
+energy levels through a different pathway. Further research may wish to integrate these fields of research to form a holistic perspective 
+of at-work recovery inclusive of physiological and psychological energy management ( Quinn et al., 2012 ). Careful use of objective 
+physiological data will be important in discerning the relationship between physical energy and energetic activation in the recovery 
+process. These physiological directions for future research will also help verify the reasonable position put forward by Quinn et al. 
+(2012) concerning the distinction between physical energy and energetic activation.  
+RQ15 How do physiological factors including the intake of nutrition and caffeine influence the recovery process? 
+Meditation may likewise represent a fruitful direction for future recovery research. Meditation promises many benefits including 
+reduced stress, anxiety, and improved wellbeing ( Bartlett et al., 2019 ; Lomas, Medina, Ivtzan, Rupprecht, & Eiroa-Orosa, 2017 ) and is 
+also in concept highly aligned with the recovery experiences of detachment and relaxation. Given it is a simple and readily applicable 
+practice, unlike other physiological methods such as sleep and physical exercise, it may be important to further examine its effec -
+tiveness in workplace settings as a means of recovery.  
+RQ16 To what extent, and through which mechanisms does meditation practice result in recovery? 
+Finally, some have noted that recovery and energetic activation bears striking similarity to various theories of motivation with energy 
+at times being equated with motivation ( Quinn et al., 2012 ). For example, the links between basic psychological needs in SDT and 
+recovery experiences are striking and indicating potential unity between these concepts. For example, the basic psychological needs 
+(autonomy competence & relatedness) aligning perfectly with the recovery experiences of control, mastery, and relatedness, 
+respectively (somewhat intentionally, e.g., Bosch et al., 2018 ). Additionally, enjoyment is intimately tied to the concept of intrinsic 
+motivation within SDT, and meaningfulness is synonymous with identified motivation. These SDT constructs have also been closely 
+linked with many of the same outcomes commonly studied in at-work recovery, including vigor, stress, and burnout (see Van den 
+Broeck, Ferris, Chang, & Rosen, 2016 ; Van den Broeck, Howard, Van Vaerenbergh, Leroy, & Gagn ´e, 2021 ). According to SDT ( Ryan & 
+P.H.H. Chan et al.
+
+Journal of Vocational Behavior 137 (2022) 103747
+15
+Deci, 2000 ), these basic needs result in autonomous motivation which is characterized by internal willingness to pursue behaviors. 
+This parallels the recovery literature in which recovery experiences result in energetic activation, resulting in behavioral engagement 
+and wellbeing. Quinn et al. (2012) however argue that motivation is separate from energetic potential, with motivation including 
+broader considerations such as choosing direction, intensity, persistence, and termination of activities. In contrast, energetic potential 
+refers primarily to the available store of energetic resources available to fuel such behavior. This distinction is nuanced, and it could be 
+argued that both describe an individual's willingness to commit oneself to potentially strenuous activities. Greater integration of 
+motivation research, most notably SDT, will help shed light on this issue and regardless of whether these concepts are synonymous, 
+will ultimately progress our understanding of at-work recovery.  
+RQ17 Is the energy resource central to recovery synonymous with motivation? 
+8. Implications for managers and organizations 
+Based on the reviewed findings, most recovery activities and energy management strategies positively affect employees' outcomes, 
+most notable outcomes such as perceived vitality, reduced emotional exhaustion, and physical health benefits. While unsurprising, this 
+reaffirms the importance of break taking, energy management strategies, and encouraging employees to engage in at-work recovery. 
+Much work remains to be done before definitive practical recommendations and interventions can be made to enhance efficacy of 
+recovery at work. However, based on the existing literature reviewed here and recent results reported by Parker et al. (2021) , we can 
+recommend that managers and employees would benefit from viewing both sides of recovery, including both mitigating the depletion 
+of resources through energy management strategies facilitated through job design and crafting, as well as through direct recovery 
+during dedicated breaks. Recovery is not only achieved through break taking as many might assume. It is also managed through the 
+work itself. Both methods work to achieve the same goal of maintaining high levels of energetic potential, and as such both are worthy 
+of more practical attention in workplaces. In line with this recommendation, managers and leaders can facilitate the recovery of 
+employees by empowering them and providing them with a greater sense of autonomy. Autonomy has been found to be an essential 
+moderator in determining where break activities are experienced as recovery inducing or not ( Trougakos et al., 2014 ). Furthermore, 
+autonomy is likely a necessity for most energy management strategies which naturally rely on employees proactively taking steps to 
+mitigate the depletion of energetic potential. 
+9. Conclusion 
+This review article provides a conceptual framework through which to study at-work recovery. We situate the at-work recovery 
+literature within the broader recovery literature based upon overlapping mechanisms (i.e., recovery experiences), while also arguing 
+that recovery activities within the workplace are markedly different from other contexts and need dedicated research. We also 
+emphasize to a greater extent the two pathways through which recovery can be managed in workplaces, specifically reactive recovery 
+through break taking, and proactive mitigation of energy loss through energy management strategies. This framework helps organize 
+existing research and provides a range of research questions to guide the development of this young but functionally important field of 
+research. 
+CRediT authorship contribution statement 
+Phoenix H.H. Chan: Conceptualization, Methodology, Software, Validation, Formal analysis, Data curation, Writing – original 
+draft. Joshua Howard: Supervision, Writing – review & editing. Nathan Eva: Supervision, Project administration. Herman H.M. Tse: 
+Supervision, Resources. 
+Declaration of competing interest 
+The authors declare that they have no known competing financial interests or personal relationships that could have appeared to 
+influence the work reported in this paper. 
+Online Supplementary Materials via Open Science Framework 
+https://osf.io/ayxke/?view_only = 3f2b5c958ae24de09afda98560d5698d 
+References 
+Allen, T. D., Merlo, K., Lawrence, R. C., Slutsky, J., & Gray, C. E. (2021). Boundary management and work-nonwork balance while working from home. Applied 
+Psychology, 70 (1), 60 – 84 . 
+Arlinghaus, A., Lombardi, D. A., Courtney, T. K., Christiani, D. C., Folkard, S., & Perry, M. J. (2012). The effect of rest breaks on time to injury: A study on work-related 
+ladder-fall injuries in the United States. Scandinavian Journal of Work, Environment & Health, 38 (6), 560 – 567 . 
+Baker, R., Coenen, P., Howie, E., Lee, J., Williamson, A., & Straker, L. (2018). A detailed description of the short-term musculoskeletal and cognitive effects of 
+prolonged standing for office computer work. Ergonomics, 61 (7), 877 – 890 . 
+Bakker, A. B., Demerouti, E., Oerlemans, W., & Sonnentag, S. (2013). Workaholism and daily recovery: A day reconstruction study of leisure activities. Journal of 
+Organizational Behavior, 34 (1), 87 – 107 . 
+Balci, R., & Aghazadeh, F. (2003). The effect of work-rest schedules and type of task on the discomfort and performance of vdt users. Ergonomics, 46 (5), 455 – 465 . 
+P.H.H. Chan et al.
+
+Journal of Vocational Behavior 137 (2022) 103747
+16
+Balci, R., & Aghazadeh, F. (2004). Effects of exercise breaks on performance, muscular load, and perceived discomfort in data entry and cognitive tasks. Computers & 
+Industrial Engineering, 46 (3), 399 – 411 . 
+Bartlett, L., Martin, A., Neil, A. L., Memish, K., Otahal, P., Kilpatrick, M., & Sanderson, K. (2019). A systematic review and meta-analysis of workplace mindfulness 
+training randomized controlled trials. Journal of Occupational Health Psychology, 24 (1), 108 – 126 . 
+Basile, K. A., & Beauregard, T. A. (2016). Strategies for successful telework: How effective employees manage work/home boundaries. In Strategic HR review . 
+Beal, D. J. (2015). Esm 2.0: State of the art and future potential of experience sampling methods in organizational research. Annual Review of Organizational Psychology 
+and Organizational Behavior, 2 (1), 383 – 407 . 
+Bennett, A. A., Bakker, A. B., & Field, J. G. (2018). Recovery from work-related effort: A meta-analysis. Journal of Organizational Behavior, 39 (3), 262 – 275 . 
+Bennett, A. A., Gabriel, A. S., & Calderwood, C. (2020). Examining the interplay of micro-break durations and activities for employee recovery: A mixed-methods 
+investigation. Journal of Occupational Health Psychology, 25 (2), 126 – 142 . 
+Berman, E. M., & West, J. P. (2016). The effective manager... Takes a break. Review of Public Personnel Administration, 27 (4), 380 – 400 . 
+Blasche, G., Pasalic, S., Baub ¨ock, V. M., Haluza, D., & Schoberberger, R. (2017). Effects of rest-break intention on rest-break frequency and work-related fatigue. 
+Human Factors, 59 (2), 289 – 298 . 
+Bosch, C., Sonnentag, S., & Pinck, A. S. (2018). What makes for a good break? A diary study on recovery experiences during lunch break. Journal of Occupational and 
+Organizational Psychology, 91 (1), 134 – 157 . 
+Bosch, C., & Sonnentag, S. (2019). Should I take a break? A daily reconstruction study on predicting micro-breaks at work. International Journal of Stress Management, 
+26 (4), 378 . 
+Bourdeau, S., Ollier-Malaterre, A., & Houlfort, N. (2019). Not all work-life policies are created equal: Career consequences of using enabling versus enclosing work-life 
+policies. Academy of Management Review, 44 (1), 172 – 193 . 
+Calderwood, C., Gabriel, A. S., Ten Brummelhuis, L. L., Rosen, C. C., & Rost, E. A. (2020). Understanding the relationship between prior to end-of-workday physical 
+activity and work – life balance: A within-person approach. Journal of Applied Psychology . 
+Celestine, N. A., & Yeo, G. (2021). Having some fun with it: A theoretical review and typology of activity-based play-at-work. Journal of Organizational Behavior, 42 (2), 
+252 – 268 . 
+Chaikumarn, M., Nakphet, N., & Janwantanakul, P. (2018). Impact of rest-break interventions on the neck and shoulder posture of symptomatic vdu operators during 
+prolonged computer work. International Journal of Occupational Safety and Ergonomics, 24 (2), 251 – 259 . 
+Chong, S., Kim, Y. J., Lee, H. W., Johnson, R. E., & Lin, S. H. J. (2020). Mind your own break! The interactive effect of workday respite activities and mindfulness on 
+employee outcomes via affective linkages.  Organizational Behavior and Human Decision Processes, 159 , 64 – 77 . 
+Coffeng, J. K., van Sluijs, E. M., Hendriksen, I. J., van Mechelen, W., & Boot, C. R. (2015). Physical activity and relaxation during and after work are independently 
+associated with the need for recovery. Journal of Physical Activity & Health, 12 (1) . 
+Cooper, B., Eva, N., Fazlelahi, F. Z., Newman, A., Lee, A., & Obschonka, M. (2020). Common method variance in vocational behavior research: Reviewing the state of 
+the literature. Journal of Vocational Behavior, 121 , Article 103472 . 
+Dababneh, A. J., Swanson, N., & Shell, R. L. (2001). Impact of added rest breaks on the productivity and well being of workers. Ergonomics, 44 (2), 164 – 174 . 
+Dai, H., Milkman, K. L., Hofmann, D. A., & Staats, B. R. (2015). The impact of time at work and time off from work on rule compliance: The case of hand hygiene in 
+health care. Journal of Applied Psychology, 100 (3), 846 – 862 . 
+de Bloom, J., Kinnunen, U., & Korpela, K. (2014). Exposure to nature versus relaxation during lunch breaks and recovery from work. BMC Public Health, 14 (1) . 
+de Bloom, J., Kinnunen, U., & Korpela, K. (2015). Recovery processes during and after work: Associations with health, work engagement, and job performance. 
+Journal of Occupational and Environmental Medicine, 57 (7), 732 – 742 . 
+de Bloom, J., Kompier, M., Geurts, S., De Weerth, C., Taris, T., & Sonnentag, S. (2008). Do we recover from vacation? Meta-analysis of vacation effects on health and 
+well-being. Journal of Occupational Health, 51 (1), 13 – 25 . 
+de Bloom, J., Sianoja, M., Korpela, K., Tuomisto, M., Lilja, A., Geurts, S., & Kinnunen, U. (2017). Effects of park walks and relaxation exercises during lunch breaks on 
+recovery from job stress: Two randomized controlled trials. Journal of Environmental Psychology, 51 , 14 – 30 . 
+Demerouti, E., Bakker, A. B., Sonnentag, S., & Fullagar, C. J. (2012). Work-related flow and energy at work and at home: A study on the role of daily recovery. Journal 
+of Organizational Behavior, 33 (2), 276 – 295 . 
+Dorion, D., & Darveau, S. (2013). Do micropauses prevent surgeon ’ s fatigue and loss of accuracy associated with prolonged surgery? An experimental prospective 
+study. Journal of Vascular Surgery, 57 (4), 1173 . 
+Engelmann, C., Schneider, M., Kirschbaum, C., Grote, G., Dingemann, J., Schoof, S., & Ure, B. M. (2011). Effects of intraoperative breaks on mental and somatic 
+operator fatigue: A randomized clinical trial. Surgical Endoscopy, 25 (4), 1245 – 1250 . 
+Faucett, J., Meyers, J., Miles, J., Janowitz, I., & Fathallah, F. (2007). Rest break interventions in stoop labor tasks. Applied Ergonomics, 38 (2), 219 – 226 . 
+Fisher, C. D., & To, M. L. (2012). Using experience sampling methodology in organizational behavior. Journal of Organizational Behavior, 33 (7), 865 – 877 . 
+Fredrickson, B. L. (2004). The broaden – and – build theory of positive emotions. Philosophical Transactions of the Royal Society of London. Series B: Biological Sciences, 359 
+(1449), 1367 – 1377 . 
+Fritz, C. (2012). Coffee breaks don ’ t boost productivity after all. Harvard Business Review, 90 (5), 34 – 35 . 
+Fritz, C., Ellis, A. M., Demsky, C. A., Lin, B. C., & Guros, F. (2013). Embracing work breaks. Organizational Dynamics, 42 (4), 274 – 280 . 
+Fritz, C., Lam, C. F., & Spreitzer, G. M. (2011). It's the little things that matter: An examination of knowledge workers' energy management. Academy of Management 
+Perspectives, 25 (3) . 
+Gabriel, A. S., Podsakoff, N. P., Beal, D. J., Scott, B. A., Sonnentag, S., Trougakos, J. P., & Butts, M. M. (2019). Experience sampling methods: A discussion of critical 
+trends and considerations for scholarly advancement. Organizational Research Methods, 22 (4), 969 – 1006 . 
+Galinsky, T., Swanson, N., Sauter, S., Dunkin, R., Hurrell, J., & Schleifer, L. (2007). Supplementary breaks and stretching exercises for data entry operators: A follow- 
+up field study. American Journal of Industrial Medicine, 50 (7), 519 – 527 . 
+Geurts, S. A., & Sonnentag, S. (2006). Recovery as an explanatory mechanism in the relation between acute stress reactions and chronic health impairment. 
+Scandinavian Journal of Work, Environment & Health, 32 (6) . 
+Hackman, J. R., & Oldham, G. R. (1976). Motivation through the design of work: Test of a theory. Organizational Behavior & Human Performance, 16 (2), 250 – 279 . 
+Hahn, V. C., Binnewies, C., Sonnentag, S., & Mojza, E. J. (2011). Learning how to recover from job stress: Effects of a recovery training program on recovery, recovery- 
+related self-efficacy, and well-being. Journal of Occupational Health Psychology, 16 (2), 202 – 216 . 
+Hallbeck, M. S., Lowndes, B. R., Bingener, J., Abdelrahman, A. M., Yu, D., Bartley, A., & Park, A. E. (2017). The impact of intraoperative microbreaks with exercises on 
+surgeons: A multi-center cohort study. Applied Ergonomics, 60 , 334 – 341 . 
+Hayashi, M., Chikazawa, Y., & Hori, T. (2004). Short nap versus short rest: Recuperative effects during vdt work. Ergonomics, 47 (14), 1549 – 1560 . 
+Hobfoll, S. E. (1989). Conservation of resources: A new attempt at conceptualizing stress . American Psychologist .  
+Hobfoll, S. E. (2002). Social and psychological resources and adaptation. Review of General Psychology, 6 (4), 307 – 324 . 
+Hofstede, G., Hofstede, G. J., & Minkov, M. (2005). Cultures and organizations: Software of the mind (Vol. 2). Citeseer .  
+Hunter, E. M., & Wu, C. (2016). Give me a better break: Choosing workday break activities to maximize resource recovery. Journal of Applied Psychology, 101 (2), 
+302 – 311 . 
+Hyv ¨onen, K., Tornroos, K., Salonen, K., Korpela, K., Feldt, T., & Kinnunen, U. (2018). Profiles of nature exposure and outdoor activities associated with occupational 
+well-being among employees. Frontiers in Psychology, 9 , 754 . 
+Jaber, M. Y., & Neumann, W. P. (2010). Modelling worker fatigue and recovery in dual-resource constrained systems. Computers & Industrial Engineering, 59 (1), 75 – 84 . 
+Kelliher, C., Richardson, J., & Boiarintseva, G. (2019). All of work? All of life? Reconceptualising work-life balance for the 21st century. Human Resource Management 
+Journal, 29 (2), 97 – 112 . 
+Kennedy, G., & Ball, H. (2007). Power break-a brief hypnorelaxation program to reduce work-related fatigue and improve work satisfaction, productivity, and well- 
+being. Australian Journal of Clinical and Experimental Hypnosis, 35 (2) . 
+P.H.H. Chan et al.
+
+Journal of Vocational Behavior 137 (2022) 103747
+17
+Kim, S., Park, Y., & Niu, Q. (2017). Micro-break activities at work to recover from daily work demands. Journal of Organizational Behavior, 38 (1), 28 – 44 . 
+Kim, S., Park, Y., & Headrick, L. (2018). Daily micro-breaks and job performance: General work engagement as a cross-level moderator. Journal of Applied Psychology, 
+103 (7), 772 – 786 . 
+Kim, S., Furst-Holloway, S., Hollensbe, E., Masterson, S., Sprinkle, T., & Bologna, D. (2019). A qualitative study of “ online ” work breaks. Organization Management 
+Journal, 16 (4), 235 – 250 . 
+Kim, S., Cho, S., & Park, Y. (2022). Daily microbreaks in a self-regulatory resources lens: Perceived health climate as a contextual moderator via microbreak 
+autonomy. Journal of Applied Psychology., 107 (1), 60 – 77 . 
+Kinnunen, U., Feldt, T., de Bloom, J., & Korpela, K. (2015). Patterns of daily energy management at work: Relations to employee well-being and job characteristics. 
+International Archives of Occupational and Environmental Health, 88 (8), 1077 – 1086 . 
+Krajewski, J., Wieland, R., & Sauerland, M. (2010). Regulating strain states by using the recovery potential of lunch breaks. Journal of Occupational Health Psychology, 
+15 (2), 131 . 
+Kühnel, J., Zacher, H., De Bloom, J., & Bledow, R. (2017). Take a break! Benefits of sleep and short breaks for daily work engagement.  European Journal of Work and 
+Organizational Psychology, 26 (4), 481 – 491 . 
+Largo-Wight, E., O ’ Hara, B. K., & Chen, W. W. (2016). The efficacy of a brief nature sound intervention on muscle tension, pulse rate, and self-reported stress: Nature 
+contact micro-break in an office or waiting room. HERD: Health Environments Research & Design Journal, 10 (1), 45 – 51 . 
+Largo-Wight, E., Wlyudka, P. S., Merten, J. W., & Cuvelier, E. A. (2017). Effectiveness and feasibility of a 10-minute employee stress intervention: Outdoor booster 
+break. Journal of Workplace Behavioral Health, 32 (3), 159 – 171 . 
+Lee, K. E., Williams, K. J. H., Sargent, L. D., Williams, N. S. G., & Johnson, K. A. (2015). 40-Second green roof views sustain attention: The role of micro-breaks in 
+attention restoration. Journal of Environmental Psychology, 42 , 182 – 189 . 
+Lilley, R., Feyer, A. M., Kirk, P., & Gander, P. (2002). A survey of forest workers in New Zealand: Do hours of work, rest, and recovery play a role in accidents and 
+injury? Journal of Safety Research, 33 (1), 53 – 71 . 
+Lim, J., & Kwok, K. (2016). The effects of varying break length on attention and time on task. Human Factors, 58 (3), 472 – 481 . 
+Lomas, T., Medina, J. C., Ivtzan, I., Rupprecht, S., & Eiroa-Orosa, F. J. (2017). The impact of mindfulness on the wellbeing and performance of educators: A systematic 
+review of the empirical literature. Teaching and Teacher Education, 61 , 132 – 141 . 
+Lombardi, D. A., Jin, K., Courtney, T. K., Arlinghaus, A., Folkard, S., Liang, Y., & Perry, M. J. (2014). The effects of rest breaks, work shift start time, and sleep on the 
+onset of severe injury among workers in the People ’ s Republic of China. Scandinavian Journal of Work, Environment & Health , 146 – 155 . 
+McLean, L., Tingley, M., Scott, R. N., & Rickards, J. (2001). Computer terminal work and the benefit of microbreaks. Applied Ergonomics, 13 . 
+Meijman, T. F., & Mulder, G. (1998). Psychological aspects of workload. In Handbook of work and organizational psychology . 
+Op den Kamp, E. M., Tims, M., Bakker, A. B., & Demerouti, E. (2018). Proactive vitality management in the work context: Development and validation of a new 
+instrument. European Journal of Work and Organizational Psychology, 27 (4), 493 – 505 . 
+Oprea, B. T., Barzin, L., Vîrg ˘a, D., Iliescu, D., & Rusu, A. (2019). Effectiveness of job crafting interventions: A meta-analysis and utility analysis. European Journal of 
+Work and Organizational Psychology, 28 (6), 723 – 741 . 
+Osama, M., Jan, M. B. A., & Darain, H. (2015). A randomized controlled trial comparing the effects of rest breaks and exercise breaks in reducing musculoskeletal 
+discomfort. Annals of Allied Health Sciences, 1 (2), 30 – 34 . 
+Park, A. E., Zahiri, H. R., Hallbeck, M. S., Augenstein, V., Sutton, E., Yu, D., & Bingener, J. (2017). Intraoperative “ micro breaks ” with targeted stretching enhance 
+surgeon physical function and mental focus. Annals of Surgery, 265 (2), 340 – 346 . 
+Parker, S. K., Van den Broeck, A., & Holman, D. (2017a). Work design influences: A synthesis of multilevel factors that affect the design of jobs. Academy of 
+Management Annals, 11 (1), 267 – 308 . 
+Parker, S. L., Dawson, N., Van den Broeck, A., Sonnentag, S., & Neal, A. (2021). Employee motivation profiles, energy levels, and approaches to sustaining energy: A 
+two-wave latent-profile analysis. Journal of Vocational Behavior, 131 , Article 103659 . 
+Parker, S. L., Zacher, H., de Bloom, J., Verton, T. M., & Lentink, C. R. (2017b). Daily use of energy management strategies and occupational well-being: The 
+moderating role of job demands. Frontiers in Psychology, 8 , 1477 . 
+Petelczyc, C. A., Capezio, A., Wang, L., Restubog, S. L. D., & Aquino, K. (2018). Play at work: An integrative review and agenda for future research. Journal of 
+Management, 44 (1), 161 – 190 . 
+Phipps-Nelson, J. O., Redman, J. R., & Rajaratnam, S. M. (2011). Temporal profile of prolonged, night-time driving performance: Breaks from driving temporarily 
+reduce time-on-task fatigue but not sleepiness. Journal of Sleep Research, 20 (3), 404 – 415 . 
+Qin, X., Huang, M., Johnson, R. E., Hu, Q., & Ju, D. (2018). The short-lived benefits of abusive supervisory behavior for actors: An investigation of recovery and work 
+engagement. Academy of Management Journal, 61 (5), 1951 – 1975 . 
+Quinn, R. W., Spreitzer, G. M., & Lam, C. F. (2012). Building a sustainable model of human energy in organizations: Exploring the critical role of resources. Academy of 
+Management Annals, 6 (1), 337 – 396 . 
+Rhee, H., & Kim, S. (2016). Effects of breaks on regaining vitality at work: An empirical comparison of ‘conventional ’ and ‘smart phone ’ breaks. Computers in Human 
+Behavior, 57 , 160 – 167 . 
+Rivkin, W., Diestel, S., & Schmidt, K. H. (2015). Affective commitment as a moderator of the adverse relationships between day-specific self-control demands and 
+psychological well-being. Journal of Vocational Behavior, 88 , 185 – 194 . 
+Rivkin, W., Diestel, S., & Schmidt, K. H. (2018). Which daily experiences can foster well-being at work? A diary study on the interplay between flow experiences, 
+affective commitment, and self-control demands. Journal of Occupational Health Psychology, 23 (1), 99 – 111 . 
+Rogers, A. E., Hwang, W. T., & Scott, L. D. (2004). The effects of work breaks on staff nurse performance. JONA:The Journal of Nursing Administration, 34 (11) . 
+Rudolph, C. W., Katz, I. M., Lavigne, K. N., & Zacher, H. (2017). Job crafting: A meta-analysis of relationships with individual differences, job characteristics, and work 
+outcomes. Journal of Vocational Behavior, 102 , 112 – 138 . 
+Ryan, R. M., & Deci, E. L. (2000). Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being. American Psychologist, 55 
+(1), 68 – 78 . 
+Ryan, R. M., & Deci, E. L. (2017). Self-determination theory: Basic psychological needs in motivation, development, and wellness . Guilford Publications .  
+Schulz, A. S., de Bloom, J., & Kinnunen, U. (2017). Workaholism and daily energy management at work: Associations with self-reported health and emotional 
+exhaustion. Industrial Health, 55 (3), 252 . 
+Sheahan, P. J., Diesbourg, T. L., & Fischer, S. L. (2016). The effect of rest break schedule on acute low back pain development in pain and non-pain developers during 
+seated work. Applied Ergonomics, 53 , 64 – 70 . 
+Short, J. (2009). The art of writing a review article. Journal of Management, 35 (6), 1312 – 1317 . 
+Sianoja, M., Syrek, C. J., de Bloom, J., Korpela, K., & Kinnunen, U. (2018). Enhancing daily well-being at work through lunchtime park walks and relaxation exercises: 
+Recovery experiences as mediators. Journal of Occupational Health Psychology, 23 (3), 428 – 442 . 
+Sluiter, J. K., Frings-Dresen, M. H., Van Der Beek, A. J., & Meijman, T. F. (2001). The relation between work-induced neuroendocrine reactivity and recovery, 
+subjective need for recovery, and health status. Journal of Psychosomatic Research, 50 (1), 29 – 37 . 
+Sona, B., Dietl, E., & Steidle, A. (2019). Recovery in sensory-enriched break environments: Integrating vision, sound and scent into simulated indoor and outdoor 
+environments. Ergonomics, 62 (4), 521 – 536 . 
+Sonnentag, S. (2001). Work, recovery activities, and individual well-being: A dairy study. Journal of Occupational Health Psychology, 6 (3), 196 – 210 . 
+Sonnentag, S. (2003). Recovery, work engagement, and proactive behavior: A new look at the interface between nonwork and work. Journal of Applied Psychology, 88 
+(3), 518 – 528 . 
+Sonnentag, S. (2018). The recovery paradox: Portraying the complex interplay between job stressors, lack of recovery, and poor well-being. Research in Organizational 
+Behavior, 38 , 169 – 185 . 
+P.H.H. Chan et al.
+
+Journal of Vocational Behavior 137 (2022) 103747
+18
+Sonnentag, S., & Binnewies, C. (2013). Daily affect spillover from work to home: Detachment from work and sleep as moderators. Journal of Vocational Behavior, 83 (2), 
+198 – 208 . 
+Sonnentag, S., Binnewies, C., & Mojza, E. J. (2008). "Did you have a nice evening?" a day-level study on recovery experiences, sleep, and affect. Journal of Applied 
+Psychology, 93 (3), 674 – 684 . 
+Sonnentag, S., & Fritz, C. (2007). The recovery experience questionnaire: Development and validation of a measure for assessing recuperation and unwinding from 
+work. Journal of Occupational Health Psychology, 12 (3), 204 – 221 . 
+Sonnentag, S., & Fritz, C. (2015). Recovery from job stress: The stressor-detachment model as an integrative framework. Journal of Organizational Behavior, 36 (S1), 
+S72 – S103 . 
+Sonnentag, S., Venz, L., & Casper, A. (2017). Advances in recovery research: What have we learned? What should be done next? Journal of Occupational Health 
+Psychology, 22 (3), 365 – 380 . 
+Steed, L. B., Swider, B. W., Keem, S., & Liu, J. T. (2021). Leaving work at work: A meta-analysis on employee recovery from work. Journal of Management, 47 (4), 
+867 – 897 . 
+Steidle, A., Gonzalez-Morales, M. G., Hoppe, A., Michel, A., & O ’ shea, D. (2017). Energizing respites from work: A randomized controlled study on respite 
+interventions. European Journal of Work and Organizational Psychology, 26 (5), 650 – 662 . 
+Takahashi, M., Nakata, A., Haratani, T., Ogawa, Y., & Arito, H. (2004). Post-lunch nap as a worksite intervention to promote alertness on the job. Ergonomics, 47 (9), 
+1003 – 1013 . 
+Taylor, W. C., King, K. E., Shegog, R., Paxton, R. J., Evans-Hudnall, G. L., Rempel, D. M., & Yancey, A. K. (2013). Booster breaks in the workplace: Participants' 
+perspectives on health-promoting work breaks. Health Education Research, 28 (3), 414 – 425 . 
+Taylor, W. C., Paxton, R. J., Shegog, R., Coan, S. P., Dubin, A., Page, T. F., & Rempel, D. M. (2016). Impact of booster breaks and computer prompts on physical 
+activity and sedentary behavior among desk-based workers: A cluster-randomized controlled trial. Preventing Chronic Disease, 13 , E155 . 
+ten Brummelhuis, L. L., & Trougakos, J. P. (2014). The recovery potential of intrinsically versus extrinsically motivated off-job activities. Journal of Occupational and 
+Organizational Psychology, 87 (1), 177 – 199 . 
+Torrente, P., Kinnunen, U., Sianoja, M., de Bloom, J., Korpela, K., Tuomisto, M. T., & Lindfors, P. (2017). The effects of relaxation exercises and park walks during 
+workplace lunch breaks on physiological recovery. Scandinavian Journal of Work and Organizational Psychology, 2 (1) . 
+Trougakos, J. P., Beal, D. J., Green, S. G., & Weiss, J. M. (2008). Making the break count-an episodic examination of recovery activities, emotional experiences, and 
+positive affective displays. Academy of Management Journal, 51 (1) . 
+Trougakos, J. P., & Hideg, I. (2009). Research in occupational stress and well-being. In Current perspectives on job-stress recovery . 
+Trougakos, J. P., Hideg, I., Cheng, B. H., & Beal, D. J. (2014). Lunch breaks unpacked: The role of autonomy as a moderator of recovery during lunch. Academy of 
+Management Journal, 57 (2), 405 – 421 . 
+Tucker, P., Folkard, S., & Macdonald, I. (2003). Rest breaks and accident risk. The Lancet, 361 (9358) . 
+Tucker, P., Lombardi, D., Smith, L., & Folkard, S. (2006). The impact of rest breaks on temporal trends in injury risk. Chronobiology International, 23 (6), 1423 – 1434 . 
+van den Berg, J., & Roosen, S. (2018). Two faces of employee inactivity: Procrastination and recovery. Journal of Prevention & Intervention in the Community, 46 (3), 
+295 – 307 . 
+Van den Broeck, A., Ferris, D. L., Chang, C.-H., & Rosen, C. C. (2016). A review of self-determination theory's basic psychological needs at work. Journal of 
+Management, 42 (5), 1195 – 1229 . 
+Van den Broeck, A., Howard, J. L., Van Vaerenbergh, Y., Leroy, H., & Gagn ´e, M. (2021). Beyond intrinsic and extrinsic motivation: A meta-analysis on self- 
+determination theory's multidimensional conceptualization of work motivation. Organizational Psychology Review, 11 (3), 240 – 273 . 
+van den Heuvel, S. G., de Looze, M. P., Hildebrandt, V. H., & Th ´e, K. H. (2003). Effects of software programs stimulating regular breaks and exercises on work-related 
+neck and upper-limb disorders. Scandinavian Journal of Work, Environment & Health , 106 – 116 . 
+van Hooff, M. L., & Geurts, S. A. (2015). Need satisfaction and employees' recovery state at work: A daily diary study. Journal of Occupational Health Psychology, 20 (3), 
+377 – 387 . 
+von Dreden, C., & Binnewies, C. (2017). Choose your lunch companion wisely: The relationships between lunch break companionship, psychological detachment, and 
+daily vigour. European Journal of Work and Organizational Psychology, 26 (3), 356 – 372 . 
+Venz, L., Bosch, C., Pinck, A. S., & Sonnentag, S. (2019). Make it your break! Benefits of person-break fit for post-break affect.  Occupational Health Science, 3 (2), 
+167 – 186 . 
+Virtanen, A., Van Laethem, M., de Bloom, J., & Kinnunen, U. (2021). Drammatic breaks: Break recovery experiences as mediators between job demands and affect in 
+the afternoon and evening. Stress and Health, 37 (4), 801 – 818 . 
+Watling, C. N., Smith, S. S., & Horswill, M. S. (2014). Stop and revive? The effectiveness of nap and active rest breaks for reducing driver sleepiness. Psychophysiology, 
+51 (11), 1131 – 1138 . 
+Wiese, C. W., Kuykendall, L., & Tay, L. (2018). Get active? A meta-analysis of leisure-time physical activity and subjective well-being. The Journal of Positive 
+Psychology, 13 (1), 57 – 66 . 
+Wollseiffen, P., Ghadiri, A., Scholz, A., Struder, H. K., Herpers, R., Peters, T., & Schneider, S. (2016). Short bouts of intensive exercise during the workday have a 
+positive effect on neuro-cognitive performance. Stress and Health, 32 (5), 514 – 523 . 
+World Health Organization. (2019). Burn-out an "occupational phenomenon": International classification of diseases . from. World Health Organization https://www.who. 
+int/mental_health/evidence/burn-out/en/ . 
+Wu, J., Mei, W., Liu, L., & Ugrin, J. C. (2020). The bright and dark sides of social cyberloafing: Effects on employee mental health in China. Journal of Business 
+Research, 112 , 56 – 64 . 
+Zacher, H., Brailsford, H. A., & Parker, S. L. (2014). Micro-breaks matter: A diary study on the effects of energy management strategies on occupational well-being. 
+Journal of Vocational Behavior, 85 (3), 287 – 297 . 
+Zhu, Z., Kuykendall, L., & Zhang, X. (2019). The impact of within-day work breaks on daily recovery processes: An event-based pre-/post-experience sampling study. 
+Journal of Occupational and Organizational Psychology, 92 (1), 191 – 211 . 
+Phoenix H. H. Chan is a Ph.D. candidate of the Department of Management at the Monash Business School. She obtained her Bachelor ’ s degree from UCLA and MBA 
+degree from the University of Macau. Her research interests include work recovery, self-determination theory, leader energy management, multilevel research, and daily 
+diary studies. 
+Joshua Howard is a Senior Lecturer in the Department of Management at the Monash Business School. He obtained his Ph.D. from the University of Western Australia. 
+His research specifications include self-determination theory, human motivation, meta-analysis, psychometrics, and profile analysis. 
+Nathan Eva is an Associate Professor in the Department of Management at Monash Business School. His work examines post-heroic theories of leadership (servant, 
+ethical, collective) and how they have profound and lasting effects on follower and organizational performance, innovation, and helping behaviors. His research 
+challenges the idea of heroic leadership and argues we need to rethink how we lead and what leadership behaviors we should reward. His peer-reviewed work appears in 
+outlets such as The Leadership Quarterly, Human Resource Management, and Journal of Business Ethics. Prof. Eva is a committee member of the Network of Leadership 
+Scholars and a facilitator for the International Leadership Association's Leadership Education Academy. 
+P.H.H. Chan et al.
+
+Journal of Vocational Behavior 137 (2022) 103747
+19
+Herman H. M. Tse is an Associate Professor in Leadership and also the Director of the Early Career Researchers Network in the Monash Business School. He obtained his 
+PhD from the University of Queensland. His research interests include leadership effectiveness, team development, emotions research, multilevel research and Chinese 
+management issues. Herman has authored more than 75 publications including 26 journal articles (21 out of 26–80 % are in the A* and A ABDC-listed journals), 7 book 
+chapters (5 out of 7–71 % are on the top-ranked publisher list), 19 refereed/published conference papers, 20 refereed/unpublished conference papers, 2 research reports 
+and 8 practitioners' articles. He has received 13 prestigious national and international research awards such as the Australian and New Zealand Academy of Man -
+agement's (ANZAM) Early Career Researcher Award, ANZAM Best Doctoral Student Paper Award, ANZAM Best Paper Awards, Griffith University’s Teaching Citation 
+Award, Monash Business School's Research Excellence Award and the US Center for Creative Leadership’s Kenneth Clark Leadership Research Award. His work has 
+appeared in internationally respected books such as Oxford Handbook of Leader-Member Exchange, Encyclopedia of Human Resource Management, Research Companion to 
+Emotions in Organizations, Research on emotion in organizations: The effect of affect in organizational settings, and also journals such as the Journal of Applied Psychology, the 
+Human Resource Management, the Journal of Business Ethics, the Leadership Quarterly, the Journal of Organizational Behavior, the Journal of Business Research, the Journal of 
+Occupational and Organizational Psychology, the Group and Organization Management, the Journal of Management Organization, the Leadership and Organizational Devel -
+opment Journal and the Australian Journal of Psychology. Despite of his academic research, Herman has been involved in various research-based industry-based projects 
+and corporate training programs in Australia and China. He conducted a project on leadership frameworks and team effectiveness using data collected from two major 
+banks and a large family-based restaurants in Queensland. The research findings were used to inform the leadership development for branch managers and team 
+effectiveness. He also undertook projects with the Call Centres and Mobile Sales department of two large Chinese telecommunication services companies, investigating 
+the practical implications of leadership effectiveness and employee turnover. Herman has recently taken the initiative to set up an Australian Chinese Management 
+Research Group – a collective of academics and industry representatives leveraging their cultural capital that can assist Australian and Chinese businesses to capitalize 
+on the China Australia Free Trade Agreement. 
+P.H.H. Chan et al.
