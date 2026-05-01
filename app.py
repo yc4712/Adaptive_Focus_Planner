@@ -4,23 +4,90 @@ from typing import Any
 
 import gradio as gr
 
+from config import MEMORY_PATH, SESSION_LOG_PATH
+from memory.memory_updater import append_session_log, update_structured_memory
 from planner.block_generator import format_plan
 from planner.planner_orchestrator import build_planner_bundle
 from planner.replanning_agent import replan_after_feedback
 
-PLANNER_OPTIONS = [
-    ("Fixed 25/5", "fixed_25"),
-    ("Fixed 50/10", "fixed_50"),
-    ("Rule-Based Adaptive", "rule_based"),
-    ("Hard-Coded Personalized", "hardcoded_personalized"),
-    ("Generic LLM", "generic_llm"),
-    ("Personalized LLM", "personalized_llm"),
-]
+# ---------------------------------------------------------------------------
+# Layout description
+# ---------------------------------------------------------------------------
+
+# Order drives both the success-path output tuple and the error placeholders.
+# Each entry: (planner_key, label, also_show_rationale).
+OUTPUT_LAYOUT: tuple[tuple[str, str, bool], ...] = (
+    ("fixed_25",                "Baseline A: Fixed 25/5",                   False),
+    ("fixed_50",                "Baseline B: Fixed 50/10",                  False),
+    ("rule_based",              "Baseline C: Rule-Based Adaptive",          False),
+    ("hardcoded_personalized",  "Hard-Coded Personalized Planner",          True),
+    ("llm_only",                "Ablation 1: LLM Only",                     True),
+    ("llm_memory",              "Ablation 2: LLM + Memory",                 True),
+    ("llm_retrieval",           "Ablation 3: LLM + Retrieval",              True),
+    ("llm_full",                "Ablation 4: LLM + Memory + Retrieval",     True),
+)
+
+# Choices for the replanning dropdown (one per planner shown above).
+PLANNER_CHOICES = [(label, key) for key, label, _ in OUTPUT_LAYOUT]
 
 
 PlannerBundle = dict[str, Any]
-PlanBlock = dict[str, Any]
 
+
+# ---------------------------------------------------------------------------
+# Output formatting
+# ---------------------------------------------------------------------------
+
+def _flatten_bundle_outputs(bundle: PlannerBundle, evidence_text: str) -> tuple:
+    outputs: list[Any] = []
+    for key, _, show_rationale in OUTPUT_LAYOUT:
+        planner = bundle.get(key, {})
+        outputs.append(format_plan(planner.get("plan", [])))
+        if show_rationale:
+            outputs.append(planner.get("rationale", ""))
+    outputs.append(evidence_text)
+    outputs.append(bundle)
+    return tuple(outputs)
+
+
+def _error_outputs(message: str) -> tuple:
+    outputs: list[Any] = []
+    for _, _, show_rationale in OUTPUT_LAYOUT:
+        outputs.append(message)
+        if show_rationale:
+            outputs.append(message)
+    outputs.append(message)
+    outputs.append({})
+    return tuple(outputs)
+
+
+def _format_evidence(evidence: dict[str, Any]) -> str:
+    memory_lines = "\n".join(
+        f"- {item['text']} (score={item.get('score', 0)})"
+        for item in evidence.get("memory_items", [])
+    ) or "- None"
+
+    rag_lines = "\n".join(
+        f"- chunk_id={item.get('chunk_id')} | "
+        f"score={round(float(item.get('score', 0.0)), 4)}\n"
+        f"  title={item.get('title', '')}\n"
+        f"  text={item.get('text', '')[:500]}"
+        for item in evidence.get("rag_evidence", [])
+    ) or "- None"
+
+    return (
+        "Relevant memory\n"
+        f"{memory_lines}\n\n"
+        "RAG query\n"
+        f"{evidence.get('rag_query', 'None')}\n\n"
+        "Retrieved RAG evidence\n"
+        f"{rag_lines}"
+    )
+
+
+# ---------------------------------------------------------------------------
+# Button handlers
+# ---------------------------------------------------------------------------
 
 def safe_build_bundle(
     user_id: str,
@@ -28,7 +95,7 @@ def safe_build_bundle(
     time_of_day: str,
     energy: int,
     last_outcome: str,
-) -> tuple[str, ...]:
+) -> tuple:
     try:
         bundle = build_planner_bundle(
             user_id=user_id,
@@ -38,49 +105,10 @@ def safe_build_bundle(
             last_outcome=last_outcome,
         )
     except Exception as error:
-        message = f"Planner error: {error}"
-        return (
-            message,
-            message,
-            message,
-            message,
-            message,
-            message,
-            message,
-            message,
-            message,
-            message,
-            {},
-        )
+        return _error_outputs(f"Planner error: {error}")
 
-    evidence = bundle["evidence"]
-    evidence_text = "Relevant memory\n" + "\n".join(
-        f"- {item['text']} (score={item.get('score', 0)})"
-        for item in evidence["memory_items"]
-    )
-    evidence_text += "\n\nRetrieved knowledge\n" + "\n".join(
-        f"- {item['text']} (score={item.get('score', 0)})"
-        for item in evidence["knowledge_items"]
-    )
-
-    return (
-        format_plan(bundle["fixed_25"]["plan"]),
-        format_plan(bundle["fixed_50"]["plan"]),
-        format_plan(bundle["rule_based"]["plan"]),
-        format_plan(bundle["hardcoded_personalized"]["plan"]),
-        bundle["hardcoded_personalized"]["rationale"],
-        format_plan(bundle["generic_llm"]["plan"]),
-        bundle["generic_llm"]["rationale"],
-        format_plan(bundle["personalized_llm"]["plan"]),
-        bundle["personalized_llm"]["rationale"],
-        evidence_text,
-        bundle,
-    )
-
-
-def _plan_from_state(bundle: PlannerBundle, planner_key: str) -> list[PlanBlock]:
-    planner = bundle.get(planner_key, {})
-    return planner.get("plan", [])
+    evidence_text = _format_evidence(bundle.get("evidence", {}))
+    return _flatten_bundle_outputs(bundle, evidence_text)
 
 
 def run_replan(
@@ -97,7 +125,7 @@ def run_replan(
     if not bundle:
         return "Generate an initial plan first.", ""
 
-    current_plan = _plan_from_state(bundle, planner_key)
+    current_plan = bundle.get(planner_key, {}).get("plan", [])
     if not current_plan:
         return "Selected planner has no available plan.", ""
 
@@ -113,79 +141,140 @@ def run_replan(
             actual_sustainable_focus=actual_sustainable_focus,
             notes=notes,
         )
-        return format_plan(revised_plan), rationale
     except Exception as error:
         message = f"Replanning error: {error}"
         return message, message
 
+    return format_plan(revised_plan), rationale
+
+
+def run_log_session(
+    user_id: str,
+    task_type: str,
+    time_of_day: str,
+    recommended_focus: int,
+    actual_sustainable_focus: int,
+    outcome: str,
+    notes: str,
+) -> str:
+    """
+    Manually log a completed session and update structured memory. This is
+    the same learning step that runs inside replan_after_feedback, exposed
+    as a standalone action so users can demo the learning loop without
+    needing to also generate a replan.
+    """
+    try:
+        record = append_session_log(
+            session_log_path=SESSION_LOG_PATH,
+            user_id=user_id,
+            task_type=task_type,
+            time_of_day=time_of_day,
+            recommended_focus=recommended_focus,
+            actual_sustainable_focus=actual_sustainable_focus,
+            outcome=outcome,
+            notes=notes,
+        )
+        memory = update_structured_memory(MEMORY_PATH, SESSION_LOG_PATH)
+        user_summary = memory.get(user_id, {})
+    except Exception as error:
+        return f"Failed to log session: {error}"
+
+    summary_lines = [f"  {k}: {v} min" for k, v in sorted(user_summary.items())]
+    return (
+        f"Session logged: {record}\n\n"
+        f"Updated memory for {user_id}:\n"
+        + ("\n".join(summary_lines) if summary_lines else "  (no entries yet)")
+    )
+
+
+# ---------------------------------------------------------------------------
+# Gradio UI
+# ---------------------------------------------------------------------------
 
 with gr.Blocks() as demo:
     gr.Markdown("# Adaptive Focus Planner")
     gr.Markdown(
-        "Generate baseline and LLM-based plans, inspect retrieved evidence, "
-        "and simulate replanning after feedback."
+        "Generate baseline and LLM-based plans, run an ablation across LLM "
+        "variants (no memory/no retrieval -> full), inspect retrieved "
+        "evidence, log completed sessions to update memory, and replan "
+        "after feedback."
     )
 
     bundle_state = gr.State({})
 
     with gr.Row():
         user_id = gr.Dropdown(
-            choices=["u1", "u2", "new_user"],
-            value="u1",
-            label="User ID",
+            choices=["u1", "u2", "new_user"], value="u1", label="User ID",
         )
         task_type = gr.Dropdown(
             choices=["coding", "writing", "reading", "admin"],
-            value="coding",
-            label="Task Type",
+            value="coding", label="Task Type",
         )
 
     with gr.Row():
         time_of_day = gr.Dropdown(
             choices=["morning", "afternoon", "evening"],
-            value="morning",
-            label="Time of Day",
+            value="morning", label="Time of Day",
         )
-        energy = gr.Slider(minimum=1, maximum=5, step=1, value=4, label="Energy Level")
+        energy = gr.Slider(
+            minimum=1, maximum=5, step=1, value=4, label="Energy Level",
+        )
 
     last_outcome = gr.Dropdown(
         choices=["completed", "interrupted", "extended", "abandoned"],
-        value="completed",
-        label="Last Session Outcome",
+        value="completed", label="Last Session Outcome",
     )
 
     generate_button = gr.Button("Generate All Plans")
 
+    # Build the output components dynamically so they line up with OUTPUT_LAYOUT.
+    plan_outputs: list[gr.Textbox] = []
+    rationale_outputs: dict[str, gr.Textbox] = {}
     with gr.Tab("Planner Comparison"):
-        fixed_25_output = gr.Textbox(label="Baseline A: Fixed 25/5", lines=6)
-        fixed_50_output = gr.Textbox(label="Baseline B: Fixed 50/10", lines=6)
-        rule_based_output = gr.Textbox(label="Baseline C: Rule-Based Adaptive", lines=6)
-        hardcoded_output = gr.Textbox(label="Hard-Coded Personalized Planner", lines=6)
-        hardcoded_rationale = gr.Textbox(label="Hard-Coded Planner Rationale", lines=6)
-        generic_output = gr.Textbox(label="Generic LLM Planner", lines=6)
-        generic_rationale = gr.Textbox(label="Generic LLM Rationale", lines=6)
-        personalized_output = gr.Textbox(label="Personalized LLM Planner", lines=6)
-        personalized_rationale = gr.Textbox(label="Personalized LLM Rationale", lines=6)
+        for key, label, show_rationale in OUTPUT_LAYOUT:
+            plan_box = gr.Textbox(label=label, lines=6)
+            plan_outputs.append(plan_box)
+            if show_rationale:
+                rationale_box = gr.Textbox(label=f"{label} — Rationale", lines=6)
+                rationale_outputs[key] = rationale_box
 
     with gr.Tab("Retrieved Evidence"):
-        evidence_output = gr.Textbox(label="Memory + Knowledge Evidence", lines=18)
+        evidence_output = gr.Textbox(
+            label="Memory + Knowledge Evidence", lines=18
+        )
+
+    with gr.Tab("Log Session (manual learning)"):
+        gr.Markdown(
+            "Log a completed session to update structured memory. The same "
+            "update runs automatically when you use the Replanning Agent tab."
+        )
+        log_recommended = gr.Slider(
+            minimum=10, maximum=90, step=1, value=25,
+            label="Recommended Focus (the planner suggested)",
+        )
+        log_actual = gr.Slider(
+            minimum=10, maximum=90, step=1, value=40,
+            label="Actual Sustainable Focus (what you did)",
+        )
+        log_outcome = gr.Dropdown(
+            choices=["completed", "interrupted", "extended", "abandoned"],
+            value="completed", label="Outcome",
+        )
+        log_notes = gr.Textbox(label="Notes", value="", lines=2)
+        log_button = gr.Button("Log Session and Update Memory")
+        log_output = gr.Textbox(label="Log result", lines=10)
 
     with gr.Tab("Replanning Agent"):
         planner_choice = gr.Dropdown(
-            choices=PLANNER_OPTIONS,
-            value="personalized_llm",
+            choices=PLANNER_CHOICES, value="llm_full",
             label="Planner to Replan",
         )
         feedback_outcome = gr.Dropdown(
             choices=["completed", "interrupted", "extended", "abandoned"],
-            value="completed",
-            label="Outcome After First Block",
+            value="completed", label="Outcome After First Block",
         )
         actual_sustainable_focus = gr.Slider(
-            minimum=10,
-            maximum=90,
-            step=1,
-            value=40,
+            minimum=10, maximum=90, step=1, value=40,
             label="Actual Sustainable Focus",
         )
         notes = gr.Textbox(label="Notes", value="", lines=3)
@@ -193,36 +282,34 @@ with gr.Blocks() as demo:
         replanned_output = gr.Textbox(label="Replanned Schedule", lines=8)
         replanned_rationale = gr.Textbox(label="Replanning Rationale", lines=6)
 
+    # Wire up generate button. Output order MUST match _flatten_bundle_outputs.
+    generate_outputs: list[Any] = []
+    for plan_box, (key, _, show_rationale) in zip(plan_outputs, OUTPUT_LAYOUT):
+        generate_outputs.append(plan_box)
+        if show_rationale:
+            generate_outputs.append(rationale_outputs[key])
+    generate_outputs.extend([evidence_output, bundle_state])
+
     generate_button.click(
         fn=safe_build_bundle,
         inputs=[user_id, task_type, time_of_day, energy, last_outcome],
-        outputs=[
-            fixed_25_output,
-            fixed_50_output,
-            rule_based_output,
-            hardcoded_output,
-            hardcoded_rationale,
-            generic_output,
-            generic_rationale,
-            personalized_output,
-            personalized_rationale,
-            evidence_output,
-            bundle_state,
+        outputs=generate_outputs,
+    )
+
+    log_button.click(
+        fn=run_log_session,
+        inputs=[
+            user_id, task_type, time_of_day,
+            log_recommended, log_actual, log_outcome, log_notes,
         ],
+        outputs=[log_output],
     )
 
     replan_button.click(
         fn=run_replan,
         inputs=[
-            bundle_state,
-            planner_choice,
-            user_id,
-            task_type,
-            time_of_day,
-            energy,
-            feedback_outcome,
-            actual_sustainable_focus,
-            notes,
+            bundle_state, planner_choice, user_id, task_type, time_of_day,
+            energy, feedback_outcome, actual_sustainable_focus, notes,
         ],
         outputs=[replanned_output, replanned_rationale],
     )
