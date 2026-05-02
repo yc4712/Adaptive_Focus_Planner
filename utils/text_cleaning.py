@@ -44,6 +44,8 @@ NOISY_LINE_SUBSTRINGS: tuple[str, ...] = (
     "downloaded from",
     "terms and conditions",
     "creative commons license",
+    "creative commons attribution",
+    "this is an open access article",
     "this article is intended solely for the personal use",
     "this document is copyrighted by",
     "wiley online library",
@@ -54,6 +56,17 @@ NOISY_LINE_SUBSTRINGS: tuple[str, ...] = (
     "[pubmed]",
     "[google scholar]",
     "continued on next page",
+    "data availability statement",
+    "competing interests",
+    "competing interest",
+    "funding:",
+    "received funding",
+    "supported by a grant",
+    "no competing interests",
+    "permits unrestricted",
+    "the authors have declared",
+    "supporting information",
+    "prisma flow diagram",
 )
 
 # Whole-line labels (compared against `line.lower()` exactly).
@@ -71,6 +84,14 @@ NOISY_LINE_REGEXES: tuple[re.Pattern[str], ...] = (
     re.compile(r"^\d+(\.\d+)?\s+\d+(\.\d+)?\s+\d+(\.\d+)?"),
     # marker chains like "* † ‡ †"
     re.compile(r"(?:\*\s*[†‡])+|(?:[†‡]\s*){2,}"),
+    # date-and-page footers like "August 31, 2022 9 / 27"
+    re.compile(
+        r"^(?:January|February|March|April|May|June|July|August|"
+        r"September|October|November|December)\s+\d{1,2},?\s+\d{4}\s+\d+\s*/\s*\d+",
+        re.IGNORECASE,
+    ),
+    # "Vol. 12, No. 3" style markers
+    re.compile(r"^\s*vol\.\s*\d+,?\s*no\.\s*\d+", re.IGNORECASE),
 )
 
 # Lines that look like figure/table captions. These often get injected
@@ -100,8 +121,13 @@ INLINE_NOISE_CHARS_REGEX = re.compile(r"[†‡§¶©]")
 # "(Smith, 2020; Jones, 2021)" — anything in parens with a 4-digit year inside.
 PAREN_CITATION_REGEX = re.compile(r"\(\s*[^)]*\b(?:19|20)\d{2}[a-z]?[^)]*\)")
 
-# "[12]", "[12, 13]", "[1-5]", "[1; 2]" — numeric reference markers.
-BRACKET_REF_REGEX = re.compile(r"\[\s*\d+(?:\s*[,\-;–]\s*\d+)*\s*\]")
+# "[12]", "[12, 13]", "[1-5]", "[1; 2]", "[5, p. 34]" — numeric reference
+# markers, including the form with a page number suffix and possibly a
+# newline inside (PDF extraction puts a wrap mid-citation).
+BRACKET_REF_REGEX = re.compile(
+    r"\[\s*\d+(?:\s*[,\-;–]\s*(?:p+\.?\s*)?\d+)*\s*\]",
+    re.DOTALL,
+)
 
 # "Smith (2020)", "Smith and Jones (2020)", "Smith et al. (2020)" — author
 # name(s) followed by a year in parens. Strip just the "(2020)" so the
@@ -158,20 +184,51 @@ def strip_inline_noise_chars(line: str) -> str:
 
 def strip_inline_citations(text: str) -> str:
     """
-    Remove in-text citations from prose without removing the surrounding text.
+    Remove in-text citations and other PDF-extraction debris from prose
+    without removing the surrounding text.
 
     Handles:
     - "(Smith et al., 2020)" / "(Smith, 2020; Jones, 2021)"  -> ""
-    - "[12]" / "[1, 2, 3]" / "[1-5]"                          -> ""
+    - "[12]" / "[1, 2, 3]" / "[1-5]" / "[5, p. 34]"          -> ""
     - "Smith (2020)" / "Smith et al. (2020)"                  -> "Smith"
                                                               ("Smith et al.")
     - "BIWER et al ." (running header, all-caps)              -> ""
+    - "et al ." with awkward spacing                          -> "et al."
+    - mid-paragraph URLs and DOIs (including pypdf-fragmented forms
+      like "https://do i.org/10.137 1/journal")               -> ""
+    - mid-paragraph journal banners ("PLOS ONE | ...")        -> ""
 
     Then collapses the leftover whitespace and stray punctuation.
     """
     if not text:
         return text
 
+    # First, the broken-URL form pypdf produces. Match a URL that may have
+    # spaces inserted inside it (column-extraction artifact). The continuation
+    # groups after the first whitespace are restricted to fragments that
+    # *look* URL-ish (contain a slash, dot, or hyphen) so we don't eat real
+    # prose words that happen to follow a URL.
+    text = re.sub(
+        r"https?://[\w./\-]+(?:\s+[\w./\-]*[./\-][\w./\-]*){0,8}",
+        "",
+        text,
+    )
+    # Same idea for inline DOIs without the http prefix.
+    text = re.sub(
+        r"\bdoi\.org/[\w./\-]+(?:\s+[\w./\-]*[./\-][\w./\-]*){0,6}",
+        "",
+        text,
+        flags=re.IGNORECASE,
+    )
+
+    # Mid-paragraph journal banners produced when a footer slipped in.
+    text = re.sub(
+        r"\bPLOS ONE\b\s*\|?\s*[A-Za-z .]*",
+        "",
+        text,
+    )
+
+    # Citations.
     text = PAREN_CITATION_REGEX.sub("", text)
     text = BRACKET_REF_REGEX.sub("", text)
     text = RUNNING_HEADER_REGEX.sub("", text)
@@ -184,6 +241,9 @@ def strip_inline_citations(text: str) -> str:
 
     text = NARRATIVE_YEAR_REGEX.sub(_strip_year, text)
 
+    # Normalize the lower-case "et al ." form (extracted with stray space).
+    text = re.sub(r"\bet\s+al\s+\.", "et al.", text)
+
     # Tidy spacing/punctuation left behind by stripping.
     text = re.sub(r"\s+([,.;:])", r"\1", text)
     text = re.sub(r"\(\s*[,;]\s*", "(", text)
@@ -192,6 +252,10 @@ def strip_inline_citations(text: str) -> str:
     # leading orphan punctuation that gets exposed when a citation at the
     # start of a sentence is stripped
     text = re.sub(r"(^|\n)\s*[,.;:]\s*", r"\1", text)
+    # collapse doubled periods/commas that result from stripping a [N].
+    # right after an existing period (e.g. "Bennett et al. [17]." -> "et al..")
+    text = re.sub(r"\.\.+", ".", text)
+    text = re.sub(r",,+", ",", text)
     text = re.sub(r"\s{2,}", " ", text)
     return text.strip()
 
