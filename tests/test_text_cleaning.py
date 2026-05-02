@@ -67,6 +67,46 @@ def test_strip_running_author_header():
     assert strip_inline_citations(text) == "The same finding was reported."
 
 
+def test_strip_bracket_with_page_number():
+    """The form '[62, p. 123]' was a real survivor in our PDFs."""
+    text = 'the optimum length of rest breaks" [62, p. 123], we would also'
+    assert "[62" not in strip_inline_citations(text)
+    assert "p. 123" not in strip_inline_citations(text)
+
+
+def test_strip_bracket_with_page_number_and_newline():
+    text = "the rest breaks [62,\np. 123], we would also"
+    assert "p. 123" not in strip_inline_citations(text)
+
+
+def test_strip_inline_url():
+    text = "Some prose. https://doi.org/10.1371/journal.pone.0272460 More prose."
+    cleaned = strip_inline_citations(text)
+    assert "doi.org" not in cleaned
+    assert "Some prose" in cleaned
+    assert "More prose" in cleaned
+
+
+def test_strip_journal_banner_midparagraph():
+    text = "decreased fatigue [56, 57]. PLOS ONE Efficacy of micro-breaks. The"
+    cleaned = strip_inline_citations(text)
+    assert "PLOS ONE" not in cleaned
+
+
+def test_strip_handles_doubled_period_after_strip():
+    """Stripping '[17].' next to an existing '.' must not leave '..'"""
+    text = "Bennett et al. [17]."
+    cleaned = strip_inline_citations(text)
+    assert ".." not in cleaned
+
+
+def test_strip_normalizes_et_al_spacing():
+    text = "Sluiter et al . [27] used the term."
+    cleaned = strip_inline_citations(text)
+    assert "et al." in cleaned
+    assert "et al ." not in cleaned
+
+
 def test_strip_idempotent_on_clean_prose():
     clean = "Microbreaks of even 30 seconds can improve performance."
     assert strip_inline_citations(clean) == clean

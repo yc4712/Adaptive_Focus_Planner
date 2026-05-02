@@ -54,11 +54,38 @@ def test_build_query_uses_provided_context():
     query = retriever.build_query(
         {"task_type": "coding", "time_of_day": "morning", "energy_level": 4}
     )
+    # context tag preserved
     assert "coding" in query
     assert "morning" in query
+
+
+def test_build_query_injects_task_vocabulary():
+    """Embedding similarity is driven by lexical overlap with the corpus,
+    so the query must inject task-specific vocabulary."""
+    retriever = RAGRetriever()
+    coding_query = retriever.build_query({"task_type": "coding", "energy_level": 4})
+    assert "deep work" in coding_query.lower()
+
+    reading_query = retriever.build_query({"task_type": "reading", "energy_level": 2})
+    assert "vigilance" in reading_query.lower() or "comprehension" in reading_query.lower()
+
+
+def test_build_query_low_energy_adds_recovery_terms():
+    retriever = RAGRetriever()
+    query = retriever.build_query({"task_type": "writing", "energy_level": 1})
+    assert "fatigue" in query.lower() or "recovery" in query.lower() or "depletion" in query.lower()
+
+
+def test_build_query_outcome_specific_terms():
+    retriever = RAGRetriever()
+    interrupted_query = retriever.build_query(
+        {"task_type": "coding", "last_outcome": "interrupted"}
+    )
+    assert "interruption" in interrupted_query.lower() or "switching" in interrupted_query.lower()
 
 
 def test_build_query_falls_back_with_empty_context():
     retriever = RAGRetriever()
     query = retriever.build_query({})
-    assert "focus" in query.lower() or "productivity" in query.lower()
+    # The default still contains domain vocabulary even with no context.
+    assert "microbreak" in query.lower() or "fatigue" in query.lower()
