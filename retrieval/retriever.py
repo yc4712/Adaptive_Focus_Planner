@@ -135,19 +135,68 @@ def is_low_quality_result(result: dict[str, Any]) -> bool:
 # RAGRetriever
 # ---------------------------------------------------------------------------
 
+# Per-task term seeds. These should be vocabulary that actually appears in
+# productivity / cognitive-fatigue research (the terms a paper would use,
+# not generic phrases like "task type: coding"). Embedding similarity rewards
+# lexical/conceptual overlap with the indexed chunks, so the query needs to
+# *use* this vocabulary -- otherwise the similarity scores end up dominated
+# by the meta-text scaffolding.
+TASK_VOCABULARY: dict[str, str] = {
+    "coding": (
+        "deep work programming sustained concentration cognitive load "
+        "context switching flow state"
+    ),
+    "writing": (
+        "deep work writing sustained concentration cognitive load "
+        "creative work flow state"
+    ),
+    "reading": (
+        "sustained attention reading comprehension vigilance fatigue "
+        "mental effort"
+    ),
+    "admin": (
+        "task switching shallow work email administrative attention "
+        "residue interruptions"
+    ),
+}
+
+ENERGY_VOCABULARY: dict[str, str] = {
+    "low": "fatigue cognitive depletion mental fatigue ego depletion recovery rest",
+    "mid": "attention regulation focus maintenance moderate effort",
+    "high": "deep work sustained concentration peak performance flow",
+}
+
+OUTCOME_VOCABULARY: dict[str, str] = {
+    "interrupted": "interruptions resumption lag task switching attention recovery",
+    "abandoned": "fatigue burnout disengagement mental exhaustion",
+    "extended": "flow state sustained concentration prolonged focus",
+    "completed": "task completion focus duration optimal break timing",
+}
+
+
+def _energy_bucket(energy: Any) -> str:
+    try:
+        e = int(energy)
+    except (TypeError, ValueError):
+        return "mid"
+    if e <= 2:
+        return "low"
+    if e >= 4:
+        return "high"
+    return "mid"
+
+
 # Fields the retriever expects from the planner-side context dict.
 QUERY_FIELDS: tuple[tuple[str, str], ...] = (
-    ("task_type", "task type"),
+    ("task_type", "task"),
     ("time_of_day", "time of day"),
-    ("energy_level", "energy level"),
-    ("stress_level", "stress level"),
-    ("last_outcome", "last outcome"),
-    ("notes", "additional context"),
+    ("energy_level", "energy"),
+    ("last_outcome", "outcome"),
 )
 
 DEFAULT_FALLBACK_QUERY = (
-    "Research-backed guidance on focus planning, work breaks, "
-    "cognitive recovery, fatigue management, and productivity."
+    "microbreaks attention restoration cognitive fatigue work recovery "
+    "focus duration deep work productivity"
 )
 
 
@@ -179,21 +228,54 @@ class RAGRetriever:
     # ----- query construction ----------------------------------------------
 
     def build_query(self, context: dict[str, Any]) -> str:
-        """Build a natural-language retrieval query from planner context."""
-        parts: list[str] = []
+        """
+        Build a natural-language retrieval query from planner context.
+
+        The query has two parts:
+        1. *Vocabulary seed* -- domain-specific terms that overlap with the
+           corpus. This is what actually drives embedding similarity for a
+           short context like (coding, morning, energy=4, completed).
+        2. *Context tag* -- a short trailing description of the situation,
+           kept concise so it doesn't dominate the embedding.
+        """
+        task = (context.get("task_type") or "").lower()
+        outcome = (context.get("last_outcome") or "").lower()
+        energy_bucket = _energy_bucket(context.get("energy_level"))
+
+        vocab_parts: list[str] = [
+            "microbreaks",
+            "rest breaks",
+            "focus duration",
+            "attention restoration",
+            "cognitive recovery",
+        ]
+        if task in TASK_VOCABULARY:
+            vocab_parts.append(TASK_VOCABULARY[task])
+        vocab_parts.append(ENERGY_VOCABULARY[energy_bucket])
+        if outcome in OUTCOME_VOCABULARY:
+            vocab_parts.append(OUTCOME_VOCABULARY[outcome])
+
+        # Light context tag; "for X during Y" is enough for the embedding
+        # space to bias toward the right cluster without overwhelming the
+        # vocabulary signal.
+        context_parts: list[str] = []
         for key, label in QUERY_FIELDS:
             value = context.get(key)
             if value not in (None, ""):
-                parts.append(f"{label}: {value}")
+                context_parts.append(f"{label} {value}")
+        context_tag = ("; " + ", ".join(context_parts)) if context_parts else ""
 
-        if not parts:
+        difficulty = context.get("difficulty")
+        if difficulty:
+            context_tag = (
+                f"{context_tag}; difficulty {difficulty}" if context_tag
+                else f"; difficulty {difficulty}"
+            )
+
+        if not vocab_parts:
             return DEFAULT_FALLBACK_QUERY
 
-        return (
-            "Find research-backed guidance on focus planning, work breaks, "
-            "cognitive recovery, fatigue management, and productivity for "
-            "this context: " + "; ".join(parts)
-        )
+        return " ".join(vocab_parts) + context_tag
 
     # ----- evidence shaping ------------------------------------------------
 
