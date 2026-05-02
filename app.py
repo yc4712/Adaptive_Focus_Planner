@@ -95,6 +95,7 @@ def safe_build_bundle(
     time_of_day: str,
     energy: int,
     last_outcome: str,
+    difficulty: int,
 ) -> tuple:
     try:
         bundle = build_planner_bundle(
@@ -103,6 +104,7 @@ def safe_build_bundle(
             time_of_day=time_of_day,
             energy=energy,
             last_outcome=last_outcome,
+            difficulty=difficulty,
         )
     except Exception as error:
         return _error_outputs(f"Planner error: {error}")
@@ -225,6 +227,11 @@ with gr.Blocks() as demo:
         value="completed", label="Last Session Outcome",
     )
 
+    difficulty = gr.Slider(
+        minimum=1, maximum=5, step=1, value=3,
+        label="Task Difficulty / Urgency (1=easy, 5=hard)",
+    )
+
     generate_button = gr.Button("Generate All Plans")
 
     # Build the output components dynamically so they line up with OUTPUT_LAYOUT.
@@ -292,7 +299,7 @@ with gr.Blocks() as demo:
 
     generate_button.click(
         fn=safe_build_bundle,
-        inputs=[user_id, task_type, time_of_day, energy, last_outcome],
+        inputs=[user_id, task_type, time_of_day, energy, last_outcome, difficulty],
         outputs=generate_outputs,
     )
 

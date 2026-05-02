@@ -59,7 +59,16 @@ def build_planner_bundle(
     time_of_day: str,
     energy: int,
     last_outcome: str,
+    difficulty: int = 3,
 ) -> dict[str, Any]:
+    """
+    Generate plans from every planner variant for the given context.
+
+    `difficulty` is a 1-5 self-report of expected task difficulty/urgency.
+    Defaults to 3 (neutral) if the caller doesn't supply one. It's threaded
+    through the RAG context and the LLM planners so they can react to
+    "hard task today" -- the fixed-timer baselines ignore it on purpose.
+    """
     # ---- shared signals ----------------------------------------------------
     memory = load_json(MEMORY_PATH, {})
     memory_focus = get_memory_focus(memory, user_id, task_type, time_of_day)
@@ -84,6 +93,7 @@ def build_planner_bundle(
         "time_of_day": time_of_day,
         "energy_level": energy,
         "last_outcome": last_outcome,
+        "difficulty": difficulty,
         "notes": f"user {user_id} planning next 3 work/break blocks",
     }
     rag_debug = rag_retriever.retrieve_with_debug(rag_context, top_k=5, fetch_k=15)
@@ -118,6 +128,7 @@ def build_planner_bundle(
             last_outcome=last_outcome,
             memory_focus=memory_focus if use_memory else None,
             retrieved_evidence=rag_evidence if use_retrieval else [],
+            difficulty=difficulty,
         )
 
     bundle = {key: asdict(value) for key, value in results.items()}
@@ -127,5 +138,6 @@ def build_planner_bundle(
         "memory_summary": format_memory_for_prompt(memory_items),
         "rag_query": rag_debug["query"],
         "rag_evidence": rag_evidence,
+        "difficulty": difficulty,
     }
     return bundle

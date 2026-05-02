@@ -19,8 +19,8 @@ def build_system_prompt() -> str:
         "You must use retrieved evidence when it is provided. "
         "Ground your decisions in the evidence and cite chunk_ids in used_evidence. "
         "Write the rationale in plain readable English. "
-        "Do not copy citation strings, DOI text, reference lists, "
-        "bracketed database tags, or special symbols from the evidence. "
+        "Do not copy citation strings, DOI text, reference lists, bracketed database tags, "
+        "or special symbols from the evidence. "
         "Summarize the evidence in your own words."
     )
 
@@ -64,6 +64,7 @@ def build_user_prompt(
     last_outcome: str,
     memory_focus: Optional[int],
     retrieved_evidence: List[Dict[str, Any]],
+    difficulty: int = 3,
 ) -> str:
     memory_summary = build_memory_summary(
         user_id=user_id,
@@ -81,6 +82,7 @@ User context:
 - primary task: {task_type}
 - time_of_day: {time_of_day}
 - energy: {energy}/5
+- task difficulty/urgency: {difficulty}/5
 - last_outcome: {last_outcome}
 
 Personal memory:
@@ -93,6 +95,8 @@ Constraints:
 - Return exactly 3 blocks.
 - Keep the schedule realistic and personalized.
 - The first block should be the primary task.
+- For higher difficulty (>= 4), prefer slightly longer focus blocks if energy supports it.
+- For lower energy (<= 2), prefer shorter blocks regardless of difficulty.
 - Use memory when relevant.
 - Use retrieved evidence when provided.
 - Do not invent unsupported advice.
@@ -149,6 +153,7 @@ def generate_personalized_llm_plan(
     last_outcome: str,
     memory_focus: Optional[int],
     retrieved_evidence: List[Dict[str, Any]],
+    difficulty: int = 3,
     model: str = "gpt-4.1-mini",
 ) -> Tuple[List[Dict[str, Any]], str]:
     try:
@@ -168,6 +173,7 @@ def generate_personalized_llm_plan(
                         last_outcome=last_outcome,
                         memory_focus=memory_focus,
                         retrieved_evidence=retrieved_evidence,
+                        difficulty=difficulty,
                     ),
                 },
             ],
