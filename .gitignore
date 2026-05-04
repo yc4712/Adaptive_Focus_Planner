@@ -3,4 +3,4 @@ __pycache__/
 *.pyc
 .venv/
 .DS_Store
-data/embedding_cache/*
+data/embedding_cache/*data/eval_runs/

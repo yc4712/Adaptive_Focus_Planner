@@ -70,6 +70,7 @@ def _kwargs_hardcoded_personalized(
         "last_outcome": last,
         "memory_path": mem_path,
         "heuristics_path": HEURISTICS_PATH,
+        "session_log_path": sess_path,
     }
 
 
