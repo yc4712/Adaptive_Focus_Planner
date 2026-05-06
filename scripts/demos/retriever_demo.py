@@ -9,7 +9,7 @@ if __name__ == "__main__":
 
     context = {
         "task_type": "writing",
-        "time_of_day": "afternoon",
+        "time_of_day": "middle",
         "energy_level": "low",
         "last_outcome": "fatigued",
         "stress_level": "moderate",

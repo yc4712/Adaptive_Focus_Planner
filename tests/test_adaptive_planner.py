@@ -17,19 +17,19 @@ def test_load_json_returns_default_for_missing_file():
 def test_get_memory_focus_returns_expected_value():
     memory = {
         "user_1": {
-            "coding_morning": 50,
+            "coding_first": 50,
         }
     }
 
-    result = get_memory_focus(memory, "user_1", "coding", "morning")
+    result = get_memory_focus(memory, "user_1", "coding", "first")
     assert result == 50
 
 
 def test_retrieve_heuristics_returns_up_to_three_matches():
     heuristics = [
-        {"text": "Use longer blocks in the morning.", "tags": ["coding", "morning"]},
+        {"text": "Use longer blocks in the first.", "tags": ["coding", "first"]},
         {"text": "High energy supports deep work.", "tags": ["high_energy"]},
-        {"text": "Protect early focus.", "tags": ["morning"]},
+        {"text": "Protect early focus.", "tags": ["first"]},
         {"text": "This should be truncated away.", "tags": ["coding"]},
     ]
 
@@ -37,7 +37,7 @@ def test_retrieve_heuristics_returns_up_to_three_matches():
         heuristics=heuristics,
         task_type="coding",
         energy=4,
-        time_of_day="morning",
+        time_of_day="first",
     )
 
     assert isinstance(result, list)
@@ -45,13 +45,14 @@ def test_retrieve_heuristics_returns_up_to_three_matches():
 
 
 def test_apply_memory_to_plan_updates_first_and_third_blocks():
+    """With sufficient evidence, memory_focus replaces the focus blocks."""
     base_plan = [
         {"focus": 25, "break": 5, "task": "coding"},
         {"focus": 15, "break": 5, "task": "email/admin"},
         {"focus": 25, "break": 5, "task": "coding"},
     ]
 
-    updated = apply_memory_to_plan(base_plan, memory_focus=50)
+    updated = apply_memory_to_plan(base_plan, memory_focus=50, evidence=5.0)
 
     assert updated[0]["focus"] == 50
     assert updated[0]["break"] == 10
@@ -60,11 +61,30 @@ def test_apply_memory_to_plan_updates_first_and_third_blocks():
     assert updated[2]["break"] == 10
 
 
+def test_apply_memory_to_plan_skips_override_when_evidence_low():
+    """Memory should NOT override the rule-based plan with too few sessions.
+
+    The eval harness showed that recommending the per-cell mean with
+    only 1-2 sessions actively hurts -- a single bad session pulls the
+    estimate way off. Below MIN_EVIDENCE_FOR_OVERRIDE (3.0) we keep
+    the rule-based defaults.
+    """
+    base_plan = [
+        {"focus": 25, "break": 5, "task": "coding"},
+        {"focus": 15, "break": 5, "task": "email/admin"},
+        {"focus": 25, "break": 5, "task": "coding"},
+    ]
+
+    # evidence below the threshold -> plan should be unchanged
+    updated = apply_memory_to_plan(base_plan, memory_focus=50, evidence=1.5)
+    assert updated == base_plan
+
+
 def test_adaptive_planner_returns_plan_and_rationale():
     plan, rationale = adaptive_planner(
         user_id="user_1",
         task_type="coding",
-        time_of_day="morning",
+        time_of_day="first",
         energy=4,
         last_outcome="completed",
         memory_path=Path("data/sample_user.json"),

@@ -52,11 +52,11 @@ def test_is_low_quality_result_flags_boilerplate():
 def test_build_query_uses_provided_context():
     retriever = RAGRetriever()
     query = retriever.build_query(
-        {"task_type": "coding", "time_of_day": "morning", "energy_level": 4}
+        {"task_type": "coding", "time_of_day": "first", "energy_level": 4}
     )
     # context tag preserved
     assert "coding" in query
-    assert "morning" in query
+    assert "first" in query
 
 
 def test_build_query_injects_task_vocabulary():

@@ -11,6 +11,7 @@ from evaluation.metrics import (
 from evaluation.simulator import SessionOutcome, simulate_session
 from evaluation.synthetic_users import generate_users
 
+
 # --- synthetic users -------------------------------------------------------
 
 def test_generate_users_deterministic():
@@ -27,7 +28,7 @@ def test_generate_users_have_all_task_combos():
     user = generate_users(1, seed=0)[0]
     assert {"coding", "writing", "reading", "admin"}.issubset(user.focus_minutes.keys())
     for task in ("coding", "writing", "reading", "admin"):
-        assert {"morning", "afternoon", "evening"}.issubset(
+        assert {"first", "middle", "late"}.issubset(
             user.focus_minutes[task].keys()
         )
 
@@ -41,7 +42,7 @@ def test_simulator_completed_when_recommendation_within_capacity():
     # fire.
     rng = random.Random(0)
     plan_block = {"task": "coding", "focus": 15}  # everyone can do 15 min
-    outcome = simulate_session(user, plan_block, "morning", rng)
+    outcome = simulate_session(user, plan_block, "first", rng)
     assert outcome.outcome in {"completed", "extended"}
 
 
@@ -49,10 +50,10 @@ def test_simulator_outcome_fields_match_plan():
     user = generate_users(1, seed=0)[0]
     rng = random.Random(0)
     plan_block = {"task": "writing", "focus": 25}
-    outcome = simulate_session(user, plan_block, "afternoon", rng)
+    outcome = simulate_session(user, plan_block, "middle", rng)
     assert outcome.user_id == user.user_id
     assert outcome.task_type == "writing"
-    assert outcome.time_of_day == "afternoon"
+    assert outcome.time_of_day == "middle"
     assert outcome.recommended_focus == 25
 
 
@@ -62,7 +63,7 @@ def _outcome(rec, actual, label, true=None):
     return SessionOutcome(
         user_id="u",
         task_type="coding",
-        time_of_day="morning",
+        time_of_day="first",
         recommended_focus=rec,
         actual_sustainable_focus=actual,
         outcome=label,

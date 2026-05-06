@@ -2,14 +2,18 @@
 Synthetic user generator for the evaluation harness.
 
 Each user has a hidden ground-truth profile -- the focus length they can
-actually sustain for each (task_type, time_of_day) combination -- plus
-some Gaussian noise. The simulator (in simulator.py) consumes a generated
-plan + this hidden profile and produces an outcome.
+actually sustain for each (task_type, work_block_position) combination --
+plus some Gaussian noise. The simulator (in simulator.py) consumes a
+generated plan + this hidden profile and produces an outcome.
 
 This is the only place the ground truth lives. Planners only ever see the
 *observed* behavior (last outcome, actual sustainable focus); they never
-get to see the hidden profile directly. That's what makes
-focus-block prediction error a defensible metric.
+get to see the hidden profile directly.
+
+Note: the work_block_position values are now (first, middle, late, night)
+instead of (morning, afternoon, evening). This matches the data-collection
+form: not all users work in the morning, but every user has a *first*
+focus session of their day.
 """
 
 from __future__ import annotations
@@ -18,31 +22,30 @@ import random
 from dataclasses import dataclass
 from typing import Any
 
-TASK_TYPES = ("coding", "writing", "reading", "admin")
-TIMES_OF_DAY = ("morning", "afternoon", "evening")
+from utils import TASK_TYPES, WORK_BLOCK_POSITIONS as TIMES_OF_DAY  # noqa: F401
 
 
 # Population priors. Each archetype below describes a *kind* of user; the
 # generator perturbs these to make individual users.
 USER_ARCHETYPES: tuple[dict[str, Any], ...] = (
     {
-        "name": "morning_deep_worker",
+        "name": "early_deep_worker",
         "task_focus_minutes": {
-            "coding":  {"morning": 55, "afternoon": 35, "evening": 25},
-            "writing": {"morning": 50, "afternoon": 30, "evening": 25},
-            "reading": {"morning": 35, "afternoon": 30, "evening": 30},
-            "admin":   {"morning": 25, "afternoon": 30, "evening": 25},
+            "coding":  {"first": 55, "middle": 40, "late": 30, "night": 20},
+            "writing": {"first": 50, "middle": 35, "late": 25, "night": 20},
+            "reading": {"first": 35, "middle": 30, "late": 25, "night": 20},
+            "admin":   {"first": 25, "middle": 30, "late": 25, "night": 20},
         },
         "noise_sd": 6.0,
         "interruption_prob": 0.10,
     },
     {
-        "name": "afternoon_steady",
+        "name": "midday_steady",
         "task_focus_minutes": {
-            "coding":  {"morning": 35, "afternoon": 50, "evening": 35},
-            "writing": {"morning": 30, "afternoon": 45, "evening": 30},
-            "reading": {"morning": 30, "afternoon": 40, "evening": 25},
-            "admin":   {"morning": 25, "afternoon": 30, "evening": 25},
+            "coding":  {"first": 35, "middle": 50, "late": 35, "night": 25},
+            "writing": {"first": 30, "middle": 45, "late": 30, "night": 25},
+            "reading": {"first": 30, "middle": 40, "late": 25, "night": 20},
+            "admin":   {"first": 25, "middle": 30, "late": 25, "night": 20},
         },
         "noise_sd": 5.0,
         "interruption_prob": 0.15,
@@ -50,21 +53,21 @@ USER_ARCHETYPES: tuple[dict[str, Any], ...] = (
     {
         "name": "low_capacity",
         "task_focus_minutes": {
-            "coding":  {"morning": 30, "afternoon": 25, "evening": 20},
-            "writing": {"morning": 25, "afternoon": 25, "evening": 20},
-            "reading": {"morning": 25, "afternoon": 20, "evening": 20},
-            "admin":   {"morning": 20, "afternoon": 20, "evening": 20},
+            "coding":  {"first": 30, "middle": 25, "late": 20, "night": 15},
+            "writing": {"first": 25, "middle": 25, "late": 20, "night": 15},
+            "reading": {"first": 25, "middle": 20, "late": 20, "night": 15},
+            "admin":   {"first": 20, "middle": 20, "late": 20, "night": 15},
         },
         "noise_sd": 4.0,
         "interruption_prob": 0.25,
     },
     {
-        "name": "evening_owl",
+        "name": "night_owl",
         "task_focus_minutes": {
-            "coding":  {"morning": 25, "afternoon": 35, "evening": 55},
-            "writing": {"morning": 25, "afternoon": 30, "evening": 50},
-            "reading": {"morning": 25, "afternoon": 30, "evening": 40},
-            "admin":   {"morning": 20, "afternoon": 25, "evening": 30},
+            "coding":  {"first": 20, "middle": 35, "late": 45, "night": 55},
+            "writing": {"first": 20, "middle": 30, "late": 40, "night": 50},
+            "reading": {"first": 20, "middle": 30, "late": 35, "night": 40},
+            "admin":   {"first": 15, "middle": 25, "late": 25, "night": 30},
         },
         "noise_sd": 7.0,
         "interruption_prob": 0.18,
@@ -72,10 +75,10 @@ USER_ARCHETYPES: tuple[dict[str, Any], ...] = (
     {
         "name": "high_capacity_uniform",
         "task_focus_minutes": {
-            "coding":  {"morning": 50, "afternoon": 50, "evening": 45},
-            "writing": {"morning": 45, "afternoon": 45, "evening": 40},
-            "reading": {"morning": 35, "afternoon": 35, "evening": 30},
-            "admin":   {"morning": 30, "afternoon": 30, "evening": 25},
+            "coding":  {"first": 50, "middle": 50, "late": 45, "night": 40},
+            "writing": {"first": 45, "middle": 45, "late": 40, "night": 35},
+            "reading": {"first": 35, "middle": 35, "late": 30, "night": 25},
+            "admin":   {"first": 30, "middle": 30, "late": 25, "night": 25},
         },
         "noise_sd": 4.0,
         "interruption_prob": 0.10,
@@ -114,7 +117,6 @@ def generate_users(n: int, seed: int = 0) -> list[SimulatedUser]:
     users: list[SimulatedUser] = []
     for i in range(n):
         archetype = USER_ARCHETYPES[i % len(USER_ARCHETYPES)]
-        # Perturb focus minutes per cell.
         focus_minutes = {
             task: {
                 tod: max(10.0, base + rng.uniform(-5.0, 5.0))

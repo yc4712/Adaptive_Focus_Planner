@@ -11,6 +11,7 @@ from ingestion.chunker import (
     word_count,
 )
 
+
 # --- small helpers ----------------------------------------------------------
 
 def test_word_count_basic():
@@ -77,7 +78,7 @@ def test_chunk_text_produces_at_least_one_chunk_for_real_prose():
         "measured performance on a sustained attention task. The protocol "
         "lasted 90 minutes per session with breaks at fixed intervals."
     )
-    cfg = ChunkingConfig(chunk_size=80, chunk_overlap=20, min_chunk_size=30)
+    cfg = ChunkingConfig(chunk_size=80, chunk_overlap_sentences=2, min_chunk_size=30)
     chunks = chunk_text(text, cfg)
     assert len(chunks) >= 1
 
@@ -90,7 +91,7 @@ def test_chunk_text_drops_pure_boilerplate():
         "doi.org/10.1234/abc\n"
         "12\n"
     )
-    cfg = ChunkingConfig(chunk_size=80, chunk_overlap=20, min_chunk_size=30)
+    cfg = ChunkingConfig(chunk_size=80, chunk_overlap_sentences=2, min_chunk_size=30)
     assert chunk_text(text, cfg) == []
 
 
@@ -103,7 +104,7 @@ def test_chunk_text_strips_inline_citations():
         "Cognitive recovery during work has been studied extensively. Short "
         "breaks help restore attention and reduce fatigue across tasks."
     )
-    cfg = ChunkingConfig(chunk_size=200, chunk_overlap=20, min_chunk_size=30)
+    cfg = ChunkingConfig(chunk_size=200, chunk_overlap_sentences=2, min_chunk_size=30)
     chunks = chunk_text(text, cfg)
     combined = " ".join(chunks)
     assert "Schultz" not in combined

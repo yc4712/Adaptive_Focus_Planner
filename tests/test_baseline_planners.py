@@ -32,7 +32,7 @@ def test_fixed_long_focus_returns_exactly_three_blocks():
 def test_rule_based_planner_returns_exactly_three_blocks():
     plan = rule_based_planner(
         task_type="coding",
-        time_of_day="morning",
+        time_of_day="first",
         energy=4,
         last_outcome="completed",
     )
@@ -41,10 +41,10 @@ def test_rule_based_planner_returns_exactly_three_blocks():
     assert len(plan) == 3
 
 
-def test_rule_based_planner_coding_morning_high_energy_uses_45_10():
+def test_rule_based_planner_coding_first_high_energy_uses_45_10():
     plan = rule_based_planner(
         task_type="coding",
-        time_of_day="morning",
+        time_of_day="first",
         energy=4,
         last_outcome="completed",
     )
@@ -58,7 +58,7 @@ def test_rule_based_planner_coding_morning_high_energy_uses_45_10():
 def test_rule_based_planner_interrupted_reduces_focus():
     plan = rule_based_planner(
         task_type="coding",
-        time_of_day="morning",
+        time_of_day="first",
         energy=4,
         last_outcome="interrupted",
     )
