@@ -1,12 +1,42 @@
 {
   "u1": {
-    "coding_morning": 45,
-    "writing_evening": 30,
-    "reading_afternoon": 25
+    "coding_first": 45,
+    "coding_first_stats": {
+      "mean": 46.6,
+      "std": 3.33,
+      "n_eff": 1.56
+    },
+    "reading_middle": 23,
+    "reading_middle_stats": {
+      "mean": 24.1,
+      "std": 1.39,
+      "n_eff": 1.06
+    },
+    "writing_late": 29,
+    "writing_late_stats": {
+      "mean": 30.4,
+      "std": 2.5,
+      "n_eff": 1.59
+    }
   },
   "u2": {
-    "coding_morning": 50,
-    "reading_evening": 20,
-    "admin_afternoon": 15
+    "coding_first": 49,
+    "coding_first_stats": {
+      "mean": 49.9,
+      "std": 1.59,
+      "n_eff": 1.53
+    },
+    "admin_middle": 16,
+    "admin_middle_stats": {
+      "mean": 16.4,
+      "std": 1.5,
+      "n_eff": 1.32
+    },
+    "reading_late": 20,
+    "reading_late_stats": {
+      "mean": 20.8,
+      "std": 1.85,
+      "n_eff": 1.18
+    }
   }
 }

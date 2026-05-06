@@ -1,29 +1,170 @@
 [
   {
+    "timestamp": "2026-04-15T09:05:00+00:00",
     "user_id": "u1",
     "task_type": "coding",
-    "time_of_day": "morning",
+    "time_of_day": "first",
     "recommended_focus": 45,
     "actual_sustainable_focus": 50,
     "outcome": "completed",
-    "notes": "Good momentum before checking messages."
+    "notes": "Good momentum before checking messages.",
+    "difficulty": 3,
+    "urgency": 3
   },
   {
+    "timestamp": "2026-04-17T09:10:00+00:00",
+    "user_id": "u1",
+    "task_type": "coding",
+    "time_of_day": "first",
+    "recommended_focus": 45,
+    "actual_sustainable_focus": 42,
+    "outcome": "completed",
+    "notes": "Slightly tired but pushed through.",
+    "difficulty": 4,
+    "urgency": 2
+  },
+  {
+    "timestamp": "2026-04-20T08:55:00+00:00",
+    "user_id": "u1",
+    "task_type": "coding",
+    "time_of_day": "first",
+    "recommended_focus": 45,
+    "actual_sustainable_focus": 48,
+    "outcome": "extended",
+    "notes": "Felt like I was in flow.",
+    "difficulty": 3,
+    "urgency": 4
+  },
+  {
+    "timestamp": "2026-04-22T13:40:00+00:00",
     "user_id": "u1",
     "task_type": "reading",
-    "time_of_day": "afternoon",
+    "time_of_day": "middle",
     "recommended_focus": 30,
     "actual_sustainable_focus": 22,
     "outcome": "interrupted",
-    "notes": "Lost focus after lunch."
+    "notes": "Lost focus after lunch.",
+    "difficulty": 3,
+    "urgency": 2
   },
   {
+    "timestamp": "2026-04-24T14:00:00+00:00",
+    "user_id": "u1",
+    "task_type": "reading",
+    "time_of_day": "middle",
+    "recommended_focus": 25,
+    "actual_sustainable_focus": 25,
+    "outcome": "completed",
+    "notes": "Shorter session worked better.",
+    "difficulty": 2,
+    "urgency": 2
+  },
+  {
+    "timestamp": "2026-04-25T19:30:00+00:00",
+    "user_id": "u1",
+    "task_type": "writing",
+    "time_of_day": "late",
+    "recommended_focus": 30,
+    "actual_sustainable_focus": 33,
+    "outcome": "completed",
+    "notes": "Quiet evening, good for writing.",
+    "difficulty": 4,
+    "urgency": 3
+  },
+  {
+    "timestamp": "2026-04-26T20:00:00+00:00",
+    "user_id": "u1",
+    "task_type": "writing",
+    "time_of_day": "late",
+    "recommended_focus": 30,
+    "actual_sustainable_focus": 28,
+    "outcome": "completed",
+    "notes": "",
+    "difficulty": 3,
+    "urgency": 3
+  },
+  {
+    "timestamp": "2026-04-15T08:30:00+00:00",
+    "user_id": "u2",
+    "task_type": "coding",
+    "time_of_day": "first",
+    "recommended_focus": 45,
+    "actual_sustainable_focus": 52,
+    "outcome": "extended",
+    "notes": "Strong morning.",
+    "difficulty": 3,
+    "urgency": 3
+  },
+  {
+    "timestamp": "2026-04-17T08:35:00+00:00",
+    "user_id": "u2",
+    "task_type": "coding",
+    "time_of_day": "first",
+    "recommended_focus": 50,
+    "actual_sustainable_focus": 48,
+    "outcome": "completed",
+    "notes": "",
+    "difficulty": 4,
+    "urgency": 4
+  },
+  {
+    "timestamp": "2026-04-19T08:40:00+00:00",
+    "user_id": "u2",
+    "task_type": "coding",
+    "time_of_day": "first",
+    "recommended_focus": 50,
+    "actual_sustainable_focus": 50,
+    "outcome": "completed",
+    "notes": "",
+    "difficulty": 3,
+    "urgency": 3
+  },
+  {
+    "timestamp": "2026-04-21T15:00:00+00:00",
     "user_id": "u2",
     "task_type": "admin",
-    "time_of_day": "afternoon",
+    "time_of_day": "middle",
     "recommended_focus": 20,
     "actual_sustainable_focus": 18,
     "outcome": "completed",
-    "notes": "Short admin blocks worked well."
+    "notes": "Short admin blocks worked well.",
+    "difficulty": 2,
+    "urgency": 2
+  },
+  {
+    "timestamp": "2026-04-23T15:15:00+00:00",
+    "user_id": "u2",
+    "task_type": "admin",
+    "time_of_day": "middle",
+    "recommended_focus": 15,
+    "actual_sustainable_focus": 15,
+    "outcome": "completed",
+    "notes": "",
+    "difficulty": 1,
+    "urgency": 3
+  },
+  {
+    "timestamp": "2026-04-24T20:30:00+00:00",
+    "user_id": "u2",
+    "task_type": "reading",
+    "time_of_day": "late",
+    "recommended_focus": 25,
+    "actual_sustainable_focus": 18,
+    "outcome": "interrupted",
+    "notes": "Couldn't focus, distracted.",
+    "difficulty": 3,
+    "urgency": 2
+  },
+  {
+    "timestamp": "2026-04-26T21:00:00+00:00",
+    "user_id": "u2",
+    "task_type": "reading",
+    "time_of_day": "late",
+    "recommended_focus": 20,
+    "actual_sustainable_focus": 22,
+    "outcome": "completed",
+    "notes": "",
+    "difficulty": 2,
+    "urgency": 2
   }
 ]
