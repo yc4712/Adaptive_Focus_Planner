@@ -27,6 +27,7 @@ from ingestion.chunker import ChunkingConfig
 from ingestion.pdf_to_txt import convert_pdf_folder_to_txt
 from retrieval.embed_index import EmbeddingIndex
 
+
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 RAW_DIR = PROJECT_ROOT / "data" / "raw_knowledge"
 PROCESSED_DIR = PROJECT_ROOT / "data" / "processed"
@@ -83,9 +84,8 @@ def stage_build_chunks(input_dir: Path, chunks_path: Path) -> int:
     print(f"[2/3] Chunking {input_dir} -> {chunks_path}")
     config = ChunkingConfig(
         chunk_size=300,
-        chunk_overlap=60,
+        chunk_overlap_sentences=2,
         min_chunk_size=80,
-        max_paragraph_words=300,
         drop_front_matter=True,
         drop_reference_section=True,
     )

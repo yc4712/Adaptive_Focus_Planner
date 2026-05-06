@@ -45,9 +45,8 @@ def build_corpus(
 if __name__ == "__main__":
     config = ChunkingConfig(
         chunk_size=300,
-        chunk_overlap=60,
+        chunk_overlap_sentences=2,
         min_chunk_size=80,
-        max_paragraph_words=300,
         drop_front_matter=True,
         drop_reference_section=True,
     )
