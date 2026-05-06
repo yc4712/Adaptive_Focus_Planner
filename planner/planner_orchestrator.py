@@ -60,14 +60,17 @@ def build_planner_bundle(
     energy: int,
     last_outcome: str,
     difficulty: int = 3,
+    urgency: int = 3,
 ) -> dict[str, Any]:
     """
     Generate plans from every planner variant for the given context.
 
-    `difficulty` is a 1-5 self-report of expected task difficulty/urgency.
-    Defaults to 3 (neutral) if the caller doesn't supply one. It's threaded
-    through the RAG context and the LLM planners so they can react to
-    "hard task today" -- the fixed-timer baselines ignore it on purpose.
+    `difficulty` is a 1-5 self-report of expected task difficulty.
+    `urgency` is a 1-5 self-report of deadline pressure.
+
+    Both default to 3 (neutral) and are threaded through to the LLM
+    planners and the rule-based planner. Fixed-timer baselines ignore
+    them on purpose.
     """
     # ---- shared signals ----------------------------------------------------
     memory = load_json(MEMORY_PATH, {})
@@ -94,6 +97,7 @@ def build_planner_bundle(
         "energy_level": energy,
         "last_outcome": last_outcome,
         "difficulty": difficulty,
+        "urgency": urgency,
         "notes": f"user {user_id} planning next 3 work/break blocks",
     }
     rag_debug = rag_retriever.retrieve_with_debug(rag_context, top_k=5, fetch_k=15)
@@ -107,6 +111,7 @@ def build_planner_bundle(
             "rule_based",
             rule_based_planner,
             task_type, time_of_day, energy, last_outcome,
+            difficulty, urgency,
         ),
         "hardcoded_personalized": _run_planner(
             "hardcoded_personalized",
@@ -129,6 +134,7 @@ def build_planner_bundle(
             memory_focus=memory_focus if use_memory else None,
             retrieved_evidence=rag_evidence if use_retrieval else [],
             difficulty=difficulty,
+            urgency=urgency,
         )
 
     bundle = {key: asdict(value) for key, value in results.items()}
@@ -139,5 +145,6 @@ def build_planner_bundle(
         "rag_query": rag_debug["query"],
         "rag_evidence": rag_evidence,
         "difficulty": difficulty,
+        "urgency": urgency,
     }
     return bundle

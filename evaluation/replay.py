@@ -27,12 +27,13 @@ from typing import Any, Callable
 
 from evaluation.simulator import SessionOutcome, simulate_session
 from evaluation.synthetic_users import (
+    SimulatedUser,
     TASK_TYPES,
     TIMES_OF_DAY,
-    SimulatedUser,
 )
 from memory.memory_updater import append_session_log, update_structured_memory
 from utils.io import save_json
+
 
 PlannerCallable = Callable[..., tuple[list[dict[str, Any]], str]]
 
@@ -61,8 +62,7 @@ def run_one_planner(
     planner_fn: PlannerCallable,
     users: list[SimulatedUser],
     config: ReplayConfig,
-    planner_kwargs_builder: Callable[[SimulatedUser, str, str, int, str, int, Path, Path], 
-    dict[str, Any]],
+    planner_kwargs_builder: Callable[[SimulatedUser, str, str, int, str, int, Path, Path], dict[str, Any]],
 ) -> list[SessionOutcome]:
     """
     Run a single planner across all users and all days.
@@ -94,9 +94,11 @@ def run_one_planner(
                     outcomes[-1].outcome if outcomes else "completed"
                 )
                 difficulty = day_rng.randint(2, 4)
+                urgency = day_rng.randint(2, 4)
 
                 kwargs = planner_kwargs_builder(
-                    user, task_type, time_of_day, energy, last_outcome, difficulty,
+                    user, task_type, time_of_day, energy, last_outcome,
+                    difficulty, urgency,
                     memory_path, session_path,
                 )
 
@@ -140,6 +142,7 @@ def run_one_planner(
                     outcome=outcome.outcome,
                     notes="simulated",
                     difficulty=difficulty,
+                    urgency=urgency,
                 )
                 update_structured_memory(memory_path, session_path)
 

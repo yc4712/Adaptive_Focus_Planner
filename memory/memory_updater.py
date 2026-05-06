@@ -5,19 +5,31 @@ Two responsibilities:
   - append_session_log: write a single session record to the session log
   - update_structured_memory: aggregate the log into per-user memory
 
-The aggregation is more sophisticated than a plain mean:
+Aggregation details:
   1. *Recency weighting* via exponential decay (half-life = HALF_LIFE_DAYS).
-     A 2-week-old session counts half as much as today's; a month-old
-     session counts a quarter.
-  2. *Outcome weighting* -- 'interrupted' and 'abandoned' aren't discarded;
-     they pull the estimate down at half weight, since they're real
-     evidence the user couldn't sustain that long.
-  3. *Robust to missing data* -- works fine with no timestamps (treats
-     all sessions as 'today') so existing data files keep working.
+     A 2-week-old session counts half as much as today's.
+  2. *Outcome weighting* -- 'interrupted' and 'abandoned' are not discarded;
+     they pull the estimate down at half weight, since they're real evidence
+     the user couldn't sustain that long.
+  3. *Conservative point estimate*. The headline value stored per
+     (user, task, time) cell is `mean - SAFETY_K * std` (clipped to a
+     floor), not the raw mean. This is the fix for the bug the eval
+     harness surfaced: recommending the mean made roughly half of
+     sessions overshoot the user's actual capacity that day, since the
+     user's actual focus fluctuates around the mean. A conservative
+     point estimate is far better as a recommendation than the mean,
+     because the cost of overshooting (interruption / abandonment) is
+     larger than the cost of undershooting (extension / mild boredom).
+  4. *Both stats stored*. The full mean and std (and weighted N) are
+     also stored under <task>_<time>_stats so callers that want to use
+     a different point estimate can.
+  5. Robust to missing data -- works fine with no timestamps (treats all
+     sessions as 'today') so existing data files keep working.
 """
 
 from __future__ import annotations
 
+import math
 from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
@@ -25,15 +37,18 @@ from typing import Any
 
 from utils import load_json, save_json
 
+
 # Tunables. Pulled to module-level so they can be patched in tests.
 HALF_LIFE_DAYS = 14.0
+SAFETY_K = 0.5            # how many std-devs below the mean we recommend
+MIN_RECOMMENDATION = 15   # never recommend less than this many minutes
 OUTCOME_WEIGHTS: dict[str, float] = {
     "completed":   1.0,
     "extended":    1.0,
     "interrupted": 0.5,
     "abandoned":   0.5,
 }
-MIN_TOTAL_WEIGHT = 0.5  # ignore (user, key) cells with too little evidence
+MIN_TOTAL_WEIGHT = 0.5    # ignore (user, key) cells with too little evidence
 
 
 def _now_iso() -> str:
@@ -58,6 +73,21 @@ def _recency_weight(timestamp_iso: str | None, now: datetime | None = None) -> f
     return 0.5 ** (age_days / HALF_LIFE_DAYS)
 
 
+def _weighted_mean_std(values_weights: list[tuple[float, float]]) -> tuple[float, float]:
+    """Return (weighted mean, weighted std) for a list of (value, weight) pairs.
+
+    Uses the *biased* weighted std (population formula) -- we don't try to
+    correct for sample size, since the weights are already a soft sample
+    count and small-N corrections would introduce more noise than they fix.
+    """
+    total_weight = sum(w for _, w in values_weights)
+    if total_weight <= 0:
+        return 0.0, 0.0
+    mean = sum(v * w for v, w in values_weights) / total_weight
+    variance = sum(w * (v - mean) ** 2 for v, w in values_weights) / total_weight
+    return mean, math.sqrt(max(variance, 0.0))
+
+
 def append_session_log(
     session_log_path: Path,
     user_id: str,
@@ -68,6 +98,7 @@ def append_session_log(
     outcome: str,
     notes: str = "",
     difficulty: int | None = None,
+    urgency: int | None = None,
 ) -> dict[str, Any]:
     """Append a session record to the log."""
     logs = load_json(session_log_path, [])
@@ -83,6 +114,8 @@ def append_session_log(
     }
     if difficulty is not None:
         record["difficulty"] = int(difficulty)
+    if urgency is not None:
+        record["urgency"] = int(urgency)
     logs.append(record)
     save_json(session_log_path, logs)
     return record
@@ -92,22 +125,31 @@ def update_structured_memory(
     memory_path: Path,
     session_log_path: Path,
     now: datetime | None = None,
-) -> dict[str, dict[str, int]]:
+) -> dict[str, dict[str, Any]]:
     """
     Aggregate session logs into per-user memory.
 
-    Output shape (preserves existing schema):
+    Output schema:
         {
           user_id: {
-            "{task}_{time_of_day}": int  # weighted-mean focus minutes
+            "<task>_<time_of_day>":         int,    # conservative estimate
+            "<task>_<time_of_day>_stats":   {       # full distribution
+                "mean":  float,
+                "std":   float,
+                "n_eff": float                       # weighted N
+            },
           }
         }
+
+    The bare `<task>_<time_of_day>` key is what callers like
+    get_memory_focus() use directly as a focus recommendation. It is
+    NOT the mean -- it's mean minus SAFETY_K * std, clipped to
+    MIN_RECOMMENDATION.
     """
     logs: list[dict[str, Any]] = load_json(session_log_path, [])
     now = now or datetime.now(timezone.utc)
 
-    # (user, key) -> list of (focus_minutes, weight)
-    grouped: defaultdict[tuple[str, str], list[tuple[int, float]]] = defaultdict(list)
+    grouped: defaultdict[tuple[str, str], list[tuple[float, float]]] = defaultdict(list)
 
     for log in logs:
         outcome = log.get("outcome", "completed")
@@ -126,18 +168,25 @@ def update_structured_memory(
         weight = outcome_weight * recency
 
         key = (user_id, f"{task_type}_{time_of_day}")
-        grouped[key].append((int(actual), weight))
+        grouped[key].append((float(actual), weight))
 
     # Build memory from scratch -- avoids stale entries when sessions get
     # removed or reclassified.
-    memory: dict[str, dict[str, int]] = {}
+    memory: dict[str, dict[str, Any]] = {}
     for (user_id, key), entries in grouped.items():
         total_weight = sum(w for _, w in entries)
         if total_weight < MIN_TOTAL_WEIGHT:
             continue
-        weighted_sum = sum(value * w for value, w in entries)
+        mean, std = _weighted_mean_std(entries)
+        conservative = max(MIN_RECOMMENDATION, int(round(mean - SAFETY_K * std)))
+
         memory.setdefault(user_id, {})
-        memory[user_id][key] = int(round(weighted_sum / total_weight))
+        memory[user_id][key] = conservative
+        memory[user_id][f"{key}_stats"] = {
+            "mean":  round(mean, 1),
+            "std":   round(std, 2),
+            "n_eff": round(total_weight, 2),
+        }
 
     save_json(memory_path, memory)
     return memory
@@ -151,9 +200,8 @@ def memory_evidence_count(
     now: datetime | None = None,
 ) -> float:
     """
-    Total *weighted* number of sessions backing a (user, task, time) cell.
-    Useful for confidence-aware UI ("we have 3.4 weighted sessions for you
-    on coding mornings"). Returns 0.0 if no evidence.
+    Total weighted number of sessions backing a (user, task, time) cell.
+    Useful for confidence-aware UI.
     """
     logs: list[dict[str, Any]] = load_json(session_log_path, [])
     now = now or datetime.now(timezone.utc)

@@ -10,6 +10,7 @@ from planner.block_generator import format_plan
 from planner.planner_orchestrator import build_planner_bundle
 from planner.replanning_agent import replan_after_feedback
 
+
 # ---------------------------------------------------------------------------
 # Layout description
 # ---------------------------------------------------------------------------
@@ -96,6 +97,7 @@ def safe_build_bundle(
     energy: int,
     last_outcome: str,
     difficulty: int,
+    urgency: int,
 ) -> tuple:
     try:
         bundle = build_planner_bundle(
@@ -105,6 +107,7 @@ def safe_build_bundle(
             energy=energy,
             last_outcome=last_outcome,
             difficulty=difficulty,
+            urgency=urgency,
         )
     except Exception as error:
         return _error_outputs(f"Planner error: {error}")
@@ -158,6 +161,8 @@ def run_log_session(
     actual_sustainable_focus: int,
     outcome: str,
     notes: str,
+    difficulty: int = 3,
+    urgency: int = 3,
 ) -> str:
     """
     Manually log a completed session and update structured memory. This is
@@ -175,13 +180,22 @@ def run_log_session(
             actual_sustainable_focus=actual_sustainable_focus,
             outcome=outcome,
             notes=notes,
+            difficulty=difficulty,
+            urgency=urgency,
         )
         memory = update_structured_memory(MEMORY_PATH, SESSION_LOG_PATH)
         user_summary = memory.get(user_id, {})
     except Exception as error:
         return f"Failed to log session: {error}"
 
-    summary_lines = [f"  {k}: {v} min" for k, v in sorted(user_summary.items())]
+    # Memory now contains both bare keys (int recommendations) and _stats
+    # subkeys (dicts with mean/std/n_eff). Display only the bare keys in the
+    # summary; the stats are visible in the orchestrator's evidence panel.
+    summary_lines = [
+        f"  {k}: {v} min recommended (mean={memory[user_id].get(k + '_stats', {}).get('mean', '?')})"
+        for k, v in sorted(user_summary.items())
+        if not k.endswith("_stats")
+    ]
     return (
         f"Session logged: {record}\n\n"
         f"Updated memory for {user_id}:\n"
@@ -215,8 +229,8 @@ with gr.Blocks() as demo:
 
     with gr.Row():
         time_of_day = gr.Dropdown(
-            choices=["morning", "afternoon", "evening"],
-            value="morning", label="Time of Day",
+            choices=["first", "middle", "late", "night"],
+            value="first", label="Work Block Position",
         )
         energy = gr.Slider(
             minimum=1, maximum=5, step=1, value=4, label="Energy Level",
@@ -227,10 +241,15 @@ with gr.Blocks() as demo:
         value="completed", label="Last Session Outcome",
     )
 
-    difficulty = gr.Slider(
-        minimum=1, maximum=5, step=1, value=3,
-        label="Task Difficulty / Urgency (1=easy, 5=hard)",
-    )
+    with gr.Row():
+        difficulty = gr.Slider(
+            minimum=1, maximum=5, step=1, value=3,
+            label="Task Difficulty (1=very easy, 5=very difficult)",
+        )
+        urgency = gr.Slider(
+            minimum=1, maximum=5, step=1, value=3,
+            label="Urgency / Deadline Pressure (1=none, 5=imminent)",
+        )
 
     generate_button = gr.Button("Generate All Plans")
 
@@ -299,7 +318,7 @@ with gr.Blocks() as demo:
 
     generate_button.click(
         fn=safe_build_bundle,
-        inputs=[user_id, task_type, time_of_day, energy, last_outcome, difficulty],
+        inputs=[user_id, task_type, time_of_day, energy, last_outcome, difficulty, urgency],
         outputs=generate_outputs,
     )
 
@@ -308,6 +327,7 @@ with gr.Blocks() as demo:
         inputs=[
             user_id, task_type, time_of_day,
             log_recommended, log_actual, log_outcome, log_notes,
+            difficulty, urgency,
         ],
         outputs=[log_output],
     )
