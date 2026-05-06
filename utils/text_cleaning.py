@@ -92,6 +92,8 @@ NOISY_LINE_REGEXES: tuple[re.Pattern[str], ...] = (
     ),
     # "Vol. 12, No. 3" style markers
     re.compile(r"^\s*vol\.\s*\d+,?\s*no\.\s*\d+", re.IGNORECASE),
+    # PDF horizontal rule artifacts: long runs of dashes (table separators)
+    re.compile(r"^\s*[-=_]{10,}\s*$"),
 )
 
 # Lines that look like figure/table captions. These often get injected
@@ -228,6 +230,10 @@ def strip_inline_citations(text: str) -> str:
         text,
     )
 
+    # Long runs of dashes (horizontal-rule artifacts) -- these creep in when
+    # pypdf flattens a table separator into prose.
+    text = re.sub(r"[-=_]{5,}", " ", text)
+
     # Citations.
     text = PAREN_CITATION_REGEX.sub("", text)
     text = BRACKET_REF_REGEX.sub("", text)
@@ -256,7 +262,9 @@ def strip_inline_citations(text: str) -> str:
     # right after an existing period (e.g. "Bennett et al. [17]." -> "et al..")
     text = re.sub(r"\.\.+", ".", text)
     text = re.sub(r",,+", ",", text)
-    text = re.sub(r"\s{2,}", " ", text)
+    # collapse runs of horizontal whitespace but PRESERVE newlines, since
+    # downstream chunking uses them to detect section/paragraph boundaries.
+    text = re.sub(r"[ \t]{2,}", " ", text)
     return text.strip()
 
 
