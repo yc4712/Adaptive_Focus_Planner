@@ -37,30 +37,34 @@ from planner.baseline_planners import (
     rule_based_planner,
 )
 
+
 # --- Per-planner kwargs adapters --------------------------------------------
 #
 # Each planner has a different call signature. These builders take the
-# common simulator inputs and produce the right kwargs dict for `planner_fn`.
+# common simulator inputs (user, task, tod, energy, last_outcome, difficulty,
+# urgency) and produce the right kwargs dict for `planner_fn`.
 
-def _kwargs_fixed_25(user, task, tod, energy, last, difficulty, mem_path, sess_path):
+def _kwargs_fixed_25(user, task, tod, energy, last, difficulty, urgency, mem_path, sess_path):
     return {"task_type": task}
 
 
-def _kwargs_fixed_50(user, task, tod, energy, last, difficulty, mem_path, sess_path):
+def _kwargs_fixed_50(user, task, tod, energy, last, difficulty, urgency, mem_path, sess_path):
     return {"task_type": task}
 
 
-def _kwargs_rule_based(user, task, tod, energy, last, difficulty, mem_path, sess_path):
+def _kwargs_rule_based(user, task, tod, energy, last, difficulty, urgency, mem_path, sess_path):
     return {
         "task_type": task,
         "time_of_day": tod,
         "energy": energy,
         "last_outcome": last,
+        "difficulty": difficulty,
+        "urgency": urgency,
     }
 
 
 def _kwargs_hardcoded_personalized(
-    user, task, tod, energy, last, difficulty, mem_path, sess_path,
+    user, task, tod, energy, last, difficulty, urgency, mem_path, sess_path,
 ):
     return {
         "user_id": user.user_id,
@@ -70,13 +74,12 @@ def _kwargs_hardcoded_personalized(
         "last_outcome": last,
         "memory_path": mem_path,
         "heuristics_path": HEURISTICS_PATH,
-        "session_log_path": sess_path,
     }
 
 
 def _make_llm_kwargs_builder(use_memory: bool, use_retrieval: bool):
     """Returns a kwargs-builder for one of the four LLM ablation variants."""
-    def builder(user, task, tod, energy, last, difficulty, mem_path, sess_path):
+    def builder(user, task, tod, energy, last, difficulty, urgency, mem_path, sess_path):
         # Lazy import: only needed when --skip-llm is False.
         from memory.memory_store import get_memory_focus
         from retrieval.retriever import RAGRetriever
@@ -97,6 +100,7 @@ def _make_llm_kwargs_builder(use_memory: bool, use_retrieval: bool):
                     "energy_level": energy,
                     "last_outcome": last,
                     "difficulty": difficulty,
+                    "urgency": urgency,
                 },
                 top_k=5,
             )
@@ -110,6 +114,7 @@ def _make_llm_kwargs_builder(use_memory: bool, use_retrieval: bool):
             "memory_focus": memory_focus,
             "retrieved_evidence": rag_evidence,
             "difficulty": difficulty,
+            "urgency": urgency,
         }
     return builder
 
