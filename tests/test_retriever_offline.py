@@ -84,6 +84,27 @@ def test_build_query_outcome_specific_terms():
     assert "interruption" in interrupted_query.lower() or "switching" in interrupted_query.lower()
 
 
+def test_build_query_includes_urgency_in_context_tag():
+    retriever = RAGRetriever()
+    query = retriever.build_query(
+        {"task_type": "coding", "energy_level": 4, "urgency": 5}
+    )
+    assert "urgency" in query.lower()
+
+
+def test_build_query_high_urgency_adds_completion_vocabulary():
+    """High-urgency contexts should pull on task-completion / motivation
+    research, not just on focus-duration research."""
+    retriever = RAGRetriever()
+    high_urgency = retriever.build_query(
+        {"task_type": "coding", "energy_level": 4, "urgency": 5}
+    )
+    assert "completion" in high_urgency.lower() or "motivation" in high_urgency.lower()
+    # And the same query without urgency does NOT have those terms
+    no_urgency = retriever.build_query({"task_type": "coding", "energy_level": 4})
+    assert "task completion" not in no_urgency.lower()
+
+
 def test_build_query_falls_back_with_empty_context():
     retriever = RAGRetriever()
     query = retriever.build_query({})
