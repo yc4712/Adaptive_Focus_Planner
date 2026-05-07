@@ -74,6 +74,11 @@ def _kwargs_hardcoded_personalized(
         "last_outcome": last,
         "memory_path": mem_path,
         "heuristics_path": HEURISTICS_PATH,
+        # Passing session_log_path enables the confidence-aware blending in
+        # adaptive_planner (the _memory_blend_weight ramp). Without it, the
+        # planner runs in backwards-compat mode (alpha=1.0) and fully trusts
+        # the memory value even when there's only 1 session of evidence.
+        "session_log_path": sess_path,
     }
 
 
