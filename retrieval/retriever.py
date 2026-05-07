@@ -272,6 +272,23 @@ class RAGRetriever:
                 else f"; difficulty {difficulty}"
             )
 
+        urgency = context.get("urgency")
+        if urgency:
+            context_tag = (
+                f"{context_tag}; urgency {urgency}" if context_tag
+                else f"; urgency {urgency}"
+            )
+            # High-urgency sessions benefit most from research on
+            # task completion, sustained motivation, and goal pursuit.
+            try:
+                if int(urgency) >= 4:
+                    vocab_parts.append(
+                        "task completion goal pursuit deadline motivation "
+                        "sustained effort"
+                    )
+            except (TypeError, ValueError):
+                pass
+
         if not vocab_parts:
             return DEFAULT_FALLBACK_QUERY
 
