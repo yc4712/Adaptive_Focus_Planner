@@ -1,0 +1,345 @@
+Mental eﬀort causes vigilance decrease due
+to resource depletion
+Annika S. Smit *, Paul A.T.M. Eling, Anton M.L. Coenen
+NICI/Department of Biological Psychology, Montessorilaan 3, P.O. Box 9104, University of Nijmegen,
+6500 HE Nijmegen, The Netherlands
+Received 19 May 2003; received in revised form 1 September 2003; accepted 18 November 2003
+Abstract
+The resource view on vigilance performance was tested. First, a low demanding task was
+compared with a similar low demanding task in which stimulus presentation was less monot-
+onous due to added, irrelevant, stimuli. The resource view, maintaining that vigilance is low-
+ered by hard mental work, predicts that addition of irrelevant stimuli will not aﬀect
+performance. The classic arousal theory, however, states that arousal drops due to monoto-
+nous stimulus presentation and predicts that decreasing monotony will enhance performance.
+Results showed that performance was unaﬀected by added stimuli. Second, we tested whether
+a high-demanding task (with identical stimulus presentation as the low demanding task, but
+diﬀerent instruction) would cause a greater decline in performance than the low demanding
+task. Indeed, in the high-demanding task performance was aﬀected most. In sum, it appears
+that vigilance decreases due to hard mental work, which requires many resources. Both overall
+performance and decrement in performance can be explained in terms of resources, and this
+suggests that vigilance tasks should be resource-demanding tasks, which do not have to be
+of long duration.
+/C211 2003 Elsevier B.V. All rights reserved.
+PsycINFO classiﬁcation: 2380 Consciousness states
+Keywords: Sustained attention; Vigilance; Performance; Arousal; Resources
+Acta Psychologica 115 (2004) 35–42
+www.elsevier.com/locate/actpsy
+* Corresponding author. Tel.: +31-24-361-2541; fax: +31-24-361-6066.
+E-mail address: a.smit@nici.kun.nl (A.S. Smit).
+0001-6918/$ - see front matter /C211 2003 Elsevier B.V. All rights reserved.
+doi:10.1016/j.actpsy.2003.11.001
+
+1. Introduction
+Performance on sustained attention tasks is known to decrease with time on task.
+One of the ﬁrst theories that sought to explain this decrement was the arousal theory,
+a derivative of arousal theories on general human performance (see e.g. Eysenck,
+1982). This approach argues that the decrement in performance is due to lack of
+stimulation, needed to maintain alertness at a required level (Ballard, 1996; Eysenck,
+1982). More speciﬁcally, it assumes that a state of vigilance cannot be maintained
+under conditions of repetitive stimulation (Parasuraman, 1985), due to perceptual
+habituation (Mackworth, 1969; Stroh, 1971). Mackworth maintained that monoto-
+nous stimulus presentation causes habituation. This, in turn, decreases arousal and
+thus results in a performance decrement (Mackworth, 1969). The arousal theory pre-
+dicts that a greater complexity of the stimulus situation results in a smaller decre-
+ment, which has indeed been found (see Stroh, 1971, for an overview).
+Some ﬁndings do not corroborate with the arousal theory’s predictions. First,
+arousal primarily aﬀects overall performance, rather than performance decrement
+(Jewett, Dijk, Kronauer, & Dinges, 1999; Parasuraman, 1998). However, decrement
+eﬀects have been found in some studies (Smit, Eling, & Coenen, 2002). Second, par-
+ticipants report a substantial processing load during vigilance tasks (Hoﬀman, Sher-
+rick, & Warm, 1998). This suggests that vigilance tasks are not merely boring, but
+can be mentally demanding.
+Another explanation for vigilance decrements may be found in the resource or
+capacity view on performance. Resource models have been considered in the litera-
+ture on general performance (Parasuraman, 1998; Wickens & Kessel, 1980), but can
+also be applied to sustained attention or vigilance research (see Matthews & Davies,
+2001; Warm & Dember, 1998). The resource view asserts that energy or resources are
+needed during task performance and these resources are limited in their availability
+(Wickens, 1984). Especially controlled processes, in contrast to automatic processes,
+require resources (Parasuraman, 1985). Furthermore, as tasks become more diﬃcult,
+they require more resources (Wickens, 1984). In dual-tasks, often used to test re-
+source models, performance is indeed worse than in single tasks in some studies
+(Gorissen & Eling, 1998; Matthews, Davies, Westerman, & Stammers, 2000). How-
+ever, interpretation is hindered by the fact that not only instructions are dissimilar
+between tasks, but usually also the amount and nature of stimuli. Direct comparison
+of dual and single tasks is problematic as long as these variables are not held con-
+stant.
+Prolonged performance on tasks is thought to deplete the pool of resources (Para-
+suraman, 1985), but it is not exactly clear how this depletion works (Matthews et al.,
+2000). Unfortunately, cognitively demanding tasks have rarely been used in studies
+on sustained attention performance (Matthews & Davies, 2001). Task diﬃculty in
+this ﬁeld of research is generally manipulated by decreasing discriminability of stim-
+uli (Parasuraman & Mouloua, 1987). Cognitively demanding tasks have been used in
+the form of dual-tasks, but, as stated above, comparison with single tasks has been
+problematic due to diﬀerences between single and dual-tasks with respect to the nat-
+ure and amount of presented stimuli. This experiment was conducted with the aim of
+36 A.S. Smit et al. / Acta Psychologica 115 (2004) 35–42
+
+directly testing resource view predictions with respect to long-term performance on a
+cognitively demanding task, which is directly compared with an equivalent, but low
+demanding task.
+We examined whether additional irrelevant stimuli inﬂuence performance. A sim-
+ple task was compared with a similar simple task that only diﬀered with respect to
+occasional presentation of irrelevant stimuli. According to the resource view, addi-
+tional stimuli should either have a small detrimental eﬀect or no eﬀect at all if they
+are properly ignored. The arousal theory predicts that these additional stimuli, since
+they decrease monotony in stimulus presentation, should lead to a smaller decrement
+in performance. We then directly tested the resource prediction that vigilance is de-
+clined most in a complex task that requires many processing resources. Stimulus pre-
+sentation in the complex task was identical to the task with additional stimuli, in
+order to make direct comparison possible. Merely the instructions changed.
+2. Method
+2.1. Participants
+Seventeen students (three men and 14 women; mean age: 21 years) participated
+and signed an informed consent. They fulﬁlled a course requirement or received
+20, -for partaking.
+2.2. Design and procedure
+There were four conditions of 50 min each: a control condition (in which partic-
+ipants conversed with the experimenter and read magazines); a simple, low de-
+manding task (sLDT) condition; a composite, low demanding task (cLDT) and
+a high-demanding task (HDT) condition. Participants were subjected to all condi-
+tions.
+Each condition was followed by the next a week later. Time of the day for testing
+and day of the week were held constant within subjects. The order of conditions was
+counterbalanced (balanced Latin Square) over subjects. In each condition partici-
+pants started by ﬁlling in the Thayer scale, then they were subjected to one of the
+40-min mental tasks or the control condition and ﬁnally ended with ﬁlling in the
+Thayer scale again.
+2.3. Material and stimulus presentation
+In the sLDT letters (a–z) appeared one by one, in the middle of the computer
+screen in a quasi-random pre-ﬁxed order (Arial font, size 24): each minute two tar-
+gets appeared. Stimulus duration was 200 ms, the interstimulus interval (ISI) was 800
+ms. Total number of stimuli was 2400. Total duration of the task was 40 min. The
+letters were black against a grey background. Subjects were asked to push a button
+as quickly as possible when an /C212a’ appeared, but only if this /C212a’ was preceded by an
+A.S. Smit et al. / Acta Psychologica 115 (2004) 35–42 37
+
+/C212x’. The target letter sequence (x–a) was presented 80 times. The target sequences
+were never presented directly after each other.
+In the cLDT the stimuli of the sLDT were presented, together with two other
+types of stimuli. Firstly, a grey square (2 cm by 2 cm) appeared 2 cm below the letter,
+with identical presentation durations and ISIs. Squares were either light grey (80 in
+total) or dark grey (2320 in total). Secondly, tones were presented together with the
+visual stimuli, with identical stimulus durations and ISIs. The presentations of letters
+and squares were linked. There were tones of 1500 Hz (80 in total) and of 1530 Hz
+(2320 in total). Subjects were asked to push a button as quickly as possible when an
+/C212a’ appeared, but only if it was preceded by an /C212x’ and they were instructed to ignore
+the tones and squares. The target letter sequence (x–a) appeared 80 times.
+HDT: stimulus presentation was identical to the cLDT, but the instruction dif-
+fered. Participants had to push a button with their preferred index ﬁnger when the
+/C212a’ appeared, but only if it was preceded by an /C212x’, and they had to push another but-
+ton with their non-preferred index ﬁnger if a target square appeared: the target
+square was slightly darker than the non-target squares. They had to ignore the tones.
+Participants were instructed to perform as fast and as accurately as possible and to
+give equal weight to both tasks. All targets appeared 80 times.
+We constructed the task in such a way that the mere change of instructions could
+totally change the nature of the task and thus the required amount of processing re-
+sources. Knowledge of results was not given in any task. All task data were divided
+into two equal segments (part 1 and part 2), in order to measure a possible decrement
+in performance (misses, false alarms, and Reaction Times [RTs]).
+Subjective alertness was measured with a paper-and-pencil version of the Thayer
+scale (Thayer, 1978). This scale entails four factors: general deactivation, sleep, high
+activation (ha), and general deactivation. Together, the factors are assumed to mea-
+sure subjective alertness.
+3. Results
+3.1. Statistical analyses
+Data were analyzed with repeated measures ANOVAs with Bonferroni’s conﬁ-
+dence interval adjustments and Pearson’s bivariate correlations. Task data were ana-
+lyzed with a 3 · 2 (Condition · Part) ANOVA; there are only three conditions in this
+ANOVA, as the control condition did not include performance data. Subjective data
+were computed per dimension of the Thayer scale and analyzed with a 4 · 2 (Condi-
+tion · Time: before and after task) ANOVA.
+3.2. Task data
+For performance data, see Table 1. For RTs, a main eﬀect of Task type was
+found, F ð2; 32Þ¼ 3:79; p ¼ 0:036: RTs tended to be longer for the HDT than for
+the sLDT, p ¼ 0:085. There was a nearly signiﬁcant trend towards a Task type · Part
+38 A.S. Smit et al. / Acta Psychologica 115 (2004) 35–42
+
+interaction, F ð2; 32Þ¼ 9:06; p ¼ 0:066. Post hoc tests showed that there was an in-
+crease in RTs from the ﬁrst to the second part, which however was conﬁned to
+the HDT condition ( p ¼ 0:026).
+No eﬀects were found on the amount of misses and false alarms. We subsequently
+divided the data into four blocks of 10 min each. The Task type · Part interaction for
+RTs did not reach signiﬁcance. For the amount of misses and false alarms still no
+signiﬁcant results were found. There was, however, a nearly signiﬁcant trend towards
+a main eﬀect of Task type for misses, F ð2; 32Þ¼ 3:52; p ¼ 0:052: participants tended
+to miss more targets in the HDT, but this trend was eliminated by a Bonferroni cor-
+rection.
+Additionally, we compared the letter and square task data (see Table 1). RTs were
+longer to the square target than to the letter target, F ð1; 16Þ¼ 163:46; p < 0:001 and
+more square targets were missed, F ð1; 16Þ¼ 8:14; p ¼ 0:011. More false alarms
+occurred in the square task than for the letter task, F ð1; 16Þ¼ 5:36; p ¼ 0:034. With
+respect to errors, there was a Condition · Part interaction, F ð1; 16Þ¼ 9:32;
+p ¼ 0:008. There was no signiﬁcant diﬀerence between part 1 and 2 for letter targets.
+In the square task, more errors were made in part 2 than in part 1, F ð1; 16Þ¼ 5:36;
+p ¼ 0:034.
+3.3. Thayer scale data
+There was a main eﬀect of Condition for general deactivation, F ð3; 48Þ¼ 6:87;
+p ¼ 0:001: scores were lower in the cLDT condition than in the HDT ( p ¼ 0:002).
+There was a main eﬀect of Condition for sleep, F ð3; 48Þ¼ 6:00; p ¼ 0:001: scores
+were lower in the control condition than in the sLDT condition ( p ¼ 0:013). Sleep
+scores were lower at time 1 than at time 2, F ð1; 16Þ¼ 39:07; p < 0:001. There was
+also a Condition · Time interaction, F ð3; 48Þ¼ 5:21; p ¼ 0:004. Post hoc analyses
+showed that sleep increased in all conditions ( p-values between 0.042 and 0.0001),
+but not in the control condition ( p ¼ 0:23). There was a main Condition eﬀect for
+general activation, F ð3; 48Þ¼ 6:80; p ¼ 0:001: scores were higher in the sLDT
+(p ¼ 0:011) and HDT ( p ¼ 0:038) than in the control condition. General activation
+scores were higher at time 1 than at time 2, F ð1; 16Þ¼ 34:95; p < 0:001. There was a
+Table 1
+Performance data of the three task conditions
+Task RT in ms
+(standard error)
+Misses
+(standard error)
+False alarms
+(standard error)
+Part 1 Part 2 Part 1 Part 2 Part 1 Part 2
+sLDTa 353 (16) 353 (16) 0.8 (0.3) 0.8 (0.3) 0.5 (0.2) 0.4 (0.2)
+cLDTa 360 (16) 366 (17) 0.8 (0.3) 0.5 (0.2) 0.4 (0.2) 0.5 (0.2)
+HDTa : letter
+target
+366 (16) 386 (15) 1.5 (0.41) 1.35 (0.51) 0.71 (0.19) 0.59 (0.31)
+HDTa : square
+target
+600 (11) 603 (15) 2.94 (0.60) 5.18 (1.57) 2.24 (0.72) 1.24 (0.39)
+a Total amount of stimuli per task: 2400; total amount of targets per task: 80 (in the HDT: 2 · 80 stimuli).
+A.S. Smit et al. / Acta Psychologica 115 (2004) 35–42 39
+
+Condition · Time interaction, F ð3; 48Þ¼ 4:63; p ¼ 0:001. Post hoc analyses showed
+that there was no signiﬁcant change in General activation in the sLDT and the con-
+trol condition, but General activation decreased in the cLDT ( p ¼ 0:003) and the
+HDT ( p < 0:001). No eﬀects were found on high activation scores.
+4. Discussion
+Contrary to the arousal theory prediction, performance remained stable through-
+out the sLDT and cLDT: no decrement was found. Although it is often stated that
+vigilance tasks need to last long, decrements have been reported in tasks that have
+durations of less than 10 min (Matthews, Davies, & Holley, 1993; Robertson, Manly,
+Andrade, Baddeley, & Yiend, 1997). A 30-min duration is usually suﬃcient to yield
+decrement eﬀects (Matthews et al., 2000). The fact that complexity of the stimulus
+situation had no eﬀect is in line with results of others (Lanzetta, Dember, Warm,
+& Berch, 1987). Even though there were no performance eﬀects, the cLDT––and
+not the sLDT––caused the steepest decline in subjective alertness. This, again, is in
+conﬂict with the arousal theory. In contrast, all results are consistent with the re-
+source view.
+RTs increased during the HDT, indicating a vigilance decrement. In the square
+task of the HDT RTs were also slower, more targets were missed and the amount
+of errors increased in the second part of the task. In general, performance was worse
+in the high-demanding task condition. The decrement in performance suggests that
+resources are depleted if performance is sustained. Similar results indicating resource
+depletion have been found by others (Matthews, 1996; Matthews & Davies, 2001;
+Parasuraman & Mouloua, 1987).
+Subjective alertness was reduced after all tasks, but especially in the HDT condi-
+tion. These results are in line with a resource view: Mentally demanding tasks need
+great supply from resources, sustaining task performance may deplete resources and
+this depletion may cause alertness to drop. In line with this view, Matthews and
+Davies (2001) have argued that subjective alertness may be a marker for availability
+of resources.
+The present results suggest that the resource view can also be applied to sustained
+performance. Although a distinction is usually made between selective and sustained
+attention (Ballard, 1996), we suggest that processes of both forms of attention are
+similar. In line with this suggestion, Parasuraman already indicated in 1985 that both
+processes are probably closer linked than has often been suggested.
+Decrements in performance are usually not /C212true’ drops in vigilance (Craig, 1987),
+but due to strategic changes: a person’s tendency to push a button may decrease after
+some time of performing a task (Howland, 1958; Parasuraman, 1998). This implies
+that there is a decline in the amount of hits, but also in the amount of false alarms. A
+changing tendency to respond is called a shift in response criterion (Howland, 1958;
+Parasuraman, 1998), or b in terms of the signal detection theory (SDT). Sometimes,
+however, a decline in performance is due to a /C212true’ drop in sensitivity, or d
+0 in SDT-
+terms. This drop is usually apparent in tasks that meet certain criteria. One of those
+40 A.S. Smit et al. / Acta Psychologica 115 (2004) 35–42
+
+criteria is high cognitive load (Craig, 1987; Parasuraman, 1998). By means of Han-
+nay’s (1986, pp. 45–94) adapted version of the classic response bias measure, using
+curve criteria, we calculated whether the tendency to respond changed from part 1
+to part 2 in the tasks used. Curve criteria were between 0.95 and 0.98 for all parts
+of the tasks (including the square task), thus response tendencies did not change.
+Hence, the decrements in performance in this study were genuine drops in sensitivity.
+In the literature on sustained attention, the overall level of performance and the
+decrement in performance are generally thought to be regulated by separate mecha-
+nisms (Matthews et al., 2000; Parasuraman, Warms, & See, 1998). In this study, the
+greatest decrement in performance occurred in the task that also showed the worst
+overall performance. Hence, we suggest that both the overall level of performance
+and the decrement in performance can be explained by the resource view on perfor-
+mance, at least as far as highly demanding tasks are concerned in which the decre-
+ment is caused by a drop in sensitivity. This suggestion of diminishing resources in
+sustained task performance was already made by Parasuraman (1985) and by Mat-
+thews and Davies (2001). A meta-analysis of sensitivity decrements also suggested
+that processing load of a vigilance task controls both overall performance and the
+decrement (See, Howe, Warm, & Dember, 1995).
+The classic vigilance task is a boring task of long duration. Nowadays, this type of
+task is still popular (Ballard, 1996; Bushnell, 1998; Pennekamp, Boesel, Mecklinger,
+& Ott, 1994). In the classic tasks, however, the decrement might be due to a shift in
+response criterion, and may not be caused by a genuine drop in vigilance. In many
+recent studies tasks that are used are mentally demanding (Ballard, 1996; Jewett
+et al., 1999; Matthews & Davies, 2001; Parasuraman & Mouloua, 1987) and these
+tasks are often of shorter duration. The present results and results of others (Craig,
+1987; Matthews, 1996; Matthews & Davies, 2001; Parasuraman & Mouloua, 1987)
+strongly suggest that a resource view on vigilance can account for the performance
+eﬀects in demanding tasks of any duration. Hence, we suggest that true decrements
+in vigilance are present whenever high amounts of resources are required continu-
+ously. Consequently, we propose that it is not task duration per se, but rather re-
+source demands that determine vigilance performance.
+Acknowledgements
+We thank Sylvia Claassen for assistance during the experiment and Hubert Voogd
+for programming the software of the mental tasks.
+References
+Ballard, J. C. (1996). Computerized assessment of sustained attention: a review of factors aﬀecting
+vigilance performance. Journal of Clinical and Experimental Neuropsychology, 18 , 843–863.
+Bushnell, P. J. (1998). Sustained attention and vigilance: a reply to Sarter and McGaughy. Psychophar-
+macology, 138 , 263–265.
+A.S. Smit et al. / Acta Psychologica 115 (2004) 35–42 41
+
+Craig, A. (1987). Signal detection theory and probability matching apply to vigilance. Human Factors, 29 ,
+645–652.
+Eysenck, M. W. (1982). Attention and arousal . Berlin, New York: Springer.
+Gorissen, M. E. E., & Eling, P. A. T. M. (1998). Dual-task performance after diazepam intake: can
+resource depletion explain the benzodiazepine-induced amnesia? Psychopharmacology, 138 , 354–361.
+Hannay, H. J. (1986). Experimental techniques in human neuropsychology . New York: Oxford University
+Press.
+Hoﬀman, R. R., Sherrick, M. F., & Warm, J. S. (1998). Viewing psychology as a whole: the integrative
+science of William N. Dember . Washington: American Psychological Association.
+Howland, D. (1958). An investigation of the performance of the human monitor. Wright Air Development
+Center Technical Note, 57 , 431.
+Jewett, M. E., Dijk, D. J., Kronauer, R. E., & Dinges, D. F. (1999). Dose–response relationship between
+sleep duration and human psychomotor vigilance and subjective alertness. Sleep, 22 , 171–179.
+Lanzetta, T. M., Dember, W. N., Warm, J. S., & Berch, D. B. (1987). Eﬀects of task type and stimulus
+heterogeneity on the event rate function in sustained attention. Human Factors, 29 , 625–633.
+Mackworth, J. F. (1969). Vigilance and habituation: a neuropsychological approach . Harmondsworth:
+Penguin Books.
+Matthews, G. (1996). Signal probability eﬀects on high-workload vigilance tasks. Psychonomic Bulletin &
+Review, 3 , 339–343.
+Matthews, G., & Davies, D. R. (2001). Individual diﬀerences in energetic arousal and sustained attention:
+a dual-task study. Personality and Individual Diﬀerences, 31 , 575–589.
+Matthews, G., Davies, D. R., & Holley, P. J. (1993). Cognitive predictors of vigilance. Human Factors, 35,
+3–24.
+Matthews, G., Davies, D. R., Westerman, S. J., & Stammers, R. B. (2000). Human performance. Cognition,
+stress and individual diﬀerences . East Sussex: Psychology Press.
+Parasuraman, R. (1985). Sustained attention: a multifactorial approach. In M. J. Posner & O. S. M. Marin
+(Eds.), Attention and performance (pp. 492–511). New York: Erlbaum.
+Parasuraman, R. (Ed.). (1998). The attentive brain . Cambridge: MIT Press.
+Parasuraman, R., & Mouloua, M. (1987). Interaction of signal discriminability and task type in vigilance
+decrement. Perception and Psychophysics, 41 , 17–22.
+Parasuraman, R., Warms, J. S., & See, J. E. (1998). Brain systems of vigilance. In R. Parasuraman (Ed.),
+The attentive brain (pp. 221–256). Cambridge: MIT Press.
+Pennekamp, P., Boesel, R., Mecklinger, A., & Ott, H. (1994). Diﬀerences in EEG-theta for responded and
+omitted targets in a sustained attention task. Journal of Psychophysiology, 8 , 131–141.
+Robertson, I. H., Manly, T., Andrade, J., Baddeley, B. T., & Yiend, J. (1997). /C212Oops!’ Performance
+correlates of everyday attentional failures in traumatic brain injured and normal subjects.
+Neuropsychologia, 35 , 747–758.
+See, J., Howe, S., Warm, J. S., & Dember, W. N. (1995). Meta-analysis of the sensitivity decrement in
+vigilance. Psychological Bulletin, 117 , 230–249.
+Smit, A. S., Eling, P. A. T. M., & Coenen, A. M. L. (2002). The eﬀect of sustained mental eﬀort on
+vigilance. Sleep-Wake Research in the Netherlands, 13 , 114–117.
+Stroh, C. M. (1971). Vigilance: the problem of sustained attention . Pergamon Press: Oxford.
+Thayer, R. E. (1978). Toward a psychological theory of multidimensional activation (arousal). Motivation
+and Emotion, 1 , 1–34.
+Warm, J. S., & Dember, W. N. (1998). In R. R. Hoﬀman, M. F. Sherrick, & J. S. Warm (Eds.), Viewing
+psychology as a whole: the integrative science of William N. Dember (pp. 87–112). Washington:
+American Psychological Association.
+Wickens, C. D. (1984). Processing resources in attention. In R. Parasuraman (Ed.), Varieties of attention .
+Florida: Academic Press.
+Wickens, C. D., & Kessel, C. (1980). Processing resource demands of failure detection in dynamic systems.
+Journal of Experimental Psychology: Human Perception and Performance, 6 , 564–577.
+42 A.S. Smit et al. / Acta Psychologica 115 (2004) 35–42
