@@ -9,6 +9,7 @@ from memory.memory_updater import append_session_log, update_structured_memory
 from planner.block_generator import format_plan
 from planner.planner_orchestrator import build_planner_bundle
 from planner.replanning_agent import replan_after_feedback
+from utils import TASK_TYPES, WORK_BLOCK_POSITIONS
 
 
 # ---------------------------------------------------------------------------
@@ -68,11 +69,16 @@ def _format_evidence(evidence: dict[str, Any]) -> str:
         for item in evidence.get("memory_items", [])
     ) or "- None"
 
+    # Display the full chunk text. The chunker now produces sentence-aligned
+    # chunks so they read cleanly start to finish; truncating to 500 chars
+    # used to cut them mid-sentence, which made the panel look like the
+    # planner was getting partial evidence (it isn't -- the planner always
+    # received the full text via bundle_state).
     rag_lines = "\n".join(
         f"- chunk_id={item.get('chunk_id')} | "
         f"score={round(float(item.get('score', 0.0)), 4)}\n"
         f"  title={item.get('title', '')}\n"
-        f"  text={item.get('text', '')[:500]}"
+        f"  text={item.get('text', '')}"
         for item in evidence.get("rag_evidence", [])
     ) or "- None"
 
@@ -223,14 +229,14 @@ with gr.Blocks() as demo:
             choices=["u1", "u2", "new_user"], value="u1", label="User ID",
         )
         task_type = gr.Dropdown(
-            choices=["coding", "writing", "reading", "admin"],
-            value="coding", label="Task Type",
+            choices=list(TASK_TYPES),
+            value=TASK_TYPES[0], label="Task Type",
         )
 
     with gr.Row():
         time_of_day = gr.Dropdown(
-            choices=["first", "middle", "late", "night"],
-            value="first", label="Work Block Position",
+            choices=list(WORK_BLOCK_POSITIONS),
+            value=WORK_BLOCK_POSITIONS[0], label="Work Block Position",
         )
         energy = gr.Slider(
             minimum=1, maximum=5, step=1, value=4, label="Energy Level",
