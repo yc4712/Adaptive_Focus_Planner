@@ -44,13 +44,17 @@ def build_evidence_section(retrieved_evidence: List[Dict[str, Any]]) -> str:
     if not retrieved_evidence:
         return "- None"
 
+    # Pass the full chunk text to the LLM. The chunker now produces
+    # sentence-aligned chunks (~1500-2200 chars typical) and slicing them
+    # to 900 chars used to cut them mid-sentence -- the LLM was reasoning
+    # over half-sentences. Keep the natural chunk boundaries.
     lines: list[str] = []
     for item in retrieved_evidence:
         lines.append(
             f"- chunk_id: {item['chunk_id']}\n"
             f"  title: {item.get('title', '')}\n"
             f"  score: {round(float(item.get('score', 0.0)), 4)}\n"
-            f"  text: {item.get('text', '')[:900]}"
+            f"  text: {item.get('text', '')}"
         )
     return "\n".join(lines)
 
