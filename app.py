@@ -197,11 +197,17 @@ def run_log_session(
     # Memory now contains both bare keys (int recommendations) and _stats
     # subkeys (dicts with mean/std/n_eff). Display only the bare keys in the
     # summary; the stats are visible in the orchestrator's evidence panel.
-    summary_lines = [
-        f"  {k}: {v} min recommended (mean={memory[user_id].get(k + '_stats', {}).get('mean', '?')})"
+    focus_lines = [
+        f"  focus  {k}: {v} min (mean={memory[user_id].get(k + '_stats', {}).get('mean', '?')})"
         for k, v in sorted(user_summary.items())
-        if not k.endswith("_stats")
+        if not k.endswith("_stats") and not k.endswith("_break")
     ]
+    break_lines = [
+        f"  break  {k[:-6]}: {v} min (mean={memory[user_id].get(k + '_stats', {}).get('mean', '?')})"
+        for k, v in sorted(user_summary.items())
+        if k.endswith("_break")
+    ]
+    summary_lines = focus_lines + break_lines
     return (
         f"Session logged: {record}\n\n"
         f"Updated memory for {user_id}:\n"
