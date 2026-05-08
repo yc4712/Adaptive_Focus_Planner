@@ -42,6 +42,7 @@ from utils import load_json, save_json
 HALF_LIFE_DAYS = 14.0
 SAFETY_K = 0.5            # how many std-devs below the mean we recommend
 MIN_RECOMMENDATION = 15   # never recommend less than this many minutes
+MIN_BREAK_RECOMMENDATION = 5  # never recommend less than 5 minutes of break
 OUTCOME_WEIGHTS: dict[str, float] = {
     "completed":   1.0,
     "extended":    1.0,
@@ -99,6 +100,8 @@ def append_session_log(
     notes: str = "",
     difficulty: int | None = None,
     urgency: int | None = None,
+    break_minutes_before: int | None = None,
+    same_day_as_previous: bool = False,
 ) -> dict[str, Any]:
     """Append a session record to the log."""
     logs = load_json(session_log_path, [])
@@ -111,11 +114,16 @@ def append_session_log(
         "actual_sustainable_focus": int(actual_sustainable_focus),
         "outcome": outcome,
         "notes": notes,
+        "break_minutes_before": int(break_minutes_before) if break_minutes_before is not None else None,
+        "same_day_as_previous": bool(same_day_as_previous),
     }
     if difficulty is not None:
         record["difficulty"] = int(difficulty)
     if urgency is not None:
         record["urgency"] = int(urgency)
+    if break_minutes_before is not None:
+        record["break_minutes_before"] = int(break_minutes_before)
+        record["same_day_as_previous"] = bool(same_day_as_previous)
     logs.append(record)
     save_json(session_log_path, logs)
     return record
@@ -187,7 +195,53 @@ def update_structured_memory(
             "std":   round(std, 2),
             "n_eff": round(total_weight, 2),
         }
-
+    # Second aggregation: within-day break length per (user, task_time).
+    # Mirrors the focus aggregation but reads `break_minutes_before` and
+    # only counts records where `same_day_as_previous` is true. The point
+    # estimate is the conservative *upper* (mean + SAFETY_K * std) -- the
+    # cost of recommending too short a break (next session crashes) is
+    # bigger than recommending a slightly long one.
+    break_grouped: defaultdict[tuple[str, str], list[tuple[float, float]]] = defaultdict(list)
+    for log in logs:
+        if not log.get("same_day_as_previous"):
+            continue
+        gap = log.get("break_minutes_before")
+        if gap is None or gap < 0:
+            continue
+        # Use the OUTCOME of the *current* session as a proxy for whether
+        # the prior break was sufficient: completed/extended -> the break
+        # worked; interrupted/abandoned could mean the user wasn't ready,
+        # so down-weight (but still keep -- they happen).
+        outcome = log.get("outcome", "completed")
+        outcome_weight = OUTCOME_WEIGHTS.get(outcome)
+        if outcome_weight is None or outcome_weight <= 0:
+            continue
+        user_id = log.get("user_id")
+        task_type = log.get("task_type")
+        time_of_day = log.get("time_of_day")
+        if not (user_id and task_type and time_of_day):
+            continue
+        recency = _recency_weight(log.get("timestamp"), now=now)
+        weight = outcome_weight * recency
+        bk = (user_id, f"{task_type}_{time_of_day}")
+        break_grouped[bk].append((float(gap), weight))
+ 
+    for (user_id, key), entries in break_grouped.items():
+        total_weight = sum(w for _, w in entries)
+        if total_weight < MIN_TOTAL_WEIGHT:
+            continue
+        mean, std = _weighted_mean_std(entries)
+        # Recommend mean + SAFETY_K * std, floored at MIN_BREAK. Erring
+        # long is safer than erring short here.
+        recommend = max(MIN_BREAK_RECOMMENDATION, int(round(mean + SAFETY_K * std)))
+        memory.setdefault(user_id, {})
+        memory[user_id][f"{key}_break"] = recommend
+        memory[user_id][f"{key}_break_stats"] = {
+            "mean":  round(mean, 1),
+            "std":   round(std, 2),
+            "n_eff": round(total_weight, 2),
+        }
+ 
     save_json(memory_path, memory)
     return memory
 
