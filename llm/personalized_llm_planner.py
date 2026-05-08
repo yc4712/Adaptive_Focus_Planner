@@ -29,15 +29,54 @@ def build_memory_summary(
     task_type: str,
     time_of_day: str,
     memory_focus: Optional[int],
+    memory_stats: Optional[Dict[str, float]] = None,
 ) -> str:
     if memory_focus is None:
         return "No matching personal memory found."
 
-    return (
+    base = (
         f"User {user_id} has a stored preference indicating that "
         f"{task_type} during {time_of_day} often works well with about "
         f"{memory_focus} minutes of focus time."
     )
+    if not memory_stats:
+        return base
+ 
+    n_eff = float(memory_stats.get("n_eff", 0.0))
+    mean = memory_stats.get("mean")
+    std = memory_stats.get("std")
+
+    # Translate n_eff into a confidence label the model can act on. The
+    # cutoffs match the _memory_blend_weight ramp in adaptive_planner so
+    # the LLM and the hard-coded planner agree on what 'strong evidence'
+    # means.
+    if n_eff < 1.0:
+        confidence = "very low"
+        guidance = (
+            "Treat the recommendation as a weak prior; defer to retrieved "
+            "evidence and the user's current context."
+        )
+    elif n_eff < 2.0:
+        confidence = "low"
+        guidance = (
+            "The number is informative but noisy; bias only modestly toward "
+            "the stored value."
+        )
+    elif n_eff < 4.0:
+        confidence = "moderate"
+        guidance = "You can rely on the stored value, but stay flexible."
+    else:
+        confidence = "high"
+        guidance = (
+            "Strong personal evidence; only deviate from the stored value if "
+            "the current context is very different from past sessions."
+        )
+ 
+    detail = f" Underlying stats: mean={mean} min, std={std} min, n_eff={n_eff:.1f}."
+    confidence_line = (
+        f" Evidence strength: {confidence} (n_eff={n_eff:.1f}). {guidance}"
+    )
+    return base + detail + confidence_line
 
 
 def build_evidence_section(retrieved_evidence: List[Dict[str, Any]]) -> str:
@@ -55,6 +94,25 @@ def build_evidence_section(retrieved_evidence: List[Dict[str, Any]]) -> str:
     return "\n".join(lines)
 
 
+def build_break_summary(
+    memory_break: Optional[int],
+    memory_break_stats: Optional[Dict[str, float]],
+) -> str:
+    if memory_break is None:
+        return "No within-day break evidence yet -- pick a sensible default (5-10 min)."
+    if not memory_break_stats:
+        return f"Past within-day breaks averaged ~{memory_break} min before a successful next block."
+    n_eff = float(memory_break_stats.get("n_eff", 0.0))
+    mean = memory_break_stats.get("mean")
+    std = memory_break_stats.get("std")
+    return (
+        f"Past within-day breaks for this user averaged {mean} min "
+        f"(std={std}, n_eff={n_eff:.1f}) before a successfully completed next block. "
+        f"A safe break length is around {memory_break} min. Recommending "
+        "noticeably less risks the next block being interrupted."
+    )
+
+
 def build_user_prompt(
     user_id: str,
     task_type: str,
@@ -65,13 +123,18 @@ def build_user_prompt(
     retrieved_evidence: List[Dict[str, Any]],
     difficulty: int = 3,
     urgency: int = 3,
+    memory_stats: Optional[Dict[str, float]] = None,
+    memory_break: Optional[int] = None,
+    memory_break_stats: Optional[Dict[str, float]] = None,
 ) -> str:
     memory_summary = build_memory_summary(
         user_id=user_id,
         task_type=task_type,
         time_of_day=time_of_day,
         memory_focus=memory_focus,
+        memory_stats=memory_stats,
     )
+    break_summary = build_break_summary(memory_break, memory_break_stats)
     evidence_text = build_evidence_section(retrieved_evidence)
 
     return f"""
@@ -86,8 +149,11 @@ User context:
 - urgency: {urgency}/5
 - last_outcome: {last_outcome}
 
-Personal memory:
+Personal memory (focus length):
 {memory_summary}
+
+Personal memory (break length):
+{break_summary}
 
 Retrieved evidence:
 {evidence_text}
@@ -158,6 +224,9 @@ def generate_personalized_llm_plan(
     difficulty: int = 3,
     urgency: int = 3,
     model: str = "gpt-4.1-mini",
+    memory_stats: Optional[Dict[str, float]] = None,
+    memory_break: Optional[int] = None,
+    memory_break_stats: Optional[Dict[str, float]] = None,
 ) -> Tuple[List[Dict[str, Any]], str]:
     try:
         client = get_openai_client()
@@ -178,6 +247,9 @@ def generate_personalized_llm_plan(
                         retrieved_evidence=retrieved_evidence,
                         difficulty=difficulty,
                         urgency=urgency,
+                        memory_stats=memory_stats,
+                        memory_break=memory_break,
+                        memory_break_stats=memory_break_stats,
                     ),
                 },
             ],
