@@ -17,7 +17,7 @@ from typing import Any
 
 from config import MEMORY_PATH, SESSION_LOG_PATH
 from llm.personalized_llm_planner import generate_personalized_llm_plan
-from memory.memory_store import get_memory_focus
+from memory.memory_store import get_memory_focus, get_memory_stats
 from memory.memory_updater import append_session_log, update_structured_memory
 from planner.adaptive_planner import apply_memory_to_plan
 from retrieval.retriever import RAGRetriever
@@ -72,6 +72,7 @@ def replan_after_feedback(
     )
     updated_memory = update_structured_memory(MEMORY_PATH, SESSION_LOG_PATH)
     memory_focus = get_memory_focus(updated_memory, user_id, task_type, time_of_day)
+    memory_stats = get_memory_stats(updated_memory, user_id, task_type, time_of_day)
 
     # 2. LLM-based replan
     if planner_type in {"personalized_llm", "llm_full", "llm_memory", "llm_retrieval", "llm_only"}:
@@ -80,6 +81,7 @@ def replan_after_feedback(
         use_retrieval = planner_type in {"personalized_llm", "llm_full", "llm_retrieval"}
 
         memory_focus_for_llm = memory_focus if use_memory else None
+        memory_stats_for_llm = memory_stats if use_memory else None
 
         rag_evidence: list[dict[str, Any]] = []
         if use_retrieval:
@@ -105,6 +107,7 @@ def replan_after_feedback(
             energy=energy,
             last_outcome=feedback_outcome,
             memory_focus=memory_focus_for_llm,
+            memory_stats=memory_stats_for_llm,
             retrieved_evidence=rag_evidence,
         )
 

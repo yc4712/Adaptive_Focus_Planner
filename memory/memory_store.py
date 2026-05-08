@@ -37,7 +37,53 @@ def get_memory_focus(
     if isinstance(value, int):
         return value
     return None
+    
 
+def get_memory_break(
+    memory_data: dict[str, Any],
+    user_id: str,
+    task_type: str,
+    time_of_day: str,
+) -> tuple[int | None, dict[str, float] | None]:
+    """Return (recommended_break_minutes, stats) for a (user, task, time)
+    cell, or (None, None) if there's no within-day break evidence yet.
+ 
+    The stats dict has the same shape as get_memory_stats: mean, std,
+    n_eff. The recommendation is `mean + SAFETY_K * std` (clipped) -- we
+    err long because under-resting hurts the next block.
+    """
+    user_memory = memory_data.get(user_id, {})
+    if not isinstance(user_memory, dict):
+        return None, None
+    base = f"{task_type}_{time_of_day}"
+    rec = user_memory.get(f"{base}_break")
+    stats = user_memory.get(f"{base}_break_stats")
+    rec = rec if isinstance(rec, int) else None
+    stats = stats if isinstance(stats, dict) else None
+    return rec, stats
+
+
+def get_memory_stats(
+    memory_data: dict[str, Any],
+    user_id: str,
+    task_type: str,
+    time_of_day: str,
+) -> dict[str, float] | None:
+    """Return the {mean, std, n_eff} dict for a (user, task, time) cell.
+ 
+    These are the same stats `memory_updater.update_structured_memory`
+    writes alongside the bare conservative point estimate. Surfacing them
+    lets downstream consumers (notably the LLM prompt) reason about how
+    much evidence the recommendation is based on.
+    """
+    user_memory = memory_data.get(user_id, {})
+    if not isinstance(user_memory, dict):
+        return None
+    stats = user_memory.get(f"{task_type}_{time_of_day}_stats")
+    if isinstance(stats, dict):
+        return stats
+    return None
+    
 
 def build_memory_items(
     memory_data: dict[str, Any],

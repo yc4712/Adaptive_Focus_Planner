@@ -86,14 +86,21 @@ def _make_llm_kwargs_builder(use_memory: bool, use_retrieval: bool):
     """Returns a kwargs-builder for one of the four LLM ablation variants."""
     def builder(user, task, tod, energy, last, difficulty, urgency, mem_path, sess_path):
         # Lazy import: only needed when --skip-llm is False.
-        from memory.memory_store import get_memory_focus
+        from memory.memory_store import get_memory_break, get_memory_focus, get_memory_stats
         from retrieval.retriever import RAGRetriever
         from utils import load_json
 
         memory_focus = None
+        memory_stats = None
+        memory_break = None
+        memory_break_stats = None
         if use_memory:
             mem = load_json(mem_path, {})
             memory_focus = get_memory_focus(mem, user.user_id, task, tod)
+            memory_stats = get_memory_stats(mem, user.user_id, task, tod)
+            memory_break, memory_break_stats = get_memory_break(
+                mem, user.user_id, task, tod,
+            )
 
         rag_evidence: list[dict[str, Any]] = []
         if use_retrieval:
@@ -117,6 +124,9 @@ def _make_llm_kwargs_builder(use_memory: bool, use_retrieval: bool):
             "energy": energy,
             "last_outcome": last,
             "memory_focus": memory_focus,
+            "memory_stats": memory_stats,
+            "memory_break": memory_break,
+            "memory_break_stats": memory_break_stats,
             "retrieved_evidence": rag_evidence,
             "difficulty": difficulty,
             "urgency": urgency,
