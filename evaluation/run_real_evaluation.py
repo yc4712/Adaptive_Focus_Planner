@@ -143,10 +143,21 @@ class PredictionOutcome:
     actual_focus: int               # what the user actually did
     real_outcome: str               # the user's real outcome label
     counterfactual_outcome: str     # what would have happened (Approach B)
+    # Break tracking. None when the real session didn't have a valid
+    # `break_minutes_before` (e.g. first session of a day, or the value
+    # was outside the valid range).
+    recommended_break: int | None = None
+    actual_break: int | None = None
 
 
 def absolute_prediction_error(p: PredictionOutcome) -> float:
     return abs(p.recommended_focus - p.actual_focus)
+
+
+def absolute_break_prediction_error(p: PredictionOutcome) -> float | None:
+    if p.recommended_break is None or p.actual_break is None:
+        return None
+    return abs(p.recommended_break - p.actual_break)
 
 
 def derive_counterfactual(recommended: int, actual: int) -> str:
@@ -259,7 +270,20 @@ def run_one_planner_real(
                 continue
 
             recommended = int(plan[0].get("focus", 25))
+            recommended_brk = int(plan[0].get("break", 5))
             actual = int(target["actual_sustainable_focus"])
+
+            # Real break: only valid when same_day_as_previous AND the
+            # break is in a sensible range (the survey data has -710
+            # min and 690 min "breaks" we should ignore).
+            from evaluation.break_quality import is_valid_real_break
+            if (
+                target.get("same_day_as_previous")
+                and is_valid_real_break(target.get("break_minutes_before"))
+            ):
+                actual_brk: int | None = int(target["break_minutes_before"])
+            else:
+                actual_brk = None
 
             outcomes.append(PredictionOutcome(
                 user_id=user_id,
@@ -270,6 +294,8 @@ def run_one_planner_real(
                 actual_focus=actual,
                 real_outcome=target["outcome"],
                 counterfactual_outcome=derive_counterfactual(recommended, actual),
+                recommended_break=recommended_brk,
+                actual_break=actual_brk,
             ))
 
             # After predicting, add the real session to the planner's
@@ -331,6 +357,11 @@ def _patch_last_log_timestamp(session_path: Path, real_ts: str) -> None:
 
 def all_real_metrics(outcomes: list[PredictionOutcome]) -> dict[str, Any]:
     """Aggregate per-planner metrics from a list of prediction outcomes."""
+    from evaluation.break_quality import (
+        aggregate_break_quality,
+        score_plan,
+    )
+
     if not outcomes:
         return {
             "n_predictions": 0,
@@ -340,12 +371,30 @@ def all_real_metrics(outcomes: list[PredictionOutcome]) -> dict[str, Any]:
             "counterfactual_abandonment_rate": 0.0,
             "mean_recommended_focus": 0.0,
             "mean_actual_focus": 0.0,
+            "n_break_predictions": 0,
+            "mae_break_minutes": 0.0,
+            "break_in_range_rate": 0.0,
         }
 
     completed = sum(1 for o in outcomes if o.counterfactual_outcome == "completed")
     interrupted = sum(1 for o in outcomes if o.counterfactual_outcome == "interrupted")
     abandoned = sum(1 for o in outcomes if o.counterfactual_outcome == "abandoned")
     n = len(outcomes)
+
+    # Break MAE: only over outcomes where we have a valid actual break.
+    break_errors = [
+        absolute_break_prediction_error(o)
+        for o in outcomes
+        if absolute_break_prediction_error(o) is not None
+    ]
+
+    # Structural break sanity: score each plan's break vs. its own focus.
+    plan_scores = [
+        score_plan([{"focus": o.recommended_focus, "break": o.recommended_break or 0}])
+        for o in outcomes
+        if o.recommended_break is not None
+    ]
+    break_quality = aggregate_break_quality(plan_scores)
 
     return {
         "n_predictions": n,
@@ -355,6 +404,9 @@ def all_real_metrics(outcomes: list[PredictionOutcome]) -> dict[str, Any]:
         "counterfactual_abandonment_rate": round(abandoned / n, 4),
         "mean_recommended_focus": round(mean(o.recommended_focus for o in outcomes), 2),
         "mean_actual_focus": round(mean(o.actual_focus for o in outcomes), 2),
+        "n_break_predictions": len(break_errors),
+        "mae_break_minutes": round(mean(break_errors), 2) if break_errors else 0.0,
+        "break_in_range_rate": break_quality["break_in_range_rate"],
     }
 
 
@@ -425,10 +477,10 @@ def write_outcomes_table(
 
 def all_planner_specs(skip_llm: bool) -> list[tuple[str, PlannerCallable, Callable]]:
     base: list[tuple[str, PlannerCallable, Callable]] = [
-        ("fixed_25",               fixed_pomodoro,    _kwargs_fixed_25),
-        ("fixed_50",               fixed_long_focus,  _kwargs_fixed_50),
-        ("rule_based",             rule_based_planner, _kwargs_rule_based),
-        ("hardcoded_personalized", adaptive_planner,   _kwargs_hardcoded_personalized),
+        ("fixed_25",               fixed_pomodoro,        _kwargs_fixed_25),
+        ("fixed_50",               fixed_long_focus,      _kwargs_fixed_50),
+        ("rule_based",             rule_based_planner,    _kwargs_rule_based),
+        ("hardcoded_personalized", adaptive_planner,      _kwargs_hardcoded_personalized),
     ]
     if skip_llm:
         return base

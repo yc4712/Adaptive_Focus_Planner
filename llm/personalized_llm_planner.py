@@ -231,54 +231,137 @@ def generate_personalized_llm_plan(
     memory_stats: Optional[Dict[str, float]] = None,
     memory_break: Optional[int] = None,
     memory_break_stats: Optional[Dict[str, float]] = None,
+    enable_self_check: bool = True,
 ) -> Tuple[List[Dict[str, Any]], str]:
+    """Generate a 3-block plan via the LLM.
+
+    Agentic loop (when ``enable_self_check`` is true):
+
+      1. Generate a plan with the full context (memory, retrieval).
+      2. Run ``validate_plan`` against the structured output.
+      3. If validation fails (block count off, break/focus out of
+         range, task mismatch, etc.), regenerate ONCE with the
+         specific issues passed back into the prompt as corrective
+         instructions. The LLM gets a second chance to fix the plan
+         it just produced.
+      4. Final plan is returned with a rationale that notes whether
+         a self-correction occurred.
+
+    The retry is capped at 1 to keep latency bounded -- in practice
+    the LLM almost always passes on the first try, and a second retry
+    gains little. If the second attempt also fails, we accept the plan
+    anyway and surface the issues in the rationale; we'd rather show
+    a flawed plan than nothing.
+    """
+    from llm.plan_validator import validate_plan
+
     try:
         client = get_openai_client()
 
-        response = client.chat.completions.create(
-            model=model,
-            messages=[
-                {"role": "system", "content": build_system_prompt()},
-                {
-                    "role": "user",
-                    "content": build_user_prompt(
-                        user_id=user_id,
-                        task_type=task_type,
-                        time_of_day=time_of_day,
-                        energy=energy,
-                        last_outcome=last_outcome,
-                        memory_focus=memory_focus,
-                        retrieved_evidence=retrieved_evidence,
-                        difficulty=difficulty,
-                        urgency=urgency,
-                        memory_stats=memory_stats,
-                        memory_break=memory_break,
-                        memory_break_stats=memory_break_stats,
-                    ),
-                },
-            ],
-            response_format={
-                "type": "json_schema",
-                "json_schema": PLAN_SCHEMA,
-            },
-            temperature=0.2,
-        )
-
-        data = _extract_structured_data(response)
-        plan, rationale = validate_plan_response(data, task_type)
-        rationale = clean_rationale_text(rationale)
-
-        used_evidence = data.get("used_evidence", [])
-        if used_evidence:
-            rationale = (
-                rationale
-                + "\nUsed evidence: "
-                + ", ".join(item["chunk_id"] for item in used_evidence)
+        def _one_pass(corrective_text: str = "") -> Tuple[List[Dict[str, Any]], str, list[str]]:
+            user_content = build_user_prompt(
+                user_id=user_id,
+                task_type=task_type,
+                time_of_day=time_of_day,
+                energy=energy,
+                last_outcome=last_outcome,
+                memory_focus=memory_focus,
+                retrieved_evidence=retrieved_evidence,
+                difficulty=difficulty,
+                urgency=urgency,
+                memory_stats=memory_stats,
+                memory_break=memory_break,
+                memory_break_stats=memory_break_stats,
             )
+            if corrective_text:
+                user_content = (
+                    user_content
+                    + "\n\nSelf-check feedback on your previous attempt:\n"
+                    + corrective_text
+                    + "\n\nProduce a revised plan that fixes the listed issues."
+                )
+
+            response = client.chat.completions.create(
+                model=model,
+                messages=[
+                    {"role": "system", "content": build_system_prompt()},
+                    {"role": "user", "content": user_content},
+                ],
+                response_format={"type": "json_schema", "json_schema": PLAN_SCHEMA},
+                temperature=0.2,
+            )
+            data = _extract_structured_data(response)
+            local_plan, local_rationale = validate_plan_response(data, task_type)
+            local_used = [item["chunk_id"] for item in data.get("used_evidence", [])]
+            return local_plan, local_rationale, local_used
+
+        # Pass 1
+        plan, rationale, used_evidence = _one_pass()
+
+        self_check_note = ""
+        if enable_self_check:
+            check = validate_plan(
+                plan=plan,
+                primary_task=task_type,
+                difficulty=difficulty,
+                memory_focus=memory_focus,
+                memory_stats=memory_stats,
+            )
+            if not check.is_valid:
+                # Pass 2: regenerate with corrective feedback.
+                try:
+                    plan, rationale, used_evidence = _one_pass(check.as_corrective_text())
+                    recheck = validate_plan(
+                        plan=plan,
+                        primary_task=task_type,
+                        difficulty=difficulty,
+                        memory_focus=memory_focus,
+                        memory_stats=memory_stats,
+                    )
+                    if recheck.is_valid:
+                        self_check_note = (
+                            "\n(Self-check: first plan failed validation; "
+                            "regenerated and the revised plan passed.)"
+                        )
+                    else:
+                        self_check_note = (
+                            "\n(Self-check: revised plan still has issues: "
+                            + "; ".join(recheck.blocking_issues[:2])
+                            + ")"
+                        )
+                except Exception:
+                    # Retry itself failed; keep the first plan.
+                    self_check_note = (
+                        "\n(Self-check flagged issues but the retry failed; "
+                        "returning the original plan.)"
+                    )
+
+        rationale = clean_rationale_text(rationale)
+        if used_evidence:
+            rationale = rationale + "\nUsed evidence: " + ", ".join(used_evidence)
+        if self_check_note:
+            rationale = rationale + self_check_note
 
         return plan, rationale
 
-    except Exception:
+    except Exception as exc:
+        # Log to stderr so demos / dev can see what actually went wrong.
+        # The fallback message is now honest about the failure mode.
+        import sys
+        import traceback
+
+        exc_type = type(exc).__name__
+        exc_msg = str(exc)
+        # Print a concise one-liner + the full traceback to stderr.
+        # The traceback is invaluable for diagnosing intermittent failures
+        # ("openai timed out" vs. "validate_plan_response raised" vs. JSON parse).
+        print(
+            f"[personalized_llm_planner] LLM path failed -- falling back. "
+            f"({exc_type}: {exc_msg})",
+            file=sys.stderr,
+        )
+        traceback.print_exc(file=sys.stderr)
+
         plan, rationale = adaptive_planner(
             user_id,
             task_type,
@@ -291,6 +374,6 @@ def generate_personalized_llm_plan(
         return (
             plan,
             rationale
-            + "\nLLM fallback: used the deterministic personalized planner "
-            "because the LLM client or API response was unavailable.",
+            + f"\n\nLLM fallback: used the deterministic personalized planner "
+            f"because the LLM call failed with {exc_type}: {exc_msg}",
         )

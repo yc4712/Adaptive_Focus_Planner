@@ -1,5 +1,8 @@
 from __future__ import annotations
 
+import json
+import shutil
+from pathlib import Path
 from typing import Any
 
 import gradio as gr
@@ -13,10 +16,9 @@ from utils import TASK_TYPES, WORK_BLOCK_POSITIONS
 
 
 # ---------------------------------------------------------------------------
-# Layout description
+# Layout
 # ---------------------------------------------------------------------------
 
-# Order drives both the success-path output tuple and the error placeholders.
 # Each entry: (planner_key, label, also_show_rationale).
 OUTPUT_LAYOUT: tuple[tuple[str, str, bool], ...] = (
     ("fixed_25",                "Baseline A: Fixed 25/5",                   False),
@@ -29,11 +31,92 @@ OUTPUT_LAYOUT: tuple[tuple[str, str, bool], ...] = (
     ("llm_full",                "Ablation 4: LLM + Memory + Retrieval",     True),
 )
 
-# Choices for the replanning dropdown (one per planner shown above).
 PLANNER_CHOICES = [(label, key) for key, label, _ in OUTPUT_LAYOUT]
 
 
 PlannerBundle = dict[str, Any]
+
+
+# ---------------------------------------------------------------------------
+# Demo presets — one-click prefill for the live demo
+# ---------------------------------------------------------------------------
+#
+# Each preset prefills user_id + task + time_of_day + energy + difficulty +
+# urgency + last_outcome in a single click, so the demo doesn't waste time
+# adjusting six sliders for every scenario.
+#
+# u05 was chosen as the demo subject because they have 11 non-outlier
+# real sessions across 5 distinct (task, time) cells, so the memory panel
+# has interesting structure regardless of which preset we pick.
+#
+# (label, dict-of-control-values)
+
+DEMO_PRESETS: dict[str, dict[str, Any]] = {
+    "(no preset)": {},
+    "u05 — reading at night, normal": {
+        "user_id": "u05",
+        "task_type": "reading",
+        "time_of_day": "night",
+        "energy": 4,
+        "difficulty": 3,
+        "urgency": 2,
+        "last_outcome": "completed",
+    },
+    "u05 — coding morning, last interrupted": {
+        "user_id": "u05",
+        "task_type": "coding",
+        "time_of_day": "first",
+        "energy": 3,
+        "difficulty": 4,
+        "urgency": 4,
+        "last_outcome": "interrupted",
+    },
+    "u05 — writing late, low energy": {
+        "user_id": "u05",
+        "task_type": "writing",
+        "time_of_day": "late",
+        "energy": 2,
+        "difficulty": 3,
+        "urgency": 3,
+        "last_outcome": "completed",
+    },
+    "u03 — coding morning, high urgency": {
+        "user_id": "u03",
+        "task_type": "coding",
+        "time_of_day": "first",
+        "energy": 4,
+        "difficulty": 3,
+        "urgency": 5,
+        "last_outcome": "completed",
+    },
+    "new_user — coding morning (no memory)": {
+        "user_id": "new_user",
+        "task_type": "coding",
+        "time_of_day": "first",
+        "energy": 4,
+        "difficulty": 3,
+        "urgency": 3,
+        "last_outcome": "completed",
+    },
+}
+
+
+def known_user_ids() -> list[str]:
+    """User dropdown choices = real users from sample_user.json + new_user.
+
+    Falls back to the canonical synthetic users if the sample file is
+    missing (e.g. fresh checkout, before scripts/seed_demo_memory.py).
+    """
+    fallback = ["u1", "u2", "new_user"]
+    try:
+        with Path("data/sample_user.json").open("r", encoding="utf-8") as f:
+            memory = json.load(f)
+        users = sorted(memory.keys())
+        if users:
+            return users + ["new_user"]
+        return fallback
+    except (FileNotFoundError, json.JSONDecodeError):
+        return fallback
 
 
 # ---------------------------------------------------------------------------
@@ -69,11 +152,6 @@ def _format_evidence(evidence: dict[str, Any]) -> str:
         for item in evidence.get("memory_items", [])
     ) or "- None"
 
-    # Display the full chunk text. The chunker now produces sentence-aligned
-    # chunks so they read cleanly start to finish; truncating to 500 chars
-    # used to cut them mid-sentence, which made the panel look like the
-    # planner was getting partial evidence (it isn't -- the planner always
-    # received the full text via bundle_state).
     rag_lines = "\n".join(
         f"- chunk_id={item.get('chunk_id')} | "
         f"score={round(float(item.get('score', 0.0)), 4)}\n"
@@ -90,6 +168,45 @@ def _format_evidence(evidence: dict[str, Any]) -> str:
         "Retrieved RAG evidence\n"
         f"{rag_lines}"
     )
+
+
+# ---------------------------------------------------------------------------
+# Memory snapshot/restore for repeatable demos
+# ---------------------------------------------------------------------------
+#
+# The live demo logs sessions and replans, both of which mutate
+# data/sample_user.json + data/user_sessions.json. To replay the same demo
+# multiple times, we snapshot the state on app startup and expose a
+# "Reset to demo state" button.
+
+DEMO_SNAPSHOT_DIR = Path("data/_demo_snapshot")
+SNAPSHOT_FILES = (
+    Path("data/sample_user.json"),
+    Path("data/user_sessions.json"),
+)
+
+
+def _take_snapshot() -> None:
+    DEMO_SNAPSHOT_DIR.mkdir(parents=True, exist_ok=True)
+    for src in SNAPSHOT_FILES:
+        if src.exists():
+            shutil.copy(src, DEMO_SNAPSHOT_DIR / src.name)
+
+
+def _restore_snapshot() -> str:
+    if not DEMO_SNAPSHOT_DIR.exists():
+        return "No snapshot found. Restart the app to take one."
+    restored = []
+    for src in SNAPSHOT_FILES:
+        snap = DEMO_SNAPSHOT_DIR / src.name
+        if snap.exists():
+            shutil.copy(snap, src)
+            restored.append(src.name)
+    return f"Restored: {', '.join(restored)}" if restored else "Nothing to restore."
+
+
+# Snapshot current state at import time so /reset works without ceremony.
+_take_snapshot()
 
 
 # ---------------------------------------------------------------------------
@@ -131,7 +248,10 @@ def run_replan(
     energy: int,
     feedback_outcome: str,
     actual_sustainable_focus: int,
+    interruption_minutes: int,
     notes: str,
+    difficulty: int = 3,
+    urgency: int = 3,
 ) -> tuple[str, str]:
     if not bundle:
         return "Generate an initial plan first.", ""
@@ -151,6 +271,9 @@ def run_replan(
             feedback_outcome=feedback_outcome,
             actual_sustainable_focus=actual_sustainable_focus,
             notes=notes,
+            interruption_minutes=interruption_minutes,
+            difficulty=difficulty,
+            urgency=urgency,
         )
     except Exception as error:
         message = f"Replanning error: {error}"
@@ -171,10 +294,10 @@ def run_log_session(
     urgency: int = 3,
 ) -> str:
     """
-    Manually log a completed session and update structured memory. This is
-    the same learning step that runs inside replan_after_feedback, exposed
-    as a standalone action so users can demo the learning loop without
-    needing to also generate a replan.
+    Manually log a completed session and update structured memory. Same
+    learning step that runs inside replan_after_feedback, exposed as a
+    standalone action so users can demo the learning loop without needing
+    to also generate a replan.
     """
     try:
         record = append_session_log(
@@ -194,9 +317,6 @@ def run_log_session(
     except Exception as error:
         return f"Failed to log session: {error}"
 
-    # Memory now contains both bare keys (int recommendations) and _stats
-    # subkeys (dicts with mean/std/n_eff). Display only the bare keys in the
-    # summary; the stats are visible in the orchestrator's evidence panel.
     focus_lines = [
         f"  focus  {k}: {v} min (mean={memory[user_id].get(k + '_stats', {}).get('mean', '?')})"
         for k, v in sorted(user_summary.items())
@@ -215,11 +335,29 @@ def run_log_session(
     )
 
 
+def apply_preset(preset_name: str):
+    """Return Gradio component updates for the inputs corresponding to
+    a demo preset. Order: user_id, task_type, time_of_day, energy,
+    difficulty, urgency, last_outcome."""
+    config = DEMO_PRESETS.get(preset_name, {})
+    if not config:
+        return tuple(gr.update() for _ in range(7))
+    return (
+        gr.update(value=config["user_id"]),
+        gr.update(value=config["task_type"]),
+        gr.update(value=config["time_of_day"]),
+        gr.update(value=config["energy"]),
+        gr.update(value=config["difficulty"]),
+        gr.update(value=config["urgency"]),
+        gr.update(value=config["last_outcome"]),
+    )
+
+
 # ---------------------------------------------------------------------------
 # Gradio UI
 # ---------------------------------------------------------------------------
 
-with gr.Blocks() as demo:
+with gr.Blocks(title="Adaptive Focus Planner") as demo:
     gr.Markdown("# Adaptive Focus Planner")
     gr.Markdown(
         "Generate baseline and LLM-based plans, run an ablation across LLM "
@@ -231,8 +369,18 @@ with gr.Blocks() as demo:
     bundle_state = gr.State({})
 
     with gr.Row():
+        demo_preset = gr.Dropdown(
+            choices=list(DEMO_PRESETS.keys()),
+            value="(no preset)",
+            label="Demo Preset",
+            scale=3,
+        )
+        reset_button = gr.Button("Reset memory to startup snapshot", scale=1)
+    reset_status = gr.Textbox(label="", visible=True, lines=1, value="")
+
+    with gr.Row():
         user_id = gr.Dropdown(
-            choices=["u1", "u2", "new_user"], value="u1", label="User ID",
+            choices=known_user_ids(), value=known_user_ids()[0], label="User ID",
         )
         task_type = gr.Dropdown(
             choices=list(TASK_TYPES),
@@ -263,9 +411,8 @@ with gr.Blocks() as demo:
             label="Urgency / Deadline Pressure (1=none, 5=imminent)",
         )
 
-    generate_button = gr.Button("Generate All Plans")
+    generate_button = gr.Button("Generate All Plans", variant="primary")
 
-    # Build the output components dynamically so they line up with OUTPUT_LAYOUT.
     plan_outputs: list[gr.Textbox] = []
     rationale_outputs: dict[str, gr.Textbox] = {}
     with gr.Tab("Planner Comparison"):
@@ -303,6 +450,11 @@ with gr.Blocks() as demo:
         log_output = gr.Textbox(label="Log result", lines=10)
 
     with gr.Tab("Replanning Agent"):
+        gr.Markdown(
+            "Replan blocks 2 and 3 after observing the outcome of block 1. "
+            "When an interruption is long enough (>= 8 min), the agent "
+            "treats it as an ad-hoc break and trims the next planned break."
+        )
         planner_choice = gr.Dropdown(
             choices=PLANNER_CHOICES, value="llm_full",
             label="Planner to Replan",
@@ -313,14 +465,19 @@ with gr.Blocks() as demo:
         )
         actual_sustainable_focus = gr.Slider(
             minimum=10, maximum=90, step=1, value=40,
-            label="Actual Sustainable Focus",
+            label="Actual Sustainable Focus (minutes)",
         )
-        notes = gr.Textbox(label="Notes", value="", lines=3)
-        replan_button = gr.Button("Replan Remaining Blocks")
+        interruption_minutes = gr.Slider(
+            minimum=0, maximum=60, step=1, value=0,
+            label="Interruption Length (minutes; 0 if not interrupted)",
+        )
+        replan_notes = gr.Textbox(label="Notes", value="", lines=2)
+        replan_button = gr.Button("Replan Remaining Blocks", variant="primary")
         replanned_output = gr.Textbox(label="Replanned Schedule", lines=8)
-        replanned_rationale = gr.Textbox(label="Replanning Rationale", lines=6)
+        replanned_rationale = gr.Textbox(label="Replanning Rationale", lines=8)
 
-    # Wire up generate button. Output order MUST match _flatten_bundle_outputs.
+    # ---- wire everything ---------------------------------------------------
+
     generate_outputs: list[Any] = []
     for plan_box, (key, _, show_rationale) in zip(plan_outputs, OUTPUT_LAYOUT):
         generate_outputs.append(plan_box)
@@ -348,9 +505,23 @@ with gr.Blocks() as demo:
         fn=run_replan,
         inputs=[
             bundle_state, planner_choice, user_id, task_type, time_of_day,
-            energy, feedback_outcome, actual_sustainable_focus, notes,
+            energy, feedback_outcome, actual_sustainable_focus,
+            interruption_minutes, replan_notes,
+            difficulty, urgency,
         ],
         outputs=[replanned_output, replanned_rationale],
+    )
+
+    demo_preset.change(
+        fn=apply_preset,
+        inputs=[demo_preset],
+        outputs=[user_id, task_type, time_of_day, energy, difficulty, urgency, last_outcome],
+    )
+
+    reset_button.click(
+        fn=lambda: _restore_snapshot(),
+        inputs=[],
+        outputs=[reset_status],
     )
 
 

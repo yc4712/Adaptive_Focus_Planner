@@ -166,5 +166,33 @@
     "notes": "",
     "difficulty": 2,
     "urgency": 2
+  },
+  {
+    "timestamp": "2026-05-08T20:19:13.038193+00:00",
+    "user_id": "u1",
+    "task_type": "coding",
+    "time_of_day": "first",
+    "recommended_focus": 45,
+    "actual_sustainable_focus": 35,
+    "outcome": "abandoned",
+    "notes": "",
+    "break_minutes_before": null,
+    "same_day_as_previous": false,
+    "difficulty": 3,
+    "urgency": 3
+  },
+  {
+    "timestamp": "2026-05-09T20:33:36.256469+00:00",
+    "user_id": "u05",
+    "task_type": "coding",
+    "time_of_day": "first",
+    "recommended_focus": 50,
+    "actual_sustainable_focus": 20,
+    "outcome": "completed",
+    "notes": "got into a meeting",
+    "break_minutes_before": null,
+    "same_day_as_previous": false,
+    "difficulty": 4,
+    "urgency": 4
   }
 ]

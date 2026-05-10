@@ -18,12 +18,12 @@ PLAN_SCHEMA: Dict[str, Any] = {
                         "focus": {
                             "type": "integer",
                             "minimum": 10,
-                            "maximum": 90
+                            "maximum": 150
                         },
                         "break": {
                             "type": "integer",
                             "minimum": 0,
-                            "maximum": 30
+                            "maximum": 60
                         },
                         "task": {
                             "type": "string",
@@ -56,6 +56,30 @@ def normalize_plan(plan: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
     return normalized
 
 
+def _task_matches(returned: str, primary: str) -> bool:
+    """Tolerant task-name match.
+
+    The LLM sometimes returns the primary task name with a qualifier
+    ('reading session', 'deep coding'); we accept those rather than
+    falling back to the deterministic planner over a label mismatch.
+
+    Match rules (case-insensitive):
+      - exact equality
+      - returned contains primary as a whole word
+      - primary contains returned as a whole word
+    """
+    r = returned.strip().lower()
+    p = primary.strip().lower()
+    if not r or not p:
+        return False
+    if r == p:
+        return True
+    # whole-word containment in either direction
+    r_tokens = set(r.replace("/", " ").replace("-", " ").split())
+    p_tokens = set(p.replace("/", " ").replace("-", " ").split())
+    return bool(r_tokens & p_tokens)
+
+
 def validate_plan_response(
     data: Dict[str, Any],
     primary_task: str,
@@ -75,11 +99,14 @@ def validate_plan_response(
 
     normalized = normalize_plan(plan)
 
-    first_task = normalized[0]["task"].strip().lower()
-    if first_task != primary_task.lower():
+    if not _task_matches(normalized[0]["task"], primary_task):
         raise ValueError(
-            f"First block task '{normalized[0]['task']}'"
-            "did not match primary task '{primary_task}'."
+            f"First block task '{normalized[0]['task']}' "
+            f"did not match primary task '{primary_task}'."
         )
+
+    # Canonicalize block 1's task to the primary name, so callers
+    # (replanning agent, memory updater) see a consistent string.
+    normalized[0]["task"] = primary_task
 
     return normalized, rationale

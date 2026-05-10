@@ -139,10 +139,10 @@ def all_planner_specs(skip_llm: bool) -> list[tuple[str, Callable, Callable]]:
     Returns [(name, planner_fn, kwargs_builder)] for every planner under test.
     """
     base: list[tuple[str, Callable, Callable]] = [
-        ("fixed_25",               fixed_pomodoro,    _kwargs_fixed_25),
-        ("fixed_50",               fixed_long_focus,  _kwargs_fixed_50),
-        ("rule_based",             rule_based_planner, _kwargs_rule_based),
-        ("hardcoded_personalized", adaptive_planner,   _kwargs_hardcoded_personalized),
+        ("fixed_25",               fixed_pomodoro,        _kwargs_fixed_25),
+        ("fixed_50",               fixed_long_focus,      _kwargs_fixed_50),
+        ("rule_based",             rule_based_planner,    _kwargs_rule_based),
+        ("hardcoded_personalized", adaptive_planner,      _kwargs_hardcoded_personalized),
     ]
     if skip_llm:
         return base
