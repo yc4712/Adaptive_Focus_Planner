@@ -22,7 +22,17 @@ import random
 from dataclasses import dataclass
 from typing import Any
 
-from utils import TASK_TYPES  # noqa: F401
+from utils import TASK_TYPES, WORK_BLOCK_POSITIONS
+
+# Re-export under the legacy name so callers like evaluation/replay.py
+# can keep using `TIMES_OF_DAY`. Done as an explicit assignment rather
+# than `from X import Y as Z` because some import-organizers strip
+# unused-looking aliases.
+TIMES_OF_DAY = WORK_BLOCK_POSITIONS
+
+__all__ = ["TASK_TYPES", "TIMES_OF_DAY", "WORK_BLOCK_POSITIONS",
+           "USER_ARCHETYPES", "SimulatedUser", "generate_users"]
+
 
 # Population priors. Each archetype below describes a *kind* of user; the
 # generator perturbs these to make individual users.
