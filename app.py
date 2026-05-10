@@ -14,7 +14,6 @@ from planner.planner_orchestrator import build_planner_bundle
 from planner.replanning_agent import replan_after_feedback
 from utils import TASK_TYPES, WORK_BLOCK_POSITIONS
 
-
 # ---------------------------------------------------------------------------
 # Layout
 # ---------------------------------------------------------------------------

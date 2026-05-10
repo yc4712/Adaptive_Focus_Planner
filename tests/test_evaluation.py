@@ -11,7 +11,6 @@ from evaluation.metrics import (
 from evaluation.simulator import SessionOutcome, simulate_session
 from evaluation.synthetic_users import generate_users
 
-
 # --- synthetic users -------------------------------------------------------
 
 def test_generate_users_deterministic():

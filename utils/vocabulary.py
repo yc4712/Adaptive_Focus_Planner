@@ -16,7 +16,6 @@ Note on terminology:
 
 from __future__ import annotations
 
-
 # Task types the planner knows about. "Other" is intentionally excluded:
 # we ask users to map their session to the closest of these four so the
 # planner has stable categories to learn against.

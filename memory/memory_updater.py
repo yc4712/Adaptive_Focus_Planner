@@ -37,7 +37,6 @@ from typing import Any
 
 from utils import load_json, save_json
 
-
 # Tunables. Pulled to module-level so they can be patched in tests.
 HALF_LIFE_DAYS = 14.0
 SAFETY_K = 0.5            # how many std-devs below the mean we recommend

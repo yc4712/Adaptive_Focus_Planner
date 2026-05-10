@@ -27,13 +27,12 @@ from typing import Any, Callable
 
 from evaluation.simulator import SessionOutcome, simulate_session
 from evaluation.synthetic_users import (
-    SimulatedUser,
     TASK_TYPES,
     TIMES_OF_DAY,
+    SimulatedUser,
 )
 from memory.memory_updater import append_session_log, update_structured_memory
 from utils.io import save_json
-
 
 PlannerCallable = Callable[..., tuple[list[dict[str, Any]], str]]
 

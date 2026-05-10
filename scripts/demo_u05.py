@@ -34,7 +34,6 @@ from memory.memory_store import (
 from memory.memory_updater import append_session_log, update_structured_memory
 from utils.io import save_json
 
-
 DEMO_USER = "u05"
 DEMO_TASK = "reading"
 DEMO_TIME = "first"
@@ -147,8 +146,8 @@ def step2_show_memory(memory_path: Path) -> None:
         print("  (memory is empty)")
         return
 
-    print(f"  cell                  | recommended | mean   std   n_eff")
-    print(f"  ----------------------+-------------+----------------------")
+    print("  cell                  | recommended | mean   std   n_eff")
+    print("  ----------------------+-------------+----------------------")
     for k in cell_keys:
         rec = user_mem[k]
         stats = user_mem.get(k + "_stats", {})
@@ -159,7 +158,7 @@ def step2_show_memory(memory_path: Path) -> None:
 
     print()
     print(f"  The cell we'll plan against today is `{DEMO_TASK}_{DEMO_TIME}`.")
-    print(f"  This is the cell with the most sessions for u05.")
+    print("  This is the cell with the most sessions for u05.")
 
 
 # ---------------------------------------------------------------------------
@@ -175,7 +174,7 @@ def step3_generate_plans(memory_path: Path, session_path: Path, skip_llm: bool) 
         rule_based_planner,
     )
 
-    print(f"  Context for all planners:")
+    print("  Context for all planners:")
     print(f"    user={DEMO_USER}, task={DEMO_TASK}, time={DEMO_TIME}")
     print(f"    energy={DEMO_ENERGY}, difficulty={DEMO_DIFFICULTY}, "
           f"urgency={DEMO_URGENCY}, last_outcome={DEMO_LAST_OUTCOME}")
@@ -266,12 +265,13 @@ def step4_replan_after_feedback(
     chosen_plan = plans[chosen_planner]
     print(f"  User went with the {chosen_planner} plan.")
     print(f"  Block 1 was {chosen_plan[0]['focus']} min recommended.")
-    print(f"  Simulated feedback: user got interrupted at minute 22, "
-          f"interruption lasted 12 min.")
+    print("  Simulated feedback: user got interrupted at minute 22, "
+          "interruption lasted 12 min.")
     print()
 
-    from config import HEURISTICS_PATH, MEMORY_PATH as ORIG_MEM, SESSION_LOG_PATH as ORIG_SESS
     import config as _config
+    from config import MEMORY_PATH as ORIG_MEM
+    from config import SESSION_LOG_PATH as ORIG_SESS
 
     # Point the replanner at our isolated demo paths so we don't mutate
     # the project's real memory file mid-demo.

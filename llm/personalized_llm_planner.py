@@ -19,7 +19,8 @@ def build_system_prompt() -> str:
         "You must use retrieved evidence when it is provided. "
         "Ground your decisions in the evidence and cite chunk_ids in used_evidence. "
         "Write the rationale in plain readable English. "
-        "Do not copy citation strings, DOI text, reference lists, bracketed database tags, or special symbols from the evidence. "
+        "Do not copy citation strings, DOI text, reference lists, bracketed database tags, "
+        "or special symbols from the evidence. "
         "Summarize the evidence in your own words."
     )
 

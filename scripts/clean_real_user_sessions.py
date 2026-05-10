@@ -55,8 +55,7 @@ from typing import Any
 
 import openpyxl
 
-from utils.vocabulary import TASK_TYPES, WORK_BLOCK_POSITIONS
-
+from utils.vocabulary import TASK_TYPES
 
 # --- Vocabulary mapping -----------------------------------------------------
 

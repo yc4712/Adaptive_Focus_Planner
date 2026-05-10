@@ -37,7 +37,6 @@ from planner.baseline_planners import (
     rule_based_planner,
 )
 
-
 # --- Per-planner kwargs adapters --------------------------------------------
 #
 # Each planner has a different call signature. These builders take the

@@ -50,7 +50,6 @@ from pathlib import Path
 from statistics import mean
 from typing import Any, Callable
 
-from config import HEURISTICS_PATH
 from evaluation.run_evaluation import (
     _kwargs_fixed_25,
     _kwargs_fixed_50,
@@ -67,7 +66,6 @@ from planner.baseline_planners import (
     rule_based_planner,
 )
 from utils.io import save_json
-
 
 # ---------------------------------------------------------------------------
 # Data loading

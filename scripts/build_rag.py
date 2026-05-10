@@ -27,7 +27,6 @@ from ingestion.chunker import ChunkingConfig
 from ingestion.pdf_to_txt import convert_pdf_folder_to_txt
 from retrieval.embed_index import EmbeddingIndex
 
-
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 RAW_DIR = PROJECT_ROOT / "data" / "raw_knowledge"
 PROCESSED_DIR = PROJECT_ROOT / "data" / "processed"

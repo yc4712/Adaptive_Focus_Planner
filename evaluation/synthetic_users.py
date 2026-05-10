@@ -22,8 +22,7 @@ import random
 from dataclasses import dataclass
 from typing import Any
 
-from utils import TASK_TYPES, WORK_BLOCK_POSITIONS as TIMES_OF_DAY  # noqa: F401
-
+from utils import TASK_TYPES  # noqa: F401
 
 # Population priors. Each archetype below describes a *kind* of user; the
 # generator perturbs these to make individual users.

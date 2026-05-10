@@ -33,7 +33,6 @@ from dataclasses import dataclass
 from statistics import pstdev
 from typing import Any
 
-
 SPECIFICITY_PATTERNS: tuple[tuple[str, re.Pattern[str]], ...] = (
     ("focus_minutes",     re.compile(r"\b\d{1,3}\s*(?:-min|min|minute)", re.IGNORECASE)),
     ("break_minutes",     re.compile(r"\b\d{1,3}\s*-?(?:min|minute)?\s*break", re.IGNORECASE)),

@@ -11,7 +11,6 @@ from ingestion.chunker import (
     word_count,
 )
 
-
 # --- small helpers ----------------------------------------------------------
 
 def test_word_count_basic():

@@ -36,8 +36,8 @@ from statistics import mean, stdev
 from typing import Any
 
 from evaluation.synthetic_users import SimulatedUser
-from utils import TASK_TYPES, WORK_BLOCK_POSITIONS as TIMES_OF_DAY
-
+from utils import TASK_TYPES
+from utils import WORK_BLOCK_POSITIONS as TIMES_OF_DAY
 
 # ---- knobs ----------------------------------------------------------------
 

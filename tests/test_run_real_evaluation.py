@@ -12,7 +12,6 @@ from evaluation.run_real_evaluation import (
     per_user_breakdown,
 )
 
-
 # --- counterfactual logic ---------------------------------------------------
 
 def test_derive_counterfactual_completed_when_under_recommendation():
