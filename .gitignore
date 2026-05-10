@@ -4,3 +4,6 @@ __pycache__/
 .venv/
 .DS_Store
 data/embedding_cache/*data/eval_runs/
+data/_demo_snapshot/
+data/eval_real_runs/
+data/eval_runs/
