@@ -1,5 +1,7 @@
 from typing import Dict, List
 
+from utils import DEFAULT_DIFFICULTY, DEFAULT_URGENCY
+
 from .block_generator import generate_three_block_plan
 
 
@@ -30,15 +32,31 @@ def rule_based_planner(
     time_of_day: str,
     energy: int,
     last_outcome: str,
+    difficulty: int = DEFAULT_DIFFICULTY,
+    urgency: int = DEFAULT_URGENCY,
 ) -> List[Dict]:
     """
     Baseline C: non-personalized adaptive planner using simple heuristics.
     No user memory, no retrieval, no LLM.
+
+    `time_of_day` is one of WORK_BLOCK_POSITIONS:
+      - "first"  : the user's first focus session of the day
+      - "middle" : a session somewhere in the middle of their day
+      - "late"   : their last work-hours session
+      - "night"  : a session after typical work hours
+
+    `difficulty` and `urgency` are 1-5 self-reports. Both nudge the focus
+    block longer, but for different reasons -- difficulty because hard work
+    benefits from sustained attention, urgency because the user has more
+    motivation to push through.
     """
     focus = 25
     break_minutes = 5
 
-    if task_type == "coding" and time_of_day == "morning" and energy >= 4:
+    # The "first work block" of the day for high-energy deep work gets the
+    # longest sessions, mirroring the proposal's research finding that the
+    # first block of the day tends to be the most productive.
+    if task_type == "coding" and time_of_day == "first" and energy >= 4:
         focus, break_minutes = 45, 10
     elif task_type == "writing" and energy >= 4:
         focus, break_minutes = 40, 10
@@ -48,6 +66,14 @@ def rule_based_planner(
         focus, break_minutes = 15, 5
     elif energy == 3:
         focus, break_minutes = 30, 5
+
+    # Difficulty / urgency nudges. We cap the bonus to avoid stacking these
+    # to wildly long sessions when energy is also low.
+    if difficulty >= 4 and energy >= 3:
+        focus += 5
+    if urgency >= 4:
+        focus += 5
+    focus = min(focus, 60)
 
     if last_outcome == "interrupted":
         focus = max(15, focus - 10)

@@ -1,0 +1,1982 @@
+Role of Work Breaks in Well-Being and Performance:
+A Systematic Review and Future Research Agenda
+Zhanna Lyubykh 1, Duygu Gulseren 2, Zahra Premji 3, Timothy G. Wingate 4, Connie Deng 5,
+Lisa J. B élanger5, and Nick Turner 5
+1 Beedie School of Business, Simon Fraser University
+2 School of Human Resources Management, York University
+3 Libraries, University of Victoria
+4 Lazaridis School of Business and Economics, Wilfrid Laurier University
+5 Haskayne School of Business, University of Calgary
+Recovery from work is a critical component for employees ’ proper functioning. While research has
+documented the beneﬁcial effects of after-work recovery, it has focused far less on the recovery that happens
+while at work in the form of work breaks. In this review, we systematically review available empirical
+evidence on the relationship between work breaks and well-being and performance among knowledge
+workers. Doing so enables us to (a) integrate studies from multiple disciplines, (b) propose a conceptual
+framework for categorizing work breaks, and (c) provide a future research agenda for studying the role of
+work breaks in employee well-being and performance. Using Cochrane ’s guidelines, we review observa-
+tional and intervention studies ( N = 83). Based on the extant research, we propose that work breaks can be
+described and classiﬁed in terms of ﬁve features: initiator, duration, frequency, activities, and experiences.
+The result of our review is an integrative model that comprehensively captures the relationship between
+work breaks and well-being and performance outcomes, as well as the mechanisms and boundary conditions
+of these relationships. We conclude by proposing avenues for the future study and practice of work breaks.
+Keywords: performance, recovery, systematic review, well-being, work breaks
+Supplemental materials: https://doi.org/10.1037/ocp0000337.supp
+Employees spend almost half of their waking hours at work
+(Tudor-Locke et al., 2011 ). And while work provides many
+beneﬁts to employees (e.g., Deci & Ryan, 2000 ; Jahoda, 1982 ),
+it also demands —and thus depletes —their physical and psycho-
+logical resources. Not surprisingly, research has demonstrated that
+recovery is critical for employees ’ proper functioning, including
+their well-being and performance (e.g., Karabinski et al., 2021 ;
+Sonnentag et al., 2022 ). The importance of work breaks in facili-
+tating this recovery has long been recognized by researchers (e.g.,
+Oehrn, 1896 ), and many countries have passed legislation man-
+dating work breaks (e.g., U.S. Department of Labor, 2021 ). Yet,
+our understanding of work breaks remains limited given the
+multidisciplinary and fragmentated nature of the topic, with
+studies on work breaks originating from a wide array of disci-
+plines, including occupational health psychology (e.g., Krajewski
+et al., 2010 ), management (e.g., Trougakos et al., 2014 ), nursing
+(e.g., Rogers et al., 2004 ), ergonomics (e.g., Boucsein & Thum,
+1997), and physiotherapy (e.g., Barros et al., 2019 ). A better
+understanding of work breaks, therefore, necessitates integrating
+extant ﬁndings.
+Acordingly, our goal in this article is to systematically review and
+integrate the available evidence across multiple disciplines about the
+role of work breaks in two broad employee outcomes: well-being
+and performance. Further, we focus speci ﬁcally on knowledge
+workers, a rapidly increasing portion of the workforce (e.g.,
+Scully-Russ & Torraco, 2020 ). We aim to make several theoretical
+contributions and extend previous work (e.g., Scholz et al., 2019 ;
+Wendsche et al., 2016 , 2017) in three main ways. First, we integrate
+diverse ﬁndings to address the fact that work break research
+originates from multiple disciplines. Moreover, although there
+are several informative reviews on work breaks, they focus primarily
+on a speci ﬁc occupation (e.g., nursing; Wendsche et al., 2017 ),
+a speci ﬁc study design (e.g., intervention studies; Karabinski
+et al., 2021 ), or recovery processes that happen outside of work
+(e.g., Bennett et al., 2018 ). As such, ﬁndings on the role of work
+breaks remain isolated and largely constricted to their respective
+This document is copyrighted by the American Psychological Association or one of its allied publishers.
+This article is intended solely for the personal use of the individual user and is not to be disseminated broadly.
+This article was published Online First August 18, 2022.
+Nick Turner
+ https://orcid.org/0000-0001-8369-931X
+The authors thank Natalya Alonso, Joshua Davis, Steve Granger,
+Alyssa Grocutt, Sandy Hershcovis, Carlo Isola, Catie Phares, Sophie
+Samek, Kaylee Somerville, Natalie Valle, and Julie Weatherhead for their
+assistance and comments on earlier versions of this article, one of which
+the authors presented at the 19th European Congress of Work and
+Organizational Psychology, Turin, Italy. Nick Turner received funding
+from the MITACS (Grant IT11103) and also from the Canadian Centre for
+Advanced Leadership in Business. Zhanna Lyubykh received funding
+from the Social Sciences and Humanities Research Council of Canada.
+The authors have no con ﬂict of interest.
+Correspondence concerning this article should be addressed to Zhanna
+Lyubykh, Beedie School of Business, Simon Fraser University, 8888
+University Drive, Burnaby, BC V5A 1S6, Canada. Email: Zhanna_
+Lyubykh@sfu.ca
+Journal of Occupational Health Psychology
+© 2022 American Psychological Association 2022, Vol. 27, No. 5, 470 –487
+ISSN: 1076-8998 https://doi.org/10.1037/ocp0000337
+470
+All rights, including for text and data mining, AI training, and similar technologies, are reserved.
+
+disciplines, which may impede the development of theoretical
+insights and practical solutions relevant to all disciplines. We solve
+this problem by comprehensively reviewing and integrating past
+research to offer well-rounded guidance for future research.
+Second, we contribute to existing theory by synthesizing ﬁndings
+across various operationalizations of work breaks and generating a
+novel conceptual framework of the same. Because work breaks have
+been operationalized in a variety of ways, it can be dif ﬁcult to draw
+conclusions about their overall conceptual nature. Thus, we draw on
+Sonnentag et al. ’s (2017) deﬁnition of a work break, as well as
+several theories applied to the work –break context —in particular,
+the effort–recovery model (Meijman & Mulder, 1998), conservation
+of resources theory ( Hobfoll, 1989 ), the job demands –resources
+model ( Demerouti et al., 2001 ), ego depletion theory ( Muraven &
+Baumeister, 2000), attention restoration theory ( Kaplan, 1995), and
+affective events theory (Weiss & Cropanzano, 1996)—to provide an
+in-depth review of what work breaks entail for knowledge workers.
+From these foundations, we can identify and categorize the key
+components of work breaks into a conceptual framework.
+Third, we examine the implicit assumption that work breaks are
+beneﬁcial to employees (in the form of employee well-being) and
+organizations (in the form of increased performance) by reviewing
+how different types of work breaks relate to these two outcomes.
+Work breaks may entail a range of recovery activities and/or
+experiences (Sonnentag et al., 2022 ), not all of which are positive.
+In addition to offering theoretical insights into which break activities
+and experiences are most bene ﬁcial for knowledge workers, this
+aspect of our review provides practical guidance for organizations.
+“Taking a break” implies that the employee will not engage in work-
+related activities during this recovery opportunity. Some employers
+may see this aspect as problematic, especially in organizational and
+national cultures that are credited with valuing work performance
+and achievement above workers ’ well-being ( Hofstede, 2011 ). By
+weighing the costs and bene ﬁts of different forms of work breaks,
+this review sheds light on these tensions to guide organizations
+toward healthier and more productive workplaces.
+Work Breaks, Well-Being, and Performance of
+Knowledge Workers
+Work breaks are de ﬁned as recovery opportunities that may
+involve recovery activities and/or experiences ( Sonnentag et al.,
+2017, 2022). Recovery activities represent employees ’ actions (or
+lack thereof) during a work break ( Sonnentag et al., 2022 ). For
+example, employees may exercise, browse social media, or sit
+quietly as forms of recovery activity. Recovery experiences repre-
+sent employees’ psychological states during a work break, such as
+detachment, relaxation, mastery, and control, all of which may help
+recuperate one ’s resources ( Sonnentag & Fritz, 2007 ). Recovery
+activities and experiences are interdependent and often co-occur
+(Sonnentag et al., 2017 ). Further, employees need allotted time
+within their work context to facilitate recovery ( Sonnentag et al.,
+2017) and suspend their work activities during a work break
+(Trougakos & Hideg, 2009 ). In this way, work breaks conceptually
+overlap with work interruptions —periods of time when employees
+do not engage in work-related activities ( Jett & George, 2003 ).
+However, interruptions represent “an unexpected [emphasis added]
+suspension of the behavioral performance of, and/or attentional
+focus from, an ongoing work task ” (Puranik et al., 2020 , p. 817),
+whereas work breaks are expected, being either intentionally taken
+by the employee and/or intentionally scheduled by the employer. As
+such, expectedness is an attribute that differentiates work breaks
+from other related constructs, such as interruptions or distractions.
+We focus on two outcome categories: well-being and perfor-
+mance. We draw on past research ( Warr, 1987 ) to adopt a broad
+deﬁnition of employee well-being as “the overall quality of an
+employee’s experience and functioning at work” (Grant et al., 2007 ,
+p. 52). This de ﬁnition encompasses various aspects of well-being
+including physical (e.g., musculoskeletal disorders), psychological
+(e.g., exhaustion, stress), and job (e.g., engagement) well-being. We
+deﬁne performance as behaviors and actions that an employee
+exhibits or achieves that are aimed toward accomplishing organiza-
+tional goals (e.g., Dalal et al., 2020 ), including subjective and
+objective assessments of these behaviors and actions ( Bommer
+et al., 1995 ). This conceptualization of performance encompasses
+mandated activities that are de ﬁned in one ’s job description (i.e.,
+task performance) and discretionary activities aimed at supporting
+coworkers or organization (i.e., contextual performance; Borman &
+Motowidlo, 1993). It also includes outcomes of performance —that
+is, the consequence or result of the employee behaviors, such as
+sales ﬁgures, number of successful surgeries ( Sonnentag & Frese,
+2002), or productivity ( Cortina & Luchman., 2013 ).
+Examining these outcomes in the context of knowledge workers
+offers unique beneﬁts in terms of wide applicability and a plethora of
+relevant ﬁndings. Hence, our review focuses on this fast-increasing
+portion of the workforce (e.g., Scully-Russ & Torraco, 2020 ). We
+deﬁne knowledge work as work that depends on specialized theo-
+retical and analytical knowledge gained via formal education
+(Drucker, 1994 ). Knowledge work comprises a wide variety of
+occupations characterized by esoteric knowledge ( Starbuck, 1992 )
+and task ambiguity ( Alvesson, 1993 , 2001; e.g., scientists, engi-
+neers, accountants, nurses; Prem et al., 2017 ). Knowledge workers
+often have relatively ﬂexible work schedules ( Grant et al., 2011 )
+and they may easily forgo work breaks despite actual availability of
+breaks as mandated by labor legislation, union agreements, or
+employment contracts. Due to unique features of the tasks involved
+in knowledge work (e.g., task ambiguity, higher level thinking;
+Jacobs, 2017; Starbuck, 1992) and of knowledge work design (e.g.,
+autonomy), researchers (e.g., Prem et al., 2017 ) have suggested that
+the experiences of stress and recovery are likely different for
+knowledge workers than for other forms of workers (e.g., call center
+workers, data entry workers, construction laborers, and truck dri-
+vers). Based on the same logic, we hold that the forms and effects of
+knowledge workers’ breaks are likely to be different from those of
+other types of workers and should be studied independently.
+Why Do Work Breaks Relate to Well-Being
+and Performance?
+Researchers have examined recovery processes through the lens
+of several complementary theories. 1 One cluster of theories focuses
+on employees ’ resources. Although these theories differ in their
+scope, context, and intentionality of recovery processes, a core tenet
+among them is that work consumes employees ’ resources and may,
+This document is copyrighted by the American Psychological Association or one of its allied publishers.
+This article is intended solely for the personal use of the individual user and is not to be disseminated broadly.
+1 While we review the most used theories, we acknowledge that this is not
+an exhaustive list of theories used to link work breaks to well-being and
+performance.
+WORK BREAKS SYSTEMATIC REVIEW 471
+All rights, including for text and data mining, AI training, and similar technologies, are reserved.
+
+therefore, ultimately cause strain. Hence, to maintain or improve
+well-being and performance, employees need work breaks to
+recover from work. Below, we provide a brief overview, including
+the commonalities and differences, of the four most prominent
+resource-based theories: the effort –recovery model ( Meijman &
+Mulder, 1998 ), ego depletion theory ( Muraven & Baumeister,
+2000), conservation of resources theory ( Hobfoll, 1989 ), and job
+demands–resources model ( Demerouti et al., 2001 ).
+First, the effort –recovery model ( Meijman & Mulder, 1998 )
+suggests that work imposes certain demands on employees. To
+meet these demands, employees expend their psychological and
+physiological resources. When work demands are removed, employ-
+ees return to their baseline level of functioning. Employees recover
+when they remove work demands (e.g., by changing the environment
+or detaching from work) and experience strain if they do not (i.e., if
+the exposure to work demands is continuous, without recovery), with
+the latter leading to impaired well-being and hindered performance.
+Employees can prevent this impaired functioning if they stop
+working. In other words, it is suf ﬁcient to stop working to facilitate
+recovery. However, these recovery opportunities must happen on a
+regular basis to avoid strain. Overall, employees experience effort
+to meet work demands and opportunities for recovery (i.e., work
+breaks) in a cyclical manner to maintain their functioning.
+Similarly, according to ego depletion theory ( Muraven &
+Baumeister, 2000 ), individuals have a limited pool of resources
+for the purposes of regulating behaviors. Compared to the effort –
+recovery model, however, ego depletion theory focuses on a nar-
+rower concept of resources—namely, individuals’ mental resources.
+Each time an employee engages in a work-related activity, they
+deplete their mental resources, which may ultimately lead to strain.
+A depleted state impairs individuals ’ ability to self-control, hinder-
+ing their performance. To avoid depletion, employees need to
+restore their pool of resources, which recovery activities and/or
+experiences can facilitate. Like the effort –recovery model, ego
+depletion theory suggests a cyclical nature of resource losses and
+gains (Trougakos et al., 2014 ) during which employees experience
+periods of effort expenditure and recovery.
+Focusing on a relatively broader set of resources that employees
+have at their disposal, conservation of resources theory ( Hobfoll,
+1989) holds that individuals have an innate motivational need to
+protect their resources and obtain new resources. Unlike the effort –
+recovery model or ego depletion theory, according to which em-
+ployees may simply stop working to recover from expended effort,
+conservation of resources theory views recovery as a more active
+and motivational process (see Karabinski et al., 2021 ). To recover
+from stress caused by work demands, employees need to engage
+proactively in recovery activities that help them restore depleted
+resources and gain new resources. Thus, the recovery process is
+deliberate, and individuals may value different resources ( Hobfoll
+et al., 2018 ). Like the effort –recovery model and ego depletion
+theory, conservation of resources theory suggests cycles of recovery
+to “offset resource loss” (Hobfoll et al., 2018 , p. 106); without such
+recovery cycles employees may spiral into impaired functioning.
+The job demands –resources model ( Bakker & Demerouti, 2007 ;
+Demerouti et al., 2001 ) posits that any occupation encompasses a
+set of job demands (i.e., job aspects that require an expenditure of
+physical and/or psychological efforts) and job resources (i.e., job
+characteristics that help employees reach their goals, achieve per-
+sonal growth, or reduce job demands). This theory is speci ﬁc to the
+occupational context. According to the job demands –resources
+model, exposure to job demands depletes employees ’ physical
+and psychological resources, leading to impaired well-being and
+performance. Job resources, on the other hand, may facilitate better
+well-being and performance, and employer-provided work breaks
+can serve as one such resource for employees. In this way, job
+resources play an important role in mitigating the negative effects of
+job demands on employees ’ outcomes. Later developments of the
+job demands –resources model ( Bakker & Demerouti, 2018 ) also
+acknowledge cycles of gains (e.g., recovery) and losses (e.g.,
+exhaustion) that work in tandem to exert in ﬂuence on employees ’
+well-being and performance.
+The above resource-based theories are agnostic about the nature
+of recovery processes as they neither make explicit predictions about
+the types of recovery (e.g., Meijman & Mulder, 1998 ; Muraven &
+Baumeister, 2000 ) nor specify a broad list of possible recovery
+options (e.g., Demerouti et al., 2001 ; Hobfoll, 1989). Contrastingly,
+two other theories—attention restoration theory and affective events
+theory—focus more on the nature of recovery itself. The ﬁrst,
+attention restoration theory (Kaplan, 1995), provides some guidance
+on the type of recovery experienced. Speci ﬁcally, this theory
+emphasizes nature, suggesting that exposure to nature helps restore
+mental resources and facilitate recovery experiences, which in turn
+improve well-being. The second recovery-focused theory, affective
+events theory ( Weiss & Cropanzano, 1996 ), provides a unique
+perspective on recovery processes. It proposes that work breaks
+may foster postbreak resources by increasing positive affect and
+decreasing negative affect. In turn, these affective states have
+implications for employees ’ well-being and performance.
+Taken together, the reviewed theories suggest that (a) recovery
+opportunities are critical for fostering well-being and performance,
+(b) certain contexts (i.e., nature) may facilitate recovery, and
+(c) affect can serve as a postbreak resource. Based on this theoretical
+review, we integrate empirical knowledge from a variety of litera-
+ture to understand common forms of work breaks discussed in past
+research, how these forms relate to the well-being and performance
+of knowledge workers, and what questions remain unanswered in
+relation to work breaks.
+Multidisciplinary Literature Review
+We followed guidelines for conducting systematic reviews
+published by Cochrane ( Higgins et al., 2011 ) and reported results
+in accordance with the Preferred Reporting Items for Systematic
+Reviews and Meta-Analyses (PRISMA) guidelines ( Moher et al.,
+2009).
+Literature Review Method and Scope
+Eligibility Criteria
+The population of interest included knowledge workers. The
+intervention was de ﬁned as breaks taken during work time. This
+included break activities (e.g., microbreaks, beverage or meal
+breaks, or any other activity intended to be used as a break) and
+experiences (e.g., mastery, control). A comparison criterion was
+optional and could include the absence of breaks, differing length
+of break, or alternate break activities and/or experiences. The out-
+comes of interest spanned a range of well-being and performance
+indicators. We focused on positive and negative manifestations of
+This document is copyrighted by the American Psychological Association or one of its allied publishers.
+This article is intended solely for the personal use of the individual user and is not to be disseminated broadly.
+472 LYUBYKH ET AL.
+All rights, including for text and data mining, AI training, and similar technologies, are reserved.
+
+physical, psychological, and job well-being indicators. Performance
+indicators included both subjective (e.g., self-reports) and objective
+(e.g., data entry accuracy) measures as well as task and contextual
+types of performance.
+We included studies that met the following criteria: focused on
+breaks taken during work time, sampled knowledge workers, had an
+observational or intervention design, measured at least one of the
+outcomes of interest, and published in English. We excluded studies
+that were simulations, data entry or laboratory studies, studies done
+with student populations, studies conducted with children, qualita-
+tive studies, studies that did not measure one of the outcomes of
+interest, or studies that were published in a language other than
+English.
+Information Sources and Search Strategy
+We conducted a comprehensive literature search in the following
+databases (over the following dates): Business Source Complete (via
+EBSCO, 1886 to June 4, 2020), ABI/Inform (via ProQuest, 1971 to
+June 4, 2020), Medline (via Ovid, 1946 to June 4, 2020), Embase
+(via Ovid, 1974 to June 4, 2020), APA PsycINFO (via Ovid, 1806 to
+June 4, 2020), Scopus (1788 to June 4, 2020), and Web of Science
+core collection (Science Citation Index-Expanded: 1900 to June 4,
+2020; Social Sciences Citation Index (1900 to June 4, 2020); Arts &
+Humanities Citation Index (1975 to June 4, 2020); Conference
+Proceedings Citation Index—Science (1990 to June 4, 2020); Con-
+ference Proceedings Citation Index—Social Sciences & Humanities
+(1990 to June 4, 2020); and Emerging Sources Citation Index (2005
+to June 4, 2020).
+Two of the authors created a sensitive two-concept search strategy
+(i.e., work breaks and relevant outcomes). The search strategy
+incorporated subject headings and keywords. We searched keyword
+terms in the title, abstract, and author-supplied keyword ﬁelds. We
+combined concepts using Boolean operators. We did not apply
+language ﬁlters in the searches. The search was created using the
+building block method. Before conducting the full search, we tested
+search strategies against preselected seed articles. Supplemental
+Material A includes search strategies for all databases. We down-
+loaded and de-duplicated search results using Endnote X8.
+Additionally, we hand-searched conference programs and pro-
+ceedings of the following conferences from 2015 to 2018: Academy
+of Management, American Psychological Association, Canadian
+Psychological Association, European Association of Work and
+Organizational Psychology, and the International Labour and
+Employment Relations Association. We also searched the confer-
+ence proceedings of the Society for Industrial and Organizational
+Psychology from 2015 to 2021. We searched the websites of the
+following organizations: Towers Watson, Mercer, Manulife, Sun-
+life, Society for Human Resource Management, Workplace Safety
+and Prevention Services, Buffett National Wellness Services,
+HealthMine, International Foundation of Employing Beneﬁts Plans,
+and Fidelity. Finally, we completed forward and backward searches
+of all included studies as well as key review articles on the topic (i.e.,
+Geurts & Sonnentag, 2006 ; Karabinski et al., 2021 ; Kogi, 1982 ,
+2000; Muzet et al., 1995 ; Nachreiner et al., 2010 ; Rosekind et al.,
+1995; Ruch, 1928 ; Sonnentag et al., 2017 , 2022; Trougakos &
+Hideg, 2009; Tucker, 2003; van Berkel et al., 2014 ; Verbeek et al.,
+2019; Wendsche et al., 2016 , 2017).
+Study Selection
+We conducted study selection in two stages. First, we completed
+screening using the titles and abstracts (Stage 1). Second, we used
+full-text articles for screening (Stage 2). We pilot-tested the study
+selection process for Stage 1 with 50 records to establish initial
+interrater agreement and clarify eligibility criteria. The process was
+completed independently by two of the authors, with con ﬂicts
+resolved by discussion and consensus. We used a similar process
+for full-text screening. We report the study selection process in the
+PRISMA ﬂow diagram ( Figure 1 ).
+We developed a comprehensive data extraction form that included
+seven broad domains—aim of the study, study population and setting,
+methods, participants, reported measures, results, and limitations—to
+extract data from identi ﬁed articles. Two authors independently
+extracted data from each article. We ﬁrst conducted a pilot data
+extraction with four randomly selected articles. After the pilot data
+extraction, the research team met to discuss any discrepancies. Finally,
+two authors independently extracted data from the rest of the articles.
+Overview of Papers Included in This Review
+Our search resulted in 83 articles (which included 87 samples).
+Supplemental Material B contains a summary of each study. Table 1
+presents summary statistics for the included studies.
+Out of 87 samples, 50 used observational and 37 used interven-
+tion study design. The observational designs included cross-
+sectional ( n = 24), experience sampling ( n = 24), and time-sepa-
+rated/longitudinal study ( n = 2) designs. Intervention studies were
+represented by both independent measures (between-group design;
+n = 13), repeated measures (within-group design; n = 22), and
+mixed design (a combination of within- and between-group designs;
+n = 2). Publication years ranged from 1994 to 2022, with more than
+two-thirds (n = 61) of articles published in or after 2011, suggesting
+a growing interest in the topic. Samples were collected from various
+countries including the United States ( n = 27), Germany ( n = 11),
+Japan (n = 6), Netherlands (n = 6), Finland (n = 5), Australia (n = 4),
+and South Korea ( n = 4).
+Conceptualizing Work Breaks
+Research on work breaks has focused on both employer-initiated
+rest periods, such as lunch breaks (e.g., Hakro et al., 2019), and self-
+initiated breaks (e.g., Trougakos et al., 2014 ; von Dreden &
+Binnewies, 2017). Employer-initiated work breaks represent recovery
+opportunities that are explicitly incorporated into workers’ schedules,
+including legally mandated rest periods. As such, the initiator of work
+breaks is an important feature. We, therefore, use initiator to capture
+the origin of work breaks. To recover from work demands and avoid
+depletion, employees may take a break ( Meijman & Mulder, 1998 ;
+Muraven & Baumeister, 2000) either during employer-provided rest
+periods or during regular work time (i.e., chosen by the employer).
+The distinction between the two types of breaks is not always
+categorical and there is a certain degree of overlap. For example,
+employees may choose to forgo their lunch break, or companies may
+provide ﬂexibility around when employees take their breaks.
+In the reviewed articles, operationalizations of work breaks
+ranged from a dichotomous measure (e.g., Min et al., 2020 )t o
+the length of work breaks (e.g., Arakawa et al., 2011 ), the number of
+breaks (e.g., Geiger-Brown et al., 2004 ; Lipscomb et al., 2002 ), the
+This document is copyrighted by the American Psychological Association or one of its allied publishers.
+This article is intended solely for the personal use of the individual user and is not to be disseminated broadly.
+WORK BREAKS SYSTEMATIC REVIEW 473
+All rights, including for text and data mining, AI training, and similar technologies, are reserved.
+
+frequency of work breaks ( Berman & West, 2007 ), the recovery
+experiences during or immediately after work breaks ( Bosch et al.,
+2018; Coffeng et al., 2015 ; Demerouti et al., 2012 ), and break
+activities ( Kühnel et al., 2020 ; Trougakos et al., 2014 ; von
+Dreden & Binnewies, 2017 ), including microbreak strategies
+(e.g., Kim et al., 2017 ; Schulz et al., 2017 ; Zacher et al., 2014 ).
+Drawing on work break-related theories ( Demerouti et al., 2001 ;
+Hobfoll, 1989; Kaplan, 1995; Meijman & Mulder, 1998 ; Muraven
+& Baumeister, 2000 ; Weiss & Cropanzano, 1996 ), we propose that
+employees take breaks while at work with a certain frequency, each
+break has a duration, and each break may involve experiences and/or
+activities that help replenish employees ’ resources.
+A work break involves a temporal component, or duration.T h i s
+duration can range from a few minutes (e.g.,Abdelrahman et al., 2017)
+to hours (e.g.,González Chapela, 2015). Further, the pattern of recovery
+opportunities may vary for individuals (Sonnentag & Fritz, 2015). As
+such, employees may engage in work breaks with varying frequency.
+By combining the elements of duration and frequency, employees are
+likely to engage in unique patterns of work breaks. For example, some
+may take frequent short breaks, whereas others take one large break
+during their workday. While work breaks represent a recovery oppor-
+tunity, this opportunity might take different forms in terms ofactivities
+and/or experiences that help employees restore their resources
+(Demerouti et al., 2001; Hobfoll, 1989; Kaplan, 1995). For instance,
+employees might detach from work (e.g.,Bosch et al., 2018), engage in
+physical exercise (e.g., Barros et al., 2019), check their emails ( Fritz
+et al., 2011), or browse social media (e.g., Kühnel et al., 2017; Syrek
+et al., 2018). In the following sections, we use these ﬁve features of
+work breaks to guide our overarching framework and apply it to the
+existing evidence on work breaks among knowledge workers.
+Integrative Framework of Work Breaks
+As noted, research on work breaks and employee well-being and
+performance spans several areas, theoretical perspectives, and
+research methods, including both observational and intervention
+This document is copyrighted by the American Psychological Association or one of its allied publishers.
+This article is intended solely for the personal use of the individual user and is not to be disseminated broadly.
+Figure 1
+The Review Process Based on PRISMA Flow Diagram
+Note. PRISMA = Preferred Reporting Items for Systematic Reviews and Meta-Analyses.
+474 LYUBYKH ET AL.
+All rights, including for text and data mining, AI training, and similar technologies, are reserved.
+
+studies. We present an integrative framework of work breaks in
+relation to employee well-being and performance that summarizes
+the current state of the literature (see Figure 2 ).
+Initiator of Work Breaks
+Several factors may in ﬂuence whether a knowledge worker takes
+a break and who initiates that process. Attitudes toward work breaks
+capture an employee-related factor, while ability to take a work
+break may constitute both an employee-related factor (e.g., per-
+ceived ability to take a break) and an employer-related factor (e.g.,
+structuring rest periods).
+Attitudes Toward Work Breaks. Knowledge workers gener-
+ally have positive attitudes toward work breaks, including percep-
+tions that work breaks can improve their performance, replenish
+energy, and provide the social beneﬁts of interacting with colleagues
+(Corvo et al., 2020 ; Hakro et al., 2019 ). In sum, employees view
+having work breaks as important to their health and performance
+(Nejati et al., 2016 ). However, these positive attitudes toward work
+breaks are not universal: In a sample of managers, Berman and West
+(2007) reported that less than half of managers think that work
+breaks can improve their own performance. Similarly, while knowl-
+edge workers rate their attitudes toward breaks as above average,
+there is a high degree of variability in these ratings ( Engelmann
+et al., 2012 ). Taking a break as a team may bear a cost, as knowledge
+workers perceive it as laborious to “get everybody back on deck ”
+(Engelmann et al., 2012 , p. 441). Further, attitudes and preferences
+about work breaks vary across cultures ( Corvo et al., 2020 ). For
+example, employees in the Southern Mediterranean countries view
+leaving (vs. remaining in) their workplace for lunch as more
+beneﬁcial, compared to employees in other European countries.
+Overall, knowledge workers do not share a universal attitude toward
+work breaks, and managerial position and cultural differences
+capture important contingencies.
+This document is copyrighted by the American Psychological Association or one of its allied publishers.
+This article is intended solely for the personal use of the individual user and is not to be disseminated broadly.
+Table 1
+A Summary of Included Studies
+Article characteristics Number (%) Sample characteristics Number (%)
+Publication year Observational study design 50 (57%)
+< 1999 5 (6%) Cross-sectional 24 (28%)
+2000–2005 8 (10%) Experience sampling method 24 (28%)
+2006–2010 9 (11%) Longitudinal/time separated 2 (2%)
+2011–2015 20 (24%)
+> 2016 41 (49%) Intervention study design 37 (43%)
+Between subject 13 (15%)
+Theory Mixed design a 2 (2%)
+Does not discuss 53 (64%) Within subject 22 (25%)
+Conservation of resources 12 (14%)
+Effort–recovery model 12 (14%) Work break characteristics
+Ego depletion 5 (6%) Attitudes toward work breaks 5 (6%)
+Attention restoration theory 4 (5%) Ability to take a work break 19 (22%)
+Affective events theory 2 (2%) Work break duration 18 (21%)
+Job demands –resources 2 (2%) Frequency of work breaks 11 (13%)
+Other theories (mentioned < 1) 9 (11%) Social media work breaks 6 (7%)
+Exercise work breaks 21 (24%)
+Country Social work breaks 9 (10%)
+Australia 4 (5%) Nap work breaks 6 (7%)
+Brazil 2 (2%) Respite activities during work breaks 3 (3%)
+Canada 2 (2%) Work-related activities during a work break 3 (3%)
+China 1 (1%) Experiences during work breaks 19 (22%)
+Czech Republic 1 (1%) Microbreak strategies 9 (10%)
+Egypt 1 (1%)
+Finland 5 (6%)
+France 1 (1%)
+Germany 11 (13%)
+India 1 (1%)
+Japan 6 (7%)
+Malaysia 1 (1%)
+Netherlands 6 (7%)
+Pakistan 1 (1%)
+Scotland 1 (1%)
+South Korea 4 (5%)
+Sweden 1 (1%)
+Taiwan 1 (1%)
+Turkey 1 (1%)
+Uganda 1 (1%)
+United Kingdom 2 (2%)
+United States 27 (33%)
+Multiple countries 1 (1%)
+a Mixed design refers to a combination of within- and between-subject designs. Based on information from 83 articles that include 87 unique samples.
+Some articles draw on multiple theoretical frameworks.
+WORK BREAKS SYSTEMATIC REVIEW 475
+All rights, including for text and data mining, AI training, and similar technologies, are reserved.
+
+Ability to Take a Work Break. Engaging in work breaks
+requires time that could otherwise be spent working. Although
+removing work demands is critical for recovery ( Meijman &
+Mulder, 1998 ; Muraven & Baumeister, 2000 ), many knowledge
+workers report not having regular work breaks ( Min et al., 2020 ),
+not taking their scheduled work break ( Berman & West, 2007 ;
+Hassan et al., 2020 ; Nejati et al., 2016 ), or perceiving that their
+breaks are insuf ﬁcient ( Munabi et al., 2014 ; Sharma et al., 2014 ).
+The absence of breaks during working hours relates to higher levels
+of stress ( Hassan et al., 2020 ), and shortened or incomplete breaks
+are associated with higher burnout and emotional exhaustion
+(Russell, 2016 ). In contrast, adherence to work breaks can foster
+better well-being outcomes (e.g., decreased emotional exhaustion,
+cognitive irritation, and sleeping problems; Tanner et al., 2017 ;
+increased ﬂow; Bringsén et al., 2011 ).
+Research shows that organizational interventions can provide
+knowledge workers with the ability to take a break by introducing
+unstructured break periods. Provision to take a work break is
+generally positively related to both physical well-being (e.g.,
+reduced body discomfort and physical strain; Galinsky et al.,
+2000, 2007; increased physical activity; Taylor et al., 2016 ) and
+psychological well-being (e.g., improved mental and emotional
+health; Boucsein & Thum, 1997 ; lower levels of subjective tired-
+ness; Mitra et al., 2008 ; reduced stress; Engelmann et al., 2011 ).
+However, employers need to exercise caution as providing an overly
+rigid work break schedule can result in increased psychological and
+physiological arousal (i.e., electrodermal activity; Boucsein &
+Thum, 1997 ).
+The effects of knowledge workers ’ ability to take a break extend
+beyond their well-being and include improved concentration (i.e.,
+Engelmann et al., 2011 ) and even some task performance indicators
+at the department level ( Mitra et al., 2008 ). Even though taking a
+break requires time, a study conducted on surgeons found that
+engaging in a break did not extend the overall operation time (i.e.,
+preserved level of performance; Engelmann et al., 2011 ). In sum-
+mary, consistent with tenets of resource-based theories ( Meijman &
+Mulder, 1998; Muraven & Baumeister, 2000 ), the ability to take a
+break is critical for employee well-being, does not have an adverse
+impact on performance, and may even improve some performance
+indicators.
+Yet, several factors might in ﬂuence knowledge workers ’ ability
+to take a break. First, gender may play a role, as women are more
+likely than men to indicate not having enough work breaks as a
+stress-related factor (Smith et al., 2009 ). The effects of the ability to
+take a break on well-being are also contingent on the type of
+employment (i.e., part-time vs. full-time; Bringsén et al. (2011) .
+Further, organizational context plays a key role in perceived ability
+to take a work break, with higher levels of health climate relating to
+more perceived autonomy to take work breaks ( Kim et al., 2022 ).
+Finally, adherence to work breaks seems to be particularly important
+for full-time workers; in a sample of part-time workers, however, it
+was associated only with reduced emotional exhaustion, and not
+with reduced cognitive irritation or sleeping problems ( Tanner
+et al., 2017 ).
+Work Break Duration
+Work breaks vary in duration, which is closely intertwined with
+the type of break taken. Structured work breaks, such as lunch
+breaks, take on average 15 min per shift ( Min et al., 2020 ), with
+most employees taking less than 30 min for lunch ( Geiger-Brown
+et al., 2004 ; Min et al., 2020 ). Self-initiated work breaks are also
+This document is copyrighted by the American Psychological Association or one of its allied publishers.
+This article is intended solely for the personal use of the individual user and is not to be disseminated broadly.
+Figure 2
+An Integrative Framework of Work Breaks
+476 LYUBYKH ET AL.
+All rights, including for text and data mining, AI training, and similar technologies, are reserved.
+
+relatively short, similarly taking about 15 min ( Berman & West,
+2007). Studies that examine the duration of social media breaks
+report that the time per work hour spent on social media for non-
+work purposes is relatively modest (average of 4.54 min in an hour);
+however, this time adds up to a substantial amount when considered
+over the entire workday ( Kühnel et al., 2017 ; Syrek et al., 2018 ).
+Together, these ﬁndings suggest that the duration of a work break is
+connected to the speci ﬁc activity and/or experience that the break
+involves.
+The effects of work break duration are mixed. While it appears
+that taking a longer work break may improve medical-related task
+performance (e.g., Rogers et al., 2004 ), most reviewed studies did
+not ﬁnd a positive relationship between work break duration and
+knowledge workers’ task or contextual performance (e.g., medica-
+tion errors; Min et al., 2020 ; job-related accidents; Kirkcaldy et al.,
+1997, 2002; organizational citizenship behaviors; Hunter & Wu,
+2016). Further, most studies did not report a signi ﬁcant relationship
+between break duration and well-being of knowledge workers (e.g.,
+emotional exhaustion, somatic symptoms; Hunter & Wu, 2016 ;
+fatigue; Waltz 2017 ; recovery; Coffeng et al., 2015 ; depressive
+symptoms, depressive disorder, anxiety, somatization; Geiger-
+Brown et al., 2004 ; stress; Sharma et al., 2014 ). Some types of
+long breaks (i.e., split shift breaks2) also show mixed effects. On the
+one hand, a split shift schedule is positively associated with sleeping
+(important for well-being) and time spent working (important for
+performance); on the other hand, this schedule relates to higher
+levels of role overload for women ( González Chapela, 2015 ).
+Several explanations for these mixed ﬁndings can be found in the
+extant literature. First, the relationship between work break duration
+and outcomes might be explained by other variables. For example,
+longer work breaks result in better patient safety, fewer medication
+errors, and fewer falls with injuries among patients through
+improved nursing care ( Min et al., 2020 ). Another possibility is a
+curvilinear effect of work break duration. In other words, knowledge
+workers need suf ﬁcient time to recover but after a certain point,
+taking a longer work break may diminish their well-being and
+performance. Notably, however, Hunter and Wu (2016) tested
+this proposition and did not ﬁnd support for a U-shaped relationship
+between work break duration and increased postbreak resources.
+As a further explanation, a study conducted by Lei et al. (2019)
+illuminates a potential boundary condition for the relationship
+between break duration and outcomes. The authors found that while
+having a longer period for recovery opportunities may lead to
+reduced well-being and performance, enjoyment of breaks mitigates
+negative effects on well-being (i.e., fatigue). Further, the timing of
+the break matters as shorter breaks is more effective for improving
+psychological well-being in the early afternoon, while longer breaks
+have a greater impact in the late afternoon ( Boucsein & Thum,
+1997). In sum, the effect of work break duration on well-being and
+performance is contingent on other factors, and duration alone may
+provide only limited information about work breaks ’ effectiveness.
+Frequency of Work Breaks
+More frequent work breaks can improve the psychological well-
+being of knowledge workers (e.g., reduced need for recovery;
+Coffeng et al., 2015 ; increased vigor; Waltz, 2017 ; reduced psy-
+chological distress; Hurtado et al., 2015 ). Moreover, there is some
+evidence that more frequent work breaks of 10 min or more
+positively relate to physical well-being (i.e., lower levels of
+back-related musculoskeletal disorders; Trinkoff et al., 2006 ); how-
+ever, this relationship needs further empirical investigation as it was
+not replicated in other studies (e.g., Lipscomb et al., 2002 ).
+Findings for the performance criterion tend to be less conclusive.
+While some studies showed that more frequent outdoor breaks relate
+to higher productivity ( Nejati et al., 2016 ), others did not support
+this relationship ( Trinkoff et al., 2007 ). Consistent with empirical
+evidence from the effects of work break duration, the type of work
+break might serve a boundary condition for the effectiveness of
+work break frequency ( Coffeng et al., 2015 ; Hunter & Wu, 2016 ).
+While self-initiated short work breaks positively relate to well-
+being, more frequent longer breaks do not produce the same effect
+(Coffeng et al., 2015 ; Hunter & Wu, 2016 ). In conclusion, the
+pattern of recovery opportunities in terms of frequency, duration,
+and the interaction of frequency and duration has implications for
+the well-being and performance of knowledge workers.
+Activities and Experiences During Work Breaks
+Next, we review the various activities and experiences that can
+characterize knowledge workers’ breaks. Given that one of the most
+studied types of work breaks, microbreaks ( Fritz et al., 2011 ),
+incorporates both activities and experiences, we dedicate a separate
+section to this break strategy.
+Activities During Work Breaks. Work break activities are
+what employees do during their breaks. These activities may take
+many forms, from browsing social media (e.g., Syrek et al., 2018 )t o
+exercising (e.g., Galinsky et al., 2007 ), taking a nap (e.g., Chang
+et al., 2015 ), socializing with colleagues (e.g., Krajewski et al.,
+2010), or even interacting with a therapy dog ( Machová et al.,
+2019). The subsections below cover the most studied activities
+across the extant research.
+Social Media Breaks. Social media usage is arguably the most
+prevalent work break activity, with 97% of knowledge workers
+engaging with social media during their work breaks ( Syrek et al.,
+2018). Social media breaks can have both positive and negative
+effects on well-being and performance. For example, the use of
+social media positively relates to work –non-work balance ( Kühnel
+et al., 2017 ) and vigor ( Waltz, 2017). However, using social media
+during a work break also bears a cost as this activity can decrease
+creativity (Kühnel et al., 2017) and reduce work engagement (Syrek
+et al., 2018 ). Relatedly, employees who use smartphones during
+their works break have higher levels of emotional exhaustion than
+those who take conventional breaks ( Rhee & Kim, 2016 ). Further,
+the timing of social media breaks serves as an important contingency
+for its effectiveness: While non-work social media use is associated
+with lower concurrent work engagement, it relates to higher work
+engagement 1 hr later ( Syrek et al., 2018 ). Overall, while social
+media is a prevalent type of work break, its effects are inconsistent as
+it can both boost and hinder employee outcomes.
+Exercise Breaks. Engaging in physical exercise during a work
+break may lead to increased well-being among knowledge workers.
+Exercise break interventions demonstrate that this activity has
+This document is copyrighted by the American Psychological Association or one of its allied publishers.
+This article is intended solely for the personal use of the individual user and is not to be disseminated broadly.
+2 A split shift break typically refers to a schedule in which employees work
+for a certain number of hours in the morning (e.g., 5 hours), have an extended
+lunch break (e.g., 2 hours), and then work for additional hours (e.g., 3 hours)
+in the afternoon/evening.
+WORK BREAKS SYSTEMATIC REVIEW 477
+All rights, including for text and data mining, AI training, and similar technologies, are reserved.
+
+potential to improve an array of physical well-being indicators, such
+as shoulder strength (Barros et al., 2019 ; Hallbeck et al., 2017 ; Ren
+et al., 2019 ), increased physical activity ( Brown et al., 2014 ; Carr
+et al., 2016 ; Michishita, Jiang, Ariyoshi, Yoshida, Moriyama,
+Obata, et al., 2017 ; Taylor et al., 2016 ), reduced pain ( Irmak
+et al., 2012 ; Lacaze et al., 2010 ; Park et al., 2017 ), reduced dis-
+comfort (Galinsky et al., 2007 ; Henning et al., 1997 ; Lacaze et al.,
+2010), and reduced sedentary time ( Taylor et al., 2016 ). However,
+the positive effects of exercise breaks on physical well-being are
+maintained during a limited time range and may disappear within 24
+weeks after the intervention ( Barros et al., 2019 ), pointing to the
+need to regularly engage in exercise breaks to continue seeing
+beneﬁts. In addition to physical well-being, exercising during a
+work break can also improve psychological well-being of knowl-
+edge workers in terms of reduced fatigue (Abdelrahman et al., 2017 ;
+de Bloom et al., 2017 ; Lacaze et al., 2010 ), improved mental health
+(Brown et al., 2014 ), reduced stress levels ( Michishita, Jiang,
+Ariyoshi, Yoshida, Moriyama, & Yamato, 2017 ; Michishita,
+Jiang, Ariyoshi, Yoshida, Moriyama, Obata, et al., 2017 ), increased
+vigor ( Michishita, Jiang, Ariyoshi, Yoshida, Moriyama, Obata,
+et al., 2017 ), improved emotional state ( Ren et al., 2019 ), and
+increased relaxation ( Thøgersen-Ntoumani et al., 2015 ). Given
+the role of physical exercise in recovery ( van Hooff et al., 2019 ),
+it is not surprising that exercising during work breaks relates to
+increased physical and psychological well-being.
+However, in terms of performance, while knowledge workers
+perceive exercise breaks as bene ﬁcial to their task performance
+(Abdelrahman et al., 2017 ; Park et al., 2017 ), studies that use
+objective performance measures show mixed ﬁndings. Only one
+study reported a signiﬁcant effect of exercise breaks on an objective
+measure of task performance ( Henning et al., 1997 ); most studies
+showed mixed results, with some task performance measures
+improving (e.g., Hallbeck et al., 2017 ; see Study 2 in Henning
+et al., 1997 ) and others remaining unchanged after the intervention
+(e.g., Blake et al., 2019 ; Carr et al., 2016 ). Notably, none of the
+studies reported a decreased level of performance. Taken together,
+these results suggest that while engaging in physical exercise during
+work breaks may not necessarily improve objective performance, at
+the very least, it does not hurt performance and may even increase
+perceived performance among knowledge workers.
+Social Breaks. When it comes to social breaks, several factors
+play a role in whether the company of others is bene ﬁcial for
+knowledge workers ’ well-being. First, the type of companion and
+timing of outcomes matter ( von Dreden & Binnewies, 2017 ).
+Speciﬁcally, lunch with a supervisor increases vigor in the short
+term (right after lunch), but negatively relates to vigor at the end of
+the day. Conversely, companionship with colleagues has the oppo-
+site effect on end-of-day vigor: It positively relates to employees ’
+vigor at the end of the workday, while still having a negative effect
+on psychological detachment during a break. Second, when employ-
+ees do not have break autonomy, engaging in social breaks can
+increase their fatigue ( Trougakos et al., 2014 ). In other words,
+having “forced” social breaks may harm workers ’ psychological
+well-being. Further, the content of conversation matters. Having
+work-related conversations during breaks depletes knowledge
+workers’ resources (as indicated by lower psychological detach-
+ment), while having a private conversation fosters psychological
+detachment ( von Dreden & Binnewies, 2017 ). This ﬁnding also
+explains why lunch with a supervisor is associated with reduced
+psychological detachment during a work break, as employees are
+more likely to engage in work-related conversations with their
+supervisors as compared to their peers.
+Only two intervention studies incorporated social content into
+break interventions ( Krajewski et al., 2010 ; Machová et al., 2019 ).
+They suggest that social breaks that include interactions with
+colleagues are not bene ﬁcial for psychological well-being beyond
+an existing relaxation work break ( Krajewski et al., 2010 ). How-
+ever, it is worth noting that Krajewski et al. compared social breaks
+with relaxation breaks, and not a no break (i.e., control) condition.
+Moreover, as Machová et al. ’s (2019) study suggests, social inter-
+actions are not restricted to spending time with supervisors or
+colleagues. Knowledge workers who interacted with a therapy
+dog during a break had lower levels of cortisol hormone (i.e., an
+objective indicator of stress). In sum, the results show that social
+interactions during a work break can be beneﬁcial, but it is important
+that employees choose their company wisely and refrain from work-
+related conversations (interactions with a dog may meet both of
+these criteria). From an organizational perspective, employers
+should provide knowledge workers with break autonomy to mitigate
+potential negative effects of social breaks on fatigue.
+Nap Breaks. Working night shifts is generally associated with
+sleep deprivation and, as a result, poorer well-being and decreased
+performance (see Ruggiero & Redeker, 2014 ). To address the
+adverse effects of night shifts, several studies have investigated
+the role of nap breaks in improving well-being and performance.
+Findings from these studies suggest that taking a nap can improve
+task performance (e.g., Chang et al., 2015 ; Matsumoto & Harada,
+1994; Rosekind et al., 1994 ) and physical well-being ( Rosekind
+et al., 1994 ), while prohibiting workers from taking a nap break has
+a negative effect on well-being ( Matsumoto & Harada, 1994 ).
+Importantly, the nap does not have to be long in duration —even
+a 15-minute nap can help reduce psychological tension and prevent
+high levels of arousal (Oriyama et al., 2014 ). Additionally, there is a
+temporal component to the relationship between nap breaks and
+well-being: Taking a nap relates to higher sleepiness among knowl-
+edge workers in the hours following the nap, but reduced sleepiness
+by the end of a night shift ( Barthe et al., 2016 ). This ﬁnding implies
+that a nap break might have a negative short-term effect but is
+beneﬁcial in the longer run.
+Respite Activities. Some scholars consider a certain set of
+activities—engaging in leisure, non-work activities, and socializing
+with others —as respite activities (e.g., Chong et al., 2020 ;
+Trougakos & Hideg, 2009 ). Respite activities are intended to be
+low effort, enjoyable, and relaxing. Engaging in these activities
+relates to higher levels of job well-being (increased motivation) and
+psychological well-being (decreased exhaustion) via decreased
+negative affect and increased positive affect ( Chong et al., 2020 ).
+At the same time, individual factors serve as a boundary condition
+for the effect of respite activities. Speci ﬁcally, knowledge workers
+who have higher levels of trait mindfulness bene ﬁt more from
+respite activities compared to those with lower trait mindfulness.
+Autonomy in terms of timing is also important for the effectiveness
+of respite activities as being able to choose the time of a work break
+boosts postbreak resources ( Hunter & Wu, 2016 ). Further, respite
+activities are intertwined with recovery experiences as they foster
+higher levels of psychological detachment ( Chong et al., 2020 ;
+Sianoja et al., 2018 ). Overall, respite activities can foster well-
+being via increased postbreak resources in the form of affect —a
+This document is copyrighted by the American Psychological Association or one of its allied publishers.
+This article is intended solely for the personal use of the individual user and is not to be disseminated broadly.
+478 LYUBYKH ET AL.
+All rights, including for text and data mining, AI training, and similar technologies, are reserved.
+
+ﬁnding that is consistent with affective events theory ( Weiss &
+Cropanzano, 1996 ).
+Working While on a Break. Some knowledge workers engage
+in work activities even when they are scheduled to take a break. To
+date, research has only investigated the effects of these work-related
+breaks on knowledge workers ’ physical and psychological well-
+being, and not on performance. While some of these studies ﬁnd no
+signiﬁcant relationship between work-related strategies and well-
+being (Berman & West, 2007 ; Zacher et al., 2014 ), others report a
+positive relationship between the two (i.e., improved self-reported
+health and reduced emotional exhaustion, Schulz et al., 2017 ).
+These mixed ﬁndings suggest the presence of moderators. One
+such moderator is break autonomy, with one study showing that
+work-related activities during a scheduled break increase fatigue
+among those knowledge workers who have low levels of break
+autonomy ( Trougakos et al., 2014 ).
+Taken together, knowledge workers engage in various activities
+during their work breaks. Some of these activities (e.g., exercising)
+are generally bene ﬁcial for well-being, suggesting a resource-
+replenishing effect, while other activities (e.g., social media or
+social breaks) have mixed effects on well-being, suggesting that
+they can both replenish and deplete knowledge workers ’ re-
+sources, dependent on other factors. Our review identi ﬁed several
+contingencies of the effectiveness of break activities, including
+timing of the break, break autonomy, companionship, and trait
+mindfulness.
+Experiences During Work Breaks. Although Sonnentag and
+Fritz (2007) originally conceptualized recovery experiences as
+recovery during non-work time, their ideas and scale have been
+inﬂuential and widely applied to study recovery experiences during
+work breaks as well. Recovery experiences capture psychological
+states, including detachment (not thinking about work), relaxation
+(experience of low activation), mastery (experience of growth and
+learning), and control (autonomy in deciding what to do). Newman
+et al. (2014) supplemented this taxonomy by including meaning
+(psychological experience of gaining something valuable) and
+afﬁliation (feeling of interpersonal connection). Experiences during
+work breaks relate to the well-being of knowledge workers. Relax-
+ing, relating to others, and having control over a lunch break are
+related to better recovery, which in turn is associated with decreased
+exhaustion and improved work engagement (e.g., Bosch et al.,
+2018; Rhee & Kim, 2016). Intervention studies have predominantly
+focused on relaxation as a recovery experience, demonstrating that
+relaxation during work breaks is generally effective in improving
+multiple indicators of psychological well-being (reduced emo-
+tional exhaustion; Cordoza et al., 2018 ; reduced fatigue; de
+Bloom et al., 2017 ; Sianoja et al., 2018 ; reduced emotional strain;
+Krajewski et al., 2010 ; Sianoja et al., 2018 ; lowered stress; Largo-
+Wight et al., 2017 ).
+Interestingly, when controlling for relaxation during work
+breaks, the effect of work break frequency on well-being be-
+comes nonsigni ﬁcant ( Coffeng et al., 2015 ), suggesting that
+recovery experiences during wor k breaks are critical in explain-
+ing the positive effects of work br eaks. Further, recovery experi-
+ences during a work break weaken the effect of work enjoyment
+on increased vigor and decreased emotional exhaustion
+(Demerouti et al., 2012 ). In other words, enjoying the work itself
+is important for well-being when knowledge workers cannot
+recover during their breaks; however, enjoyment does not relate
+to well-being when recovery experiences are high. In sum, these
+ﬁndings demonstrate the importance of recovery experiences
+during a work break in fostering well-being.
+While results largely support the positive associations between
+work break experiences and outcomes, one study suggested that
+on-job recovery expe riences do not explain additional variance
+over and above off-job recovery on employee task performance
+and well-being outcomes (concentration, emotional exhaustion,
+depressive feelings, sleep problems, and physical health pro-
+blems; de Jonge, 2020 ). Put differently, e xperiencing recovery
+either after or during work might be suf ﬁcient for fostering
+well-being.
+Consistent with the tenets of attention restoration theory ( Kaplan,
+1995), research suggests that the location where employees take
+their break matters for their recovery. The use of greenspace
+positively relates to feelings of restoration ( Colley et al., 2017 ),
+and studies comparing different modes of relaxation breaks show
+that those taken outdoors generally demonstrate positive effects,
+while indoor breaks do not (e.g., Cordoza et al., 2018 ; Largo-Wight
+et al., 2017 ). However, there are demographic differences in taking
+work breaks outdoors, with women and older workers being less
+likely than men and younger workers to use outdoor greenspace
+(Colley et al., 2017 ). There is also a temporal aspect of recovery
+experiences as different recovery experiences might have different
+short- and long-term effects on well-being and performance. For
+example, Brennan and DeBate (2006) found that reductions in stress
+continued for 24 hr; however, after 24 hr, participants experienced
+heightened stress levels. Relaxation work breaks appear to be most
+effective in reducing postlunch and afternoon emotional strain
+compared to those taken during other times ( Krajewski et al.,
+2010). These ﬁndings again point to the importance of considering
+the timing of work breaks.
+Although some studies use an amalgamated approach to recovery
+experiences, certain types of recovery experiences are more impor-
+tant for knowledge workers’ well-being than others (Virtanen et al.,
+2021). For instance, psychological detachment and meaning during
+a work break increase positive affect and decrease negative affect in
+the afternoon, which in turn relates to better psychological well-
+being in the evening. In contrast, relaxation, autonomy, and mastery
+do not relate to employee affective states. Unfortunately, while
+psychological detachment is a key factor for fostering well-being, it
+is also one of the least prevalent experiences during a work break
+(Virtanen et al., 2021 ).
+In summary, research suggests that recovery experiences during
+work breaks are generally bene ﬁcial for knowledge workers, that
+psychological detachment and relaxation have higher potency than
+other recovery experiences, and that the context and timing of
+breaks are critical factors for facilitating recovery. It also illus-
+trates that recovery experiences are intertwined with work break
+activities (e.g., Bosch et al., 2018 ; Chong et al., 2020 ; von Dreden
+& Binnewies, 2017 ).
+Microbreak Strategies. Microbreaks incorporate all elements
+of work breaks—they are short in duration, can be taken frequently,
+and encompass both recovery activities and experiences (e.g., Bosch
+& Sonnentag, 2019 ). Notably, while scholars usually consider
+microbreaks as self-initiated breaks, intervention studies show
+that employers can provide opportunities for taking microbreaks.
+Knowledge workers report engaging in various activities and/or
+having various experiences during their microbreaks. Around half of
+This document is copyrighted by the American Psychological Association or one of its allied publishers.
+This article is intended solely for the personal use of the individual user and is not to be disseminated broadly.
+WORK BREAKS SYSTEMATIC REVIEW 479
+All rights, including for text and data mining, AI training, and similar technologies, are reserved.
+
+employees report having a snack, going to the washroom, connect-
+ing with a family member or a friend, or drinking coffee/water
+during microbreaks (e.g., de Bloom et al., 2015 ; Kühnel et al.,
+2017). Work-related activities (e.g., making to-do lists) are also
+common microbreak strategies among knowledge workers ( de
+Bloom et al., 2015 ). Less common microbreak strategies include
+smoking, sur ﬁng the internet, engaging in physical exercise, nap-
+ping, going outside, or engaging in relaxation.
+Engaging in microbreaks serves as an important strategy for
+restoring energy levels ( Kim et al., 2022 ) and improving psycho-
+logical and physical well-being ( McLean et al., 2001 ). On days
+when employees are more fatigued in the morning, they engage in
+more microbreaks, which in turn increase job and psychological
+well-being. In addition to increased well-being, microbreaks have an
+indirect effect on objective measures of task performance via
+increased positive affect ( Kim et al., 2018 ). However, this relation-
+ship is contingent on levels of work engagement: Knowledge
+workers with low levels of work engagement might bene ﬁt more
+from taking microbreaks ( Kim et al., 2018 ).
+Similarly, studies demonstrate that there are several contingencies
+of microbreak effectiveness. First, there is a temporal aspect; for
+example, microbreak strategies can reduce fatigue and increase
+vitality in the short term (e.g., within the next hour; Zacher
+et al., 2014 ), but do not have a direct association with overall health
+or exhaustion ( Schulz et al., 2017 ). The timing of microbreaks also
+matters as afternoon (but not morning) microbreaks foster job well-
+being among knowledge workers (i.e., work engagement; Kühnel
+et al., 2017 ). Second, when employees have autonomy over their
+break schedule, they engage in more frequent microbreaks, which
+relates to more positive well-being outcomes (e.g., increased job
+engagement, reduced fatigue; Kim et al., 2022 ).
+Yet, not all microbreak strategies are equally bene ﬁcial, and the
+type of microbreak strategy may serve as a third boundary condition
+for their effectiveness. For instance, relaxation, social, cognitive,
+and exercise microbreaks positively relate to well-being (e.g., de
+Bloom et al., 2015 ; Kim et al., 2017 ; Kim et al., 2018 ; Schulz et al.,
+2017) as well as task and contextual performance ( de Bloom et al.,
+2015). However, nutrition-intake breaks are not associated with
+well-being (e.g., Kim et al., 2018 ). Further, while intake of caffein-
+ated beverages weakens the relationship between work demands and
+negative affect, cognitive microbreak strategies have the opposite
+effect ( Kim et al., 2017 ). In addition, the effectiveness of micro-
+breaks on well-being might differ depending on knowledge work-
+ers’ level of compulsiveness such that employees with high (vs. low)
+levels of compulsiveness might bene ﬁt more from taking more
+frequent microbreaks ( Schulz et al., 2017 ).
+Taken together, ﬁndings on microbreaks suggest that they are
+generally effective in fostering well-being and performance
+outcomes of knowledge workers. However, there are certain
+contingencies —namely, type of microbreak, timing, autonomy,
+and employee compulsiveness —that might alter the effective-
+ness of microbreaks.
+Future Research Agenda
+Many different conceptualizations of work breaks impose chal-
+lenges for researchers and practitioners alike. Recognizing the
+scattered literature on the topic of work breaks, we conducted a
+systematic review of the extant empirical studies to illuminate what
+is known about the relationship between work breaks and two key
+outcomes (well-being and performance) among knowledge work-
+ers. Building on existing trends in the work break research, we
+identify several areas for future study.
+Recognizing the Complex Nature of Work Breaks
+Our review identi ﬁes a work break as a complex phenomenon
+with multiple features, such as break initiator, duration, frequency,
+and associated activities and experiences. We see an opportunity to
+further examine how these features of work breaks interact in
+relation to well-being and performance. While both the effort –
+recovery model ( Meijman & Mulder, 1998 ) and ego depletion
+theory ( Muraven & Baumeister, 2000 ) suggest that employees
+need to stop working to restore their resources, there is an opportu-
+nity to test the temporal aspects of these theories. For example, how
+do duration and frequency of work breaks interact to ensure suf ﬁ-
+cient recovery? Does a more effective break strategy represent
+taking more frequent but shorter breaks or is it suf ﬁcient to take
+one large break for proper recovery? Further, as our review showed,
+the timing of breaks may alter their effectiveness. Thus, researchers
+could investigate whether certain combinations of duration and
+frequency interact with when the employee takes a break. Examin-
+ing these questions would not only advance theory with respect to
+temporal aspects (e.g., Roe, 2014), but would also provide organi-
+zations and employees with concrete strategies for scheduling work
+breaks.
+Moreover, several theories posit the importance of activities
+and experiences and of the initiator of work breaks (i.e., conser-
+vation of resources theory; Hobfoll, 1989 ; job demands –resources
+model; Demerouti et al., 2001 ; Kaplan, 1995 ), highlighting the
+need to account for these features in addition to frequency and
+duration. For example, walking in a park connotes an activity with
+longer duration and lower frequency than, say, having a short
+conversation with a colleague. The initiator may also play an
+important role in the type of work break activities and experiences.
+Indeed, organizations cannot demand employees to “engage” in
+the psychological detachment that characterizes a positive break
+experience; however, they can provide opportunities and context
+to facilitate recovery experiences. Further, certain types of activi-
+ties, such as a social interaction with a colleague, are better left
+unregulated by the organization as forced social interactions are
+unlikely to foster recovery. In sum, examining different con ﬁg-
+urations of work breaks would help identify more or less effective
+work breaks for well-being and performance within contextual and
+temporal parameters.
+One possible way of testing the relative impact of each break
+element would be to conduct experimental studies. In this way,
+researchers can test the differential effects of break elements on
+well-being and performance outcomes by manipulating one aspect
+of work breaks at a time while controlling for others. However, we
+recognize that random assignment associated with experimental
+designs is not always realistic in a ﬁeld setting. As such, a well-
+implemented quasi-experimental design could answer similar ques-
+tions. Another promising type of experimental design in the context
+of work breaks is an adapted intervention design (see Randall et al.,
+2005). This design entails gradual adaptation of the experimental
+intervention based on continuous evaluation of the intervention
+process (e.g., using frequent measurements, participants’ feedback),
+This document is copyrighted by the American Psychological Association or one of its allied publishers.
+This article is intended solely for the personal use of the individual user and is not to be disseminated broadly.
+480 LYUBYKH ET AL.
+All rights, including for text and data mining, AI training, and similar technologies, are reserved.
+
+allowing researchers to use measured exposure patterns to evaluate
+design features.
+Researchers could also examine the impact of breaks on well-
+being and performance outcomes using a break-oriented approach.
+Speciﬁcally, they could construct different break pro ﬁles based on
+breaks’ relative standing in terms of their initiator, frequency,
+duration, activities, and experiences, and then contrast the effects
+of those pro ﬁles on employees ’ well-being and performance. Ana-
+lytical techniques such as latent pro ﬁle analysis (Spurk et al., 2020 )
+or k-means cluster analysis ( Steinley, 2006 ) could be used to
+calculate work break pro ﬁles. This type of analysis would also
+contribute to a better understanding of how different features of
+work breaks interact.
+Accounting for the Changing Context of Work
+Recent worldwide developments, such as COVID-19 ( Rudolph
+et al., 2021 ) and increased use of remote technology, have initiated
+signiﬁcant changes in how people work. These changes are partic-
+ularly relevant for knowledge workers (e.g., Garrote Sanchez et al.,
+2021) and are critical for the ﬁeld of occupational health psychology
+(see Clarke, 2022 ). Drawing on existing theoretical frameworks,
+researchers can examine how attitudes toward work breaks and
+ability to take breaks relate to work break experiences and/or
+activities under different work conditions. For example, from the
+job demands and resources perspective, the demands on employees
+and resources available to employees might differ. As many people
+gain increasing ﬂexibility in choosing where they work, the types of
+break activities and/or experiences that are available to them will
+also differ. For instance, while a nutrition break could be more
+accessible when working at a coffee shop or from home, a social
+break is more accessible when working from the of ﬁce.
+Another development that deserves special attention from work
+break researchers is the increased prevalence in working from home
+(e.g., Zhang et al., 2021 ). By drawing from the theories of work–life
+interface (e.g., crossover theories; Westman, 2001 ) or work –life
+integration (Williams et al., 2016 ), researchers can pose interesting
+new questions. For example, how does the interaction of family-
+related demands and work breaks in ﬂuence well-being and perfor-
+mance? Is attending to family needs an effective use of the detach-
+ment opportunity to replenish diminished resources? Working from
+home blurs the lines between work and non-work domains. From a
+crossover perspective ( Westman, 2001 ), these blurred lines imply
+that people working from home who accumulate strain in the work
+domain can experience recovery in the home domain (or vice versa).
+Moreover, work breaks can be interrupted by family demands. In
+this case, non-work-related factors, such as the ability to take a
+break, companionship, or stressors at home, can also serve as
+boundary conditions in the relationship between work breaks and
+post-recovery resources.
+In line with working from home, alternative employment types
+(e.g., gig work, entrepreneurship, and multiple job holding) have
+become far more common. These forms of employment warrant
+increased job control (e.g., ﬂexibility in determining the work
+schedule) and may in ﬂuence attitudes toward work breaks. For
+example, a person who engages in freelancing might view a work
+break as a threat to their income. When the increased job control due
+to alternative employment types is coupled with negative attitudes
+toward work breaks, it is likely to negatively in ﬂuence the use of
+work breaks as well as postbreak resources. We invite future
+researchers to integrate alternative employment types as a boundary
+condition in the existing theories of work breaks.
+Examining Long- and Short-Term Well-Being and
+Performance Outcomes
+Like other areas that focus on intrapersonal issues (e.g., loneli-
+ness; Gabriel et al., 2021 ; healthy eating; Cho & Kim, 2022 ),
+research on work breaks is highly informative in identifying
+short-term well-being and performance outcomes, but not necessar-
+ily longer term ones. We, therefore, propose that future research
+would beneﬁt from expanding the temporal timeframe by examining
+the long-term outcomes of work breaks. For example, does taking
+regular breaks for an extended period of time result in habit
+formation that subsequently improves health? Do work breaks
+lose or enhance ef ﬁcacy when taken regularly for years? Do the
+ﬁndings regarding well-being and performance outcomes show
+differences in the long term (vs. short term)? Addressing these
+questions would enhance our understanding of the effects of work
+breaks from the temporal aspect of theory testing and would also
+answer calls to incorporate longitudinal methodologies in occupa-
+tional health psychology research (e.g., Liu et al., 2016 ).
+Conceptualizing Work Break Climate
+As work breaks appear to have mixed effects on well-being and
+performance, it is critical to understand what distinguishes their
+bright and dark sides. We identify work break climate —employees’
+shared perceptions about taking work breaks —as a potential con-
+textual factor that can help explain this distinction at the organiza-
+tional level. Work break climate can serve as a boundary condition
+for multiple relationships. First, a general stigma around taking a
+break can shape attitudes toward work breaks (e.g., taking a break is
+associated with feelings of guilt). Second, work break climate can
+have implications for the ability to take a break. Employees operat-
+ing in a negative work break climate may refuse to take a break even
+when they have an opportunity to do so. Third, work break climate
+can serve as a boundary condition for the relationship between work
+breaks and postbreak resources. For example, employees working in
+a negative work break climate may feel guilty for taking a break and
+subsequently experience reduced well-being as a result of engaging
+in a stigmatized activity. Similarly, they may experience negative
+performance outcomes, especially if the performance ratings depend
+on the subjective evaluations of others. Investing efforts in under-
+standing work break climate could help clarify when work breaks
+are bene ﬁcial for well-being and performance, as well as inform
+organizations with regard to the steps they need to take to foster
+climates that predispose employees to take work breaks.
+Understanding the Effects of Work Breaks
+at Multiple Levels
+Extant research primarily focuses on the effects of work breaks
+for employees. While this information has signi ﬁcant implications
+for individual employees with regards to their well-being and
+performance, organizations are often most interested in the
+organizational-level outcomes. They want to know, for instance,
+if work breaks decrease sickness absence, improve employee
+This document is copyrighted by the American Psychological Association or one of its allied publishers.
+This article is intended solely for the personal use of the individual user and is not to be disseminated broadly.
+WORK BREAKS SYSTEMATIC REVIEW 481
+All rights, including for text and data mining, AI training, and similar technologies, are reserved.
+
+retention, and increase organizational performance. Providing rig-
+orous empirical evidence for why work breaks are important to
+organizations can be fruitful in at least two ways. First, showing
+organizational-level improvements points to valuable practical im-
+plications of work breaks for organizations; this, in turn, can help
+scholars and practitioners convince organizations to support work
+breaks. Second, organizational-level results can inform work break
+interventions so that they produce the maximum bene ﬁt for both
+organizations and employees.
+Another important consideration of investigating multiple levels
+of analysis is that effect sizes found at one level may not translate to
+another (e.g., Chen et al., 2005 ). As an example, taking short social
+media breaks can enhance job well-being (e.g., work engagement).
+However, taking a short social media break as a team could
+potentially reduce the team ’s job well-being. In this way, future
+research would bene ﬁt from examining team- and organizational-
+level outcomes of work breaks to understand their implications for
+different stakeholders.
+Methodological Advancements in Studying Breaks
+Due to work breaks ’ intrapersonal nature, experience sampling is
+a common method used to study them. While experience sampling
+can be used to observe within-person change, researchers often
+encounter methodological challenges such as participant fatigue,
+limitations that come with shortened measurements, and attrition
+(e.g., Gabriel et al., 2019 ). These problems can be addressed by
+incorporating wearable devices and wellness trackers (e.g., see ten
+Brummelhuis et al., 2021 ) into work breaks studies. Such devices
+can record if, when, and for how long employees engage in break
+activities during their workday. They also can detect changes in
+work break activities and capture the timing of a speci ﬁc activity.
+Additionally, wearable devices can track changes in physiological
+outcomes like respiration rate, sweating, or heartbeat because of
+activity change (e.g., Jeong et al., 2019 ). Further, using wearable
+technology can allow researchers to follow participants throughout
+the entire day. In short, expanding data collection sources by
+incorporating these kinds of technological advancements could
+be highly bene ﬁcial to future research on work breaks.
+Finally, examining work breaks as a between-level phenome-
+non can amplify our knowledge about the effectiveness of work
+breaks. For example, in organizations where employees take their
+lunch breaks as a group, they can share the same duration and
+activities. In such situations, un derstanding how these higher level
+work breaks relate to group as well as individual well-being and
+performance could generate interesting insights. Moreover, exam-
+ining work breaks at the occupational level could inform policy
+and practice by illuminating the optim al work break characteristics
+for workers in a particular industry. In some other situations (e.g.,
+where one or a few employees initiate work breaks and others
+follow), the social network theory and network analysis approach
+could also offer new opportunities (see Knoke & Yang, 2019 ). For
+instance, researchers can study the relationships between the
+initiator and employees who are on a break (i.e., followers),
+examining how these relationships determine break outcomes.
+Similarly, using a network approach can allow future research to
+investigate how network structures relate to performance and well-
+being in the context of work breaks.
+Review Limitations
+Our proposed integrative framework and suggestions should be
+interpreted in light of several limitations. Qualitative reviews require
+an in-depth understanding of articles; as such, we excluded studies
+that were published in languages other than English. While this
+approach is consistent with both quantitative and qualitative review
+studies (e.g., Park & Martinez, 2022; Roczniewska et al., 2022 ), we
+acknowledge that it might lead to omitted samples. Second, as
+evident from our review, there is a high level of heterogeneity
+among studies in terms of their different operationalizations of work
+breaks. We believe that understanding the existence of such het-
+erogeneity is an important contribution in itself; however, this
+precludes researchers from synthesizing quantitively available
+empirical evidence (e.g., Steel et al., 2021 ). As a certain degree
+of subjectivity is inherent in qualitative reviews ( Siddaway et al.,
+2019), results from the review should be interpreted as directional.
+Third, to reduce heterogeneity among studies, we focused on
+knowledge workers. Thus, our results may not be generalizable
+to other kinds of professions. For example, ﬁndings from this review
+show that engaging in exercise during a work break is generally
+effective for increasing well-being among knowledge workers.
+However, for professions characterized by high levels of physical
+demand (e.g., construction workers), physical exercise may not
+increase well-being to the same extent; indeed, it may even diminish
+well-being. Similarly, it is important to acknowledge that the studies
+covered in this review took place in the physical boundaries of
+organizations. Consequently, the results might not be generalizable
+to alternative types of employment.
+Conclusion
+This article presents a systematic review of work breaks in
+relation to well-being and performance among knowledge workers,
+illuminating the current state of the work break research. By
+reviewing various operationalizations of work breaks, we advance
+a model for conceptualizing the same. Further, drawing on the extant
+research, we offer an integrative framework of the effects of work
+breaks on well-being and performance. Our hope is that the pro-
+posed model and framework will inform future investigations of
+work breaks. In addition, organizations can use this review to inform
+their policies regarding breaks, while practitioners interested in
+work breaks can use it as a starting point to understand how
+work breaks relate to well-being and performance outcomes.
+References
+*References marked with an asterisk indicate studies included in the meta-
+analysis.
+*Abdelrahman, L., Lowndes, B. R., Bingener, J., Park, A. E., & Hallbeck,
+S. M. (2017). Intraoperative microbreaks exercises impact surgical trai-
+nees’ musculoskeletal discomfort and workload. Journal of the American
+College of Surgeons , 225(4), S120 –S121. https://doi.org/10.1016/j.jam
+collsurg.2017.07.266
+Alvesson, M. (1993). Organizations as rhetoric: Knowledge-intensive ﬁrms
+and the struggle with ambiguity. Journal of Management Studies , 30(6),
+997–1015. https://doi.org/10.1111/j.1467-6486.1993.tb00476.x
+Alvesson, M. (2001). Knowledge work: Ambiguity, image, and identity.
+Human Relations , 54(7), 863 –886. https://doi.org/10.1177/0018726701
+547004
+This document is copyrighted by the American Psychological Association or one of its allied publishers.
+This article is intended solely for the personal use of the individual user and is not to be disseminated broadly.
+482 LYUBYKH ET AL.
+All rights, including for text and data mining, AI training, and similar technologies, are reserved.
+
+*Arakawa, C., Kanoya, Y., & Sato, C. (2011). Factors contributing to
+medical errors and incidents among hospital nurses —Nurses’ health,
+quality of life, and workplace predict medical errors and incidents.
+Industrial Health , 49(3), 381 –388. https://doi.org/10.2486/indhealth.
+MS968
+Bakker, A. B., & Demerouti, E. (2007). The job demands –resources model:
+State of the art. Journal of Managerial Psychology , 22(3), 309 –328.
+https://doi.org/10.1108/02683940710733115
+Bakker, A. B., & Demerouti, E. (2018). Multiple levels in job demands –
+resources theory: Implications for employee well-being and perfor-
+mance. In E. Diener, S. Oishi, & L. Tay (Eds.), Handbook of well-being
+(pp. 1 –13). DEF Publishers.
+*Barros, F. C., Cabral, A. M., Moreira, R., & Sato, T. O. (2019). Does
+adherence to workplace-based exercises alter physical capacity, pain
+intensity and productivity? European Journal of Physiotherapy , 21(2),
+83–90. https://doi.org/10.1080/21679169.2018.1485736
+*Barthe, B., Tirilly, G., Gentil, C., & Toupin, C. (2016). Job demands and
+resting and napping opportunities for nurses during night shifts: Impact on
+sleepiness and self-evaluated quality of healthcare. Industrial Health ,
+54(2), 157 –162. https://doi.org/10.2486/indhealth.2015-0002
+Bennett, A. A., Bakker, A. B., & Field, J. G. (2018). Recovery from work-
+related effort: A meta-analysis. Journal of Organizational Behavior ,
+39(3), 262 –275. https://doi.org/10.1002/job.2217
+*Berman, E. M., & West, J. P. (2007). The effective manager ::: takes a
+break. Review of Public Personnel Administration , 27(4), 380 –400.
+https://doi.org/10.1177/0734371X07307076
+*Blake, H., Lai, B., Coman, E., Houdmont, J., & Grifﬁths, A. (2019). Move-
+it: A cluster-randomised digital worksite exercise intervention in China:
+Outcome and process evaluation. International Journal of Environmental
+Research and Public Health , 16(18), 3451. https://doi.org/10.3390/ije
+rph16183451
+Bommer, W. H., Johnson, J. L., Rich, G. A., Podsakoff, P. M., & Mackenzie,
+S. B. (1995). On the interchangeability of objective and subjective
+measures of employee performance: A meta-analysis. Personnel Psychol-
+ogy, 48(3), 587–605. https://doi.org/10.1111/j.1744-6570.1995.tb01772.x
+Borman, W. C., & Motowidlo, S. M. (1993). Expanding the criterion domain
+to include elements of contextual performance. In N. Schmitt & W. C.
+Borman (Eds.), Personnel selection in organizations (pp. 71 –98).
+Jossey-Bass.
+*Bosch, C., & Sonnentag, S. (2019). Should I take a break? A daily
+reconstruction study on predicting microbreaks at work. International
+Journal of Stress Management , 26(4), 378 –388. https://doi.org/10.1037/
+str0000117
+*Bosch, C., Sonnentag, S., & Pinck, A. S. (2018). What makes for a good
+break? A diary study on recovery experiences during lunch break. Journal
+of Occupational and Organizational Psychology , 91(1), 134–157. https://
+doi.org/10.1111/joop.12195
+*Boucsein, W., & Thum, M. (1997). Design of work/rest schedules for
+computer work based on psychophysiological recovery measures. Inter-
+national Journal of Industrial Ergonomics , 20(1), 51–57. https://doi.org/
+10.1016/S0169-8141(96)00031-5
+*Brennan, M. K., & DeBate, R. D. (2006). The effect of chair massage on
+stress perception of hospital bedside nurses. Journal of Bodywork and
+Movement Therapies , 10(4), 335 –342. https://doi.org/10.1016/j.jbmt
+.2005.11.003
+*Bringsén, A., Ejlertsson, G., & Andersson, I. H. (2011). Flow situations
+during everyday practice in a medical hospital ward. Results from a study
+based on experience sampling method. BMC Nursing , 10(1), Article 3.
+https://doi.org/10.1186/1472-6955-10-3
+*Brown, D. K., Barton, J. L., Pretty, J., & Gladwell, V. F. (2014). Walks4-
+Work: Assessing the role of the natural environment in a workplace
+physical activity intervention. Scandinavian Journal of Work, Environ-
+ment & Health , 40(4), 390 –399. https://doi.org/10.5271/sjweh.3421
+*Carr, L. J., Leonhard, C., Tucker, S., Fethke, N., Benzo, R., & Gerr, F.
+(2016). Total work health intervention increases activity of sedentary
+workers. American Journal of Preventive Medicine , 50(1), 9–17. https://
+doi.org/10.1016/j.amepre.2015.06.022
+*Chang, Y. S., Wu, Y. H., Lu, M. R., Hsu, C. Y., Liu, C. K., & Hsu, C.
+(2015). Did a brief nap break have positive bene ﬁts on information
+processing among nurses working on the ﬁrst 8-h night shift? Applied
+Ergonomics, 48, 104 –108. https://doi.org/10.1016/j.apergo.2014.11.005
+Chen, G., Bliese, P. D., & Mathieu, J. E. (2005). Conceptual framework and
+statistical procedures for delineating and testing multilevel theories of
+homology. Organizational Research Methods , 8(4), 375 –409. https://
+doi.org/10.1177/1094428105280056
+Cho, S., & Kim, S. (2022). Does a healthy lifestyle matter? A daily diary
+study of unhealthy eating at home and behavioral outcomes at work.
+Journal of Applied Psychology , 107(1), 23 –39. https://doi.org/10.1037/
+apl0000890
+*Chong, S., Kim, Y. J., Lee, H. W., Johnson, R. E., & Lin, S.-H. (2020).
+Mind your own break! The interactive effect of workday respite activities
+and mindfulness on employee outcomes via affective linkages. Organi-
+zational Behavior and Human Decision Processes , 159,6 4 –77. https://
+doi.org/10.1016/j.obhdp.2019.11.001
+Clarke, S. (2022). Professor Sharon Clarke (Editor, Journal of Occupational
+Health Psychology). Journal of Occupational Health Psychology , 27(1),
+1–2. https://doi.org/10.1037/ocp0000319
+*Coffeng, J. K., van Sluijs, E. M., Hendriksen, I. J. M., van Mechelen, W., &
+Boot, C. R. L. (2015). Physical activity and relaxation during and after
+work are independently associated with the need for recovery. Journal of
+Physical Activity & Health , 12(1), 109–115. https://doi.org/10.1123/jpah
+.2012-0452
+*Colley, K., Brown, C., & Montarzino, A. (2017). Understanding knowledge
+workers’ interactions with workplace greenspace: Open space use and
+restoration experiences at urban-fringe business sites. Environment and
+Behavior, 49(3), 314 –338. https://doi.org/10.1177/0013916516629194
+*Cordoza, M., Ulrich, R. S., Manulik, B. J., Gardiner, S. K., Fitzpatrick,
+P. S., Hazen, T. M., Mirka, A., & Perkins, R. S. (2018). Impact of nurses
+taking daily work breaks in a hospital garden on burnout. American
+Journal of Critical Care , 27(6), 508 –512. https://doi.org/10.4037/
+ajcc2018131
+Cortina, J. M., & Luchman, J. N. (2013). Personnel selection and employee
+performance. In N. W. Schmitt, S. Highhouse, & I. B. Weiner (Eds.),
+Handbook of psychology: Vol. 12. Industrial and organizational psychol-
+ogy (2nd ed., pp. 143 –183). Wiley. https://doi.org/10.1002/97811181
+33880.hop212007
+*Corvo, P., Fontefrancesco, M. F., & Matacena, R. (2020). Eating at work:
+The role of the lunch-break and canteens for wellbeing at work in Europe.
+Social Indicators Research , 150(3), 1043 –1076. https://doi.org/10.1007/
+s11205-020-02353-4
+Dalal, R. S., Alaybek, B., & Lievens, F. (2020). Within-person job perfor-
+mance variability over short timeframes: Theory, empirical research and
+practice. Annual Review of Organizational Psychology and Organizational
+Behavior , 7(1), 421 –449. https://doi.org /10.1146/annurev-orgpsych-
+012119-045350
+*de Bloom, J., Kinnunen, U., & Korpela, K. (2015). Recovery processes
+during and after work. Journal of Occupational and Environmental Medi-
+cine, 57(7), 732–742. https://doi.org/10.1097/JOM.0000000000000475
+*de Bloom, J., Sianoja, M., Korpela, K., Tuomisto, M., Lilja, A., Geurts, S.,
+& Kinnunen, U. (2017). Effects of park walks and relaxation exercises
+during lunch breaks on recovery from job stress: Two randomized
+controlled trials. Journal of Environmental Psychology , 51,1 4 –30.
+https://doi.org/10.1016/j.jenvp.2017.03.006
+*de Jonge, J. (2020). What makes a good work break? Off-job and on-job
+recovery as predictors of employee health. Industrial Health , 58(2),
+142–152. https://doi.org/10.2486/indhealth.2019-0097
+This document is copyrighted by the American Psychological Association or one of its allied publishers.
+This article is intended solely for the personal use of the individual user and is not to be disseminated broadly.
+WORK BREAKS SYSTEMATIC REVIEW 483
+All rights, including for text and data mining, AI training, and similar technologies, are reserved.
+
+Deci, E. L., & Ryan, R. M. (2000). The “what” and” why” of goal pursuits:
+Human needs and the self-determination of behavior. Psychological
+Inquiry, 11(4), 227–268. https://doi.org/10.1207/S15327965PLI1104_01
+Demerouti, E., Bakker, A. B., Nachreiner, F., & Schaufeli, W. B. (2001). The
+job demands–resources model of burnout. Journal of Applied Psychology,
+86(3), 499 –512. https://doi.org/10.1037/0021-9010.86.3.499
+*Demerouti, E., Bakker, A. B., Sonnentag, S., & Fullagar, C. J. (2012).
+Work-related ﬂow and energy at work and at home: A study on the role of
+daily recovery. Journal of Organizational Behavior , 33(2), 276 –295.
+https://doi.org/10.1002/job.760
+Drucker, P. F. (1994, November). The age of social transformation. Atlantic
+Monthly, 274(5), 53 –80. https://www.theatlantic.com/past/docs/politics/
+ecbig/soctrans.htm
+*Engelmann, C., Schneider, M., Grote, G., Kirschbaum, C., Dingemann, J.,
+Osthaus, A., & Ure, B. (2012). Work breaks during minimally invasive
+surgery in children: Patient bene ﬁts and surgeon’s perceptions. European
+Journal of Pediatric Surgery , 22(6), 439 –444. https://doi.org/10.1055/
+s-0032-1322542
+*Engelmann, C., Schneider, M., Kirschbaum, C., Grote, G., Dingemann, J.,
+Schoof, S., & Ure, B. M. (2011). Effects of intraoperative breaks on mental
+and somatic operator fatigue: A randomized clinical trial. Surgical Endos-
+copy, 25(4), 1245 –1250. https://doi.org/10.1007/s00464-010-1350-1
+Fritz, C., Lam, C. F., & Spreitzer, G. M. (2011). It ’s the little things that
+matter: An examination of knowledge workers ’ energy management. The
+Academy of Management Perspectives , 25(3), 28 –39. https://doi.org/10
+.5465/amp.25.3.zol28
+Gabriel, A. S., Lanaj, K., & Jennings, R. E. (2021). Is one the loneliest
+number? A within-person examination of the adaptive and maladaptive
+consequences of leader loneliness at work. Journal of Applied Psychology,
+106(10), 1517 –1538. https://doi.org/10.1037/apl0000838
+Gabriel, A. S., Podsakoff, N. P., Beal, D. J., Scott, B. A., Sonnentag, S.,
+Trougakos, J. P., & Butts, M. M. (2019). Experience sampling methods: A
+discussion of critical trends and considerations for scholarly advancement.
+Organizational Research Methods , 22(4), 969 –1006. https://doi.org/10
+.1177/1094428118802626
+*Galinsky, T., Swanson, N., Sauter, S., Dunkin, R., Hurrell, J., & Schleifer,
+L. (2007). Supplementary breaks and stretching exercises for data entry
+operators: A follow-up ﬁeld study. American Journal of Industrial
+Medicine, 50(7), 519 –527. https://doi.org/10.1002/ajim.20472
+*Galinsky, T. L., Swanson, N. G., Sauter, S. L., Hurrell, J. J., & Schleifer, L. M.
+(2000). A ﬁeld study of supplementary rest breaks for data-entry operators.
+Ergonomics, 43(5), 622–638. https://doi.org/10.1080/001401300184297
+Garrote Sanchez, D., Gomez Parra, N., Ozden, C., Rijkers, B., Viollaz, M.,
+& Winkler, H. (2021). Who on Earth can work from home? The World
+Bank Research Observer , 36(1), 67 –100. https://doi.org/10.1093/wbro/
+lkab002
+*Geiger-Brown, J., Muntaner, C., Lipscomb, J., & Trinkoff, A. (2004).
+Demanding work schedules and mental health in nursing assistants
+working in nursing homes. Work and Stress , 18(4), 292 –304. https://
+doi.org/10.1080/02678370412331320044
+Geurts, S. A. E., & Sonnentag, S. (2006). Recovery as an explanatory
+mechanism in the relation between acute stress reactions and chronic
+health impairment. Scandinavian Journal of Work, Environment &
+Health, 32(6), 482 –492. https://doi.org/10.5271/sjweh.1053
+*González Chapela, J. (2015). Split or straight? Evidence of the effects of
+work schedules on workers ’ well-being, time use, and productivity.
+SERIEs, 6(2), 153 –177. https://doi.org/10.1007/s13209-015-0125-2
+Grant, A. M., Christianson, M. K., & Price, R. H. (2007). Happiness, health,
+or relationships? Managerial practices and employee well-being tradeoffs.
+The Academy of Management Perspectives , 21(3), 51–63. https://doi.org/
+10.5465/amp.2007.26421238
+Grant, A. M., Fried, Y., & Juillerat, T. (2011). Work matters: Job design in
+classic and contemporary perspectives. In S. Zedeck (Ed.), APA hand-
+book of industrial and organizational psychology: Vol. 1. Building and
+developing the organization (pp. 417 –453). American Psychological
+Association. https://doi.org/10.1037/12169-013
+*Hakro, S., Jameel, A., Hussain, A., & Asif, M. (2019). What factors can
+develop secure work environment and employee ’s productivity in private
+banks of Pakistan. Paciﬁc Business Review International , 12(2), 1 –12.
+http://www.pbr.co.in/2019/2019_month/August/1.pdf
+*Hallbeck, M. S., Lowndes, B. R., Bingener, J., Abdelrahman, A. M., Yu,
+D., Bartley, A., & Park, A. E. (2017). The impact of intraoperative
+microbreaks with exercises on surgeons: A multi-center cohort study.
+Applied Ergonomics, 60, 334–341. https://doi.org/10.1016/j.apergo.2016
+.12.006
+*Hassan, N. M., Abu-Elenin, M. M., Elsallamy, R. M., & Kabbash, I. A.
+(2020). Job stress among resident physicians in Tanta University Hospi-
+tals, Egypt. Environmental Science and Pollution Research International ,
+27(30), 37557 –37564. https://doi.org/10.1007/s11356-020-08271-9
+*Henning, R. A., Jacques, P., Kissel, G. V., Sullivan, A. B., & Alteras-Webb,
+S. M. (1997). Frequent short rest breaks from computer work: Effects on
+productivity and well-being at two ﬁeld sites. Ergonomics, 40(1), 78–91.
+https://doi.org/10.1080/001401397188396
+Higgins, J. P., Altman, D. G., G øtzsche, P. C., J üni, P., Moher, D., Oxman,
+A. D., Savovi´c, J., Schulz, K. F., Weeks, L., Sterne, J. A., & the Cochrane
+Bias Methods Group, & the Cochrane Statistical Methods Group. (2011).
+The Cochrane Collaboration’s tool for assessing risk of bias in randomised
+trials. BMJ, 343, Article d5928. https://doi.org/10.1136/bmj.d5928
+Hobfoll, S. E. (1989). Conservation of resources. A new attempt at concep-
+tualizing stress. American Psychologist , 44(3), 513 –524. https://doi.org/
+10.1037/0003-066X.44.3.513
+Hobfoll, S. E., Halbesleben, J., Neveu, J.-P., & Westman, M. (2018).
+Conservation of resources in the organizational context: The reality of
+resources and their consequences. Annual Review of Organizational Psy-
+chology and Organizational Behavior , 5(1), 103 –128. https://doi.org/10
+.1146/annurev-orgpsych-032117-104640
+Hofstede, G. (2011). Dimensionalizing cultures: The Hofstede model in
+context. Online Readings in Psychology and Culture , 2(1), 1–26. https://
+doi.org/10.9707/2307-0919.1014
+*Hunter, E. M., & Wu, C. (2016). Give me a better break: Choosing workday
+break activities to maximize resource recovery. Journal of Applied
+Psychology, 101(2), 302 –311. https://doi.org/10.1037/apl0000045
+*Hurtado, D. A., Nelson, C. C., Hashimoto, D., & Sorensen, G. (2015).
+Supervisors’ support for nurses’ meal breaks and mental health. Workplace
+Health & Safety, 63(3), 107–115.https://doi.org/10.1177/2165079915571354
+*Irmak, A., Bumin, G., & Irmak, R. (2012). The effects of exercise reminder
+software program on of ﬁce workers ’ perceived pain level, work perfor-
+mance and quality of life. Work, 41(Suppl. 1), 5692–5695. https://doi.org/
+10.3233/WOR-2012-0922-5692
+Jacobs, R. L. (2017). Knowledge work and human resource development.
+Human Resource Development Review, 16(2), 176–202. https://doi.org/10
+.1177/1534484317704293
+Jahoda, M. (1982). Employment and unemployment: A social psychological
+approach. Cambridge University Press.
+Jeong, I. C., Bychkov, D., & Searson, P. C. (2019). Wearable devices for
+precision medicine and health state monitoring. IEEE Transactions on
+Biomedical Engineering , 66(5), 1242 –1258. https://doi.org/10.1109/
+TBME.2018.2871638
+Jett, Q. R., & George, J. M. (2003). Work interrupted: A closer look at the
+role of interruptions in organizational life. Academy of Management
+Review, 28(3), 494 –507. https://doi.org/10.2307/30040736
+Kaplan, S. (1995). The restorative bene ﬁts of nature: Toward an integrative
+framework. Journal of Environmental Psychology , 15(3), 169 –182.
+https://doi.org/10.1016/0272-4944(95)90001-2
+Karabinski, T., Haun, V. C., N übold, A., Wendsche, J., & Wegge, J. (2021).
+Interventions for improving psychological detachment from work: A
+meta-analysis. Journal of Occupational Health Psychology , 26(3),
+224–242. https://doi.org/10.1037/ocp0000280
+This document is copyrighted by the American Psychological Association or one of its allied publishers.
+This article is intended solely for the personal use of the individual user and is not to be disseminated broadly.
+484 LYUBYKH ET AL.
+All rights, including for text and data mining, AI training, and similar technologies, are reserved.
+
+*Kim, S., Cho, S., & Park, Y. (2022). Daily microbreaks in a self-regulatory
+resources lens: Perceived health climate as a contextual moderator via
+microbreak autonomy. Journal of Applied Psychology , 107(1), 60 –77.
+https://doi.org/10.1037/apl0000891
+*Kim, S., Park, Y., & Headrick, L. (2018). Daily microbreaks and job
+performance: General work engagement as a cross-level moderator.
+Journal of Applied Psychology , 103(7), 772 –786. https://doi.org/10.10
+37/apl0000308
+*Kim, S., Park, Y., & Niu, Q. (2017). Microbreak activities at work to
+recover from daily work demands. Journal of Organizational Behavior ,
+38(1), 28 –44. https://doi.org/10.1002/job.2109
+*Kirkcaldy, B. D., Trimpop, R., & Cooper, C. L. (1997). Working hours, job
+stress, work satisfaction, and accident rates among medical practitioners
+and allied personnel. International Journal of Stress Management , 4(2),
+79–87. https://doi.org/10.1007/BF02765302
+*Kirkcaldy, B. D., Trimpop, R., & Levine, R. (2002). The impact of work
+hours and schedules on the physical and psychological well-being in
+medical practices. European Psychologist, 7(2), 116–124. https://doi.org/
+10.1027//1016-9040.7.2.116
+Knoke, D., & Yang, S. (2019). Social network analysis. SAGE Publications.
+*Kogi, K. (1982). Sleep problems in night and shift work. Journal of
+Human Ergology , 11(Suppl.), 217 –231. https://doi.org/10.11183/jhe
+1972.11.Supplement_217
+Kogi, K. (2000). Should shift workers nap? Spread, roles and effects of on-
+duty napping. In S. Hornberger, P. Kanuth, G. Costa, & S. Folkard (Eds.),
+Shiftwork in the 21st century: Challenges for research and practice
+(pp. 31 –36). Peter Lang.
+*Krajewski, J., Wieland, R., & Sauerland, M. (2010). Regulating strain
+states by using the recovery potential of lunch breaks. Journal of
+Occupational Health Psychology , 15(2), 131 –139. https://doi.org/10.10
+37/a0018830
+*Kühnel, J., Vahle-Hinz, T., de Bloom, J., & Syrek, C. J. (2020). Staying in
+touch while at work: Relationships between personal social media use at
+work and work-nonwork balance and creativity. International Journal of
+Human Resource Management, 31(10), 1235–1261. https://doi.org/10.10
+80/09585192.2017.1396551
+Kühnel, J., Zacher, H., De Bloom, J., & Bledow, R. (2017). Take a break!
+Beneﬁts of sleep and short breaks for daily work engagement. European
+Journal of Work and Organizational Psychology , 26(4), 481–491. https://
+doi.org/10.1080/1359432X.2016.1269750
+*Lacaze, D. H., Sacco, I. C., Rocha, L. E., Pereira, C. A., & Casarotto,
+R. A. (2010). Stretching and joint mobilization exercises reduce call-
+center operators ’ musculoskeletal discomfort and fatigue. Clinics, 65(7),
+657–662. https://doi.org/10.1590/S1807-59322010000700003
+*Largo-Wight, E., Wlyudka, P., Merten, J., & Cuvelier, E. (2017). Effective-
+ness and feasibility of a 10-minute employee stress intervention: Outdoor
+Booster Break. Journal of Workplace Behavioral Health , 32(3), 1 –13.
+https://doi.org/10.1080/15555240.2017.1335211
+*Lei, X., Kaplan, S. A., Dye, C. E., & Wong, C. M. (2019). On the subjective
+experience and correlates of downtime at work: A mixed-method exami-
+nation. Journal of Organizational Behavior , 40(3), 360 –381. https://
+doi.org/10.1002/job.2336
+*Lipscomb, J. A., Trinkoff, A. M., Geiger-Brown, J., & Brady, B. (2002).
+Work-schedule characteristics and reported musculoskeletal disorders of
+registered nurses. Scandinavian Journal of Work, Environment & Health ,
+28(6), 394 –401. https://doi.org/10.5271/sjweh.691
+*Liu, Y., Mo, S., Song, Y., & Wang, M. (2016). Longitudinal analysis in
+occupational health psychology: A review and tutorial of three longitudi-
+nal modeling techniques. Applied Psychology , 65(2), 379 –411. https://
+doi.org/10.1111/apps.12055
+*Machová, K., Daďová, K., Chaloupková, H., & Svobodová, I. (2019). Does
+having a pet inﬂuence the physical activity of their young female owners?
+BMC Public Health, 19(1), Article 1672. https://doi.org/10.1186/s12889-
+019-7962-z
+*Matsumoto, K., & Harada, M. (1994). The effect of night-time naps on
+recovery from fatigue following night work. Ergonomics, 37(5), 899–907.
+https://doi.org/10.1080/00140139408963699
+*Mclean, L., Tingley, M., Scott, R. N., & Rickards, J. (2001). Computer
+terminal work and the beneﬁt of microbreaks. Applied Ergonomics, 32(3),
+225–237. https://doi.org/10.1016/S0003-6870(00)00071-5
+Meijman, T. F., & Mulder, G. (1998). Psychological aspects of workload. In
+P. J. D. Drenth, H. Thierry, & C. J. de Wolff (Eds.), Handbook of work and
+organizational psychology: Vol. 2. Work psychology (2nd ed., pp. 5 –33).
+Psychology Press.
+*Michishita, R., Jiang, Y., Ariyoshi, D., Yoshida, M., Moriyama, H., Obata,
+Y., Nagata, M., Nagata, T., Mori, K., & Yamato, H. (2017). The
+introduction of an active rest program by workplace units improved the
+workplace vigor and presenteeism among workers: A randomized con-
+trolled trial. Journal of Occupational and Environmental Medicine ,
+59(12), 1140 –1147. https://doi.org/10.1097/JOM.0000000000001121
+*Michishita, R., Jiang, Y., Ariyoshi, D., Yoshida, M., Moriyama, H., &
+Yamato, H. (2017). The practice of active rest by workplace units improves
+personal relationships, mental health, and physical activity among work-
+ers. Journal of Occupational Health , 59(2), 122 –130. https://doi.org/10
+.1539/joh.16-0182-OA
+*Min, A., Yoon, Y. S., Hong, H. C., & Kim, Y. M. (2020). Association
+between nurses’ breaks, missed nursing care and patient safety in Korean
+hospitals. Journal of Nursing Management , 28(8), 2266 –2274. https://
+doi.org/10.1111/jonm.12831
+*Mitra, B., Cameron, P. A., Mele, G., & Archer, P. (2008). Rest during
+shift work in the emergency department. Australian Health Review, 32(2),
+246–251. https://doi.org/10.1071/AH080246
+Moher, D., Liberati, A., Tetzlaff, J., Altman, D. G., & the PRISMA Group.
+(2009). Preferred reporting items for systematic reviews and meta-analyses:
+The PRISMA statement. Annals of Internal Medicine , 151(4), 264 –269.
+https://doi.org/10.7326/0003-4819-151-4-200908180-00135
+*Munabi, I. G., Buwembo, W., Kitara, D. L., Ochieng, J., & Mwaka, E. S.
+(2014). Musculoskeletal disorder risk factors among nursing professionals
+in low resource settings: A cross-sectional study in Uganda.BMC Nursing,
+13(1), Article 7. https://doi.org/10.1186/1472-6955-13-7
+Muraven, M., & Baumeister, R. F. (2000). Self-regulation and depletion of
+limited resources: Does self-control resemble a muscle? Psychological
+Bulletin, 126(2), 247 –259. https://doi.org/10.1037/0033-2909.126.2.247
+Muzet, A., Nicolas, A., Tassi, P., Dewasmes, G., & Bonneau, A. (1995).
+Implementation of napping in industry and the problem of sleep inertia.
+Journal of Sleep Research , 4(S2), 67–69. https://doi.org/10.1111/j.1365-
+2869.1995.tb00230.x
+*Nachreiner, F., Wirtz, A., Dittmar, O., Schomann, C., & Bockelmann, M.
+(2010). Study to support an impact assessment on further action at
+European level regarding directive 2003/88/EC and the evolution of
+working time organisation: Annex 1 —Study on health and safety aspects
+of working time . Deloitte. https://ec.europa.eu/social/BlobServlet?docId=
+6423&langId=en
+*Nejati, A., Rodiek, S., & Shepley, M. (2016). The implications of high-
+quality staff break areas for nurses ’ health, performance, job satisfaction
+and retention. Journal of Nursing Management , 24(4), 512 –523. https://
+doi.org/10.1111/jonm.12351
+*Newman, D. B., Tay, L., & Diener, E. (2014). Leisure and subjective well-
+being: A model of psychological mechanisms as mediating factors.
+Journal of Happiness Studies , 15(3), 555 –578. https://doi.org/10.1007/
+s10902-013-9435-x
+Oehrn, A. (1896). Experimentelle Studien zur Individualpsychologie [Exper-
+imental studies on individual psychology]. Psychologische Arbeiten , 1,
+92–151.
+*Oriyama, S., Miyakoshi, Y., & Kobayashi, T. (2014). Effects of two 15-min
+naps on the subjective sleepiness, fatigue and heart rate variability of night
+shift nurses. Industrial Health , 52(1), 25 –35. https://doi.org/10.2486/
+indhealth.2013-0043
+This document is copyrighted by the American Psychological Association or one of its allied publishers.
+This article is intended solely for the personal use of the individual user and is not to be disseminated broadly.
+WORK BREAKS SYSTEMATIC REVIEW 485
+All rights, including for text and data mining, AI training, and similar technologies, are reserved.
+
+Park, A. E., Zahiri, H. R., Hallbeck, M. S., Augenstein, V., Sutton, E., Yu, D.,
+Lowndes, B. R., & Bingener, J. (2017). Intraoperative“micro breaks” with
+targeted stretching enhance surgeon physical function and mental focus: A
+multicenter cohort study. Annals of Surgery , 265(2), 340 –346. https://
+doi.org/10.1097/SLA.0000000000001665
+Park, L. S., & Martinez, L. R. (2022). An“I” for an“I”: A systematic review and
+meta-analysis of instigated and reciprocal incivility.Journal of Occupational
+Health Psychology, 27(1), 7–21. https://doi.org/10.1037/ocp0000293
+Prem, R., Ohly, S., Kubicek, B., & Korunka, C. (2017). Thriving on
+challenge stressors? Exploring time pressure and learning demands as
+antecedents of thriving at work. Journal of Organizational Behavior ,
+38(1), 108 –123. https://doi.org/10.1002/job.2115
+Puranik, H., Koopman, J., & Vough, H. C. (2020). Pardon the interruption:
+An integrative review and future research agenda for research on work
+interruptions. Journal of Management, 46(6), 806–842. https://doi.org/10
+.1177/0149206319887428
+Randall, R., Grifﬁths, A., & Cox, T. (2005). Evaluating organizational stress-
+management interventions using adapted study designs. European Jour-
+nal of Work and Organizational Psychology, 14(1), 23–41. https://doi.org/
+10.1080/13594320444000209
+*Ren, X., Yu, B., Lu, Y., Chen, Y., & Pu, P. (2019). HealthSit: Designing
+posture-based interaction to promote exercise during ﬁtness breaks. Inter-
+national Journal of Human-Computer Interaction , 35(10), 870 –885.
+https://doi.org/10.1080/10447318.2018.1506641
+*Rhee, H., & Kim, S. (2016). Effects of breaks on regaining vitality at work:
+An empirical comparison of ‘conventional’ and ‘smart phone ’ breaks.
+Computers in Human Behavior , 57, 160 –167. https://doi.org/10.1016/j
+.chb.2015.11.056
+Roczniewska, M., Smoktunowicz, E., Calcagni, C. C., von Thiele Schwarz,
+U., Hasson, H., & Richter, A. (2022). Beyond the individual: A systematic
+review of the effects of unit-level demands and resources on employee
+productivity, health, and well-being. Journal of Occupational Health
+Psychology, 27(2), 240 –257. https://doi.org/10.1037/ocp0000311
+Roe, R. A. (2014). Test validity from a temporal perspective: Incorporating
+time in validation research. European Journal of Work and Organiza-
+tional Psychology , 23(5), 754 –768. https://doi.org/10.1080/1359432X
+.2013.804177
+*Rogers, A. E., Hwang, W. T., & Scott, L. D. (2004). The effects of work
+breaks on staff nurse performance.The Journal of Nursing Administration,
+34(11), 512 –519. https://doi.org/10.1097/00005110-200411000-00007
+*Rosekind, M. R., Graeber, R. C., Dinges, D. F., Connell, L. J., Rountree,
+M. S., Spinweber, C. L., & Gillen, K. (1994). Crew factors in ﬂight
+operations IX: Effects of planned cockpit rest on crew performance and
+alertness in long-haul operations (NASA Technical memorandum No.
+108839). NASA Ames Research Center.https://doi.org/10.21949/1403328
+*Rosekind, M. R., Smith, R. M., Miller, D. L., Co, E. L., Gregory, K. B.,
+Webbon, L. L., Gander, P. H., & Lebacqz, J. V. (1995). Alertness manage-
+ment: Strategic naps in operational settings. Journal of Sleep Research ,
+4(S2), 62–66. https://doi.org/10.1111/j.1365-2869.1995.tb00229.x
+Ruch, T. C. (1928). Factors in ﬂuencing the relative economy of massed and
+distributed practice in learning. Psychological Review , 35(1), 19 –45.
+https://doi.org/10.1037/h0074423
+Rudolph, C. W., Allan, B., Clark, M., Hertel, G., Hirschi, A., Kunze, F.,
+Shockley, K., Shoss, M., Sonnentag, S., & Zacher, H. (2021). Pandemics:
+Implications for research and practice in industrial and organizational
+psychology. Industrial and Organizational Psychology: Perspectives on
+Science and Practice, 14(1–2), 1–35. https://doi.org/10.1017/iop.2020.48
+*Ruggiero, J. S., & Redeker, N. S. (2014). Effects of napping on sleepiness
+and sleep-related performance deﬁcits in night-shift workers: A systematic
+review. Biological Research For Nursing, 16(2), 134–142. https://doi.org/
+10.1177/1099800413476571
+*Russell, K. (2016). Perceptions of burnout, its prevention, and its effect on
+patient care as described by oncology nurses in a hospital setting.
+Oncology Nursing Forum , 43(1), 103 –109. https://doi.org/10.1188/16
+.ONF.103-109
+Scholz, A., Wendsche, J., Ghadiri, A., Singh, U., Peters, T., & Schneider, S.
+(2019). Methods in experimental work break research: A scoping review.
+International Journal of Environmental Research and Public Health ,
+16(20), Article 3844. https://doi.org/10.3390/ijerph16203844
+*Schulz, A. S., Bloom, J., & Kinnunen, U. (2017). Workaholism and daily
+energy management at work: Associations with self-reported health and
+emotional exhaustion. Industrial Health, 55(3), 252–264. https://doi.org/
+10.2486/indhealth.2016-0150
+Scully-Russ, E., & Torraco, R. (2020). The changing nature and organization
+of work: An integrative r eview of the literature. Human Resource
+Development Review , 19(1), 66 –93. https://doi.org/10.1177/153448431
+9886394
+*Sharma, P., Davey, A., Davey, S., Shukla, A., Shrivastava, K., & Bansal, R.
+(2014). Occupational stress among staff nurses: Controlling the risk to
+health. Indian Journal of Occupational and Environmental Medicine ,
+18(2), 52 –56. https://doi.org/10.4103/0019-5278.146890
+*Sianoja, M., Syrek, C. J., de Bloom, J., Korpela, K., & Kinnunen, U. (2018).
+Enhancing daily well-being at work through lunchtime park walks and
+relaxation exercises: Recovery experiences as mediators. Journal of
+Occupational Health Psychology , 23(3), 428 –442. https://doi.org/10.10
+37/ocp0000083
+Siddaway, A. P., Wood, A. M., & Hedges, L. V. (2019). How to do a
+systematic review: A best practice guide for conducting and reporting
+narrative reviews, meta-analyses, and meta-syntheses. Annual Review of
+Psychology , 70(1), 747 –770. https://doi.org/10.1146/annurev-psych-010
+418-102803
+*Smith, D. R., Leggat, P. A., Speare, R., & Townley-Jones, M. (2009).
+Examining the dimensions and correlates of workplace stress among
+Australian veterinarians. Journal of Occupational Medicine and Toxicol-
+ogy, 4(1), 32. https://doi.org/10.1186/1745-6673-4-32
+Sonnentag, S., Cheng, B. H., & Parker, S. L. (2022). Recovery from work:
+Advancing the ﬁeld toward the future. Annual Review of Organizational
+Psychology and Organizational Behavior , 9(1), 33–60. https://doi.org/10
+.1146/annurev-orgpsych-012420-091355
+Sonnentag, S., & Frese, M. (2002). Performance concepts and performance
+theory. In P. Herriot & S. Sonnentag (Eds.), Psychological management of
+individual performance (pp. 3 –25). Wiley. https://doi.org/10.1002/0470
+013419
+Sonnentag, S., & Fritz, C. (2007). The Recovery Experience Questionnaire:
+Development and validation of a measure for assessing recuperation and
+unwinding from work. Journal of Occupational Health Psychology, 12(3),
+204–221. https://doi.org/10.1037/1076-8998.12.3.204
+Sonnentag, S., & Fritz, C. (2015). Recovery from job stress: The stressor-
+detachment model as an integrative framework [Special issue]. Journal of
+Organizational Behavior , 36(S1), S72 –S103. https://doi.org/10.1002/
+job.1924
+Sonnentag, S., Venz, L., & Casper, A. (2017). Advances in recovery
+research: What have we learned? What should be done next? Journal
+of Occupational Health Psychology , 22(3), 365 –380. https://doi.org/10
+.1037/ocp0000079
+Spurk, D., Hirschi, A., Wang, M., Valero, D., & Kauffeld, S. (2020). Latent
+proﬁle analysis: A review and “how to ” guide of its application within
+vocational behavior research. Journal of Vocational Behavior , 120, Arti-
+cle 103445. https://doi.org/10.1016/j.jvb.2020.103445
+Starbuck, W. H. (1992). Learning by knowledge-intensive ﬁrms. Journal of
+Management Studies , 29(6), 713 –740. https://doi.org/10.1111/j.1467-
+6486.1992.tb00686.x
+Steel, P., Beugelsdijk, S., & Aguinis, H. (2021). The anatomy of an award-
+winning meta-analysis: Recommendations for authors, reviewers, and
+readers of meta-analytic reviews. Journal of International Business
+Studies, 52(1), 23 –44. https://doi.org/10.1057/s41267-020-00385-z
+This document is copyrighted by the American Psychological Association or one of its allied publishers.
+This article is intended solely for the personal use of the individual user and is not to be disseminated broadly.
+486 LYUBYKH ET AL.
+All rights, including for text and data mining, AI training, and similar technologies, are reserved.
+
+Steinley, D. (2006). K-means clustering: A half-century synthesis. British
+Journal of Mathematical & Statistical Psychology, 59(Pt 1), 1–34. https://
+doi.org/10.1348/000711005X48266
+*Syrek, C. J., Kühnel, J., Vahle-Hinz, T., & de Bloom, J. (2018). Share, like,
+twitter, and connect: Ecological momentary assessment to examine the
+relationship between non-work social medial use at work and work
+engagement. Work and Stress , 32(3), 209 –227. https://doi.org/10.1080/
+02678373.2017.1367736
+*Tanner, G., Bamberg, E., Kersten, M., Kozak, A., & Nienhaus, A. (2017).
+The relationship between workin g time and ill hea lth: Differences
+between full-time and part-time workers. Zeitschrift f ürA r b e i t s -u n d
+Organisationspsychologie A&O , 61, 181–196. https://doi.org/10.1026/
+0932-4089/a000242
+*Taylor, W. C., Paxton, R. J., Shegog, R., Coan, S. P., Dubin, A., Page, T. F.,
+& Rempel, D. M. (2016). Impact of booster breaks and computer prompts
+on physical activity and sedentary behavior among desk-based workers: A
+cluster-randomized controlled trial. Preventing Chronic Disease , 13(3),
+Article 160231. https://doi.org/10.5888/pcd13.160231
+Ten Brummelhuis, L. L., Calderwood, C., Rosen, C. C., & Gabriel, A. S.
+(2021). Is physical activity before the end of the workday a drain or a
+gain? Daily implications on work focus in regular exercisers. Journal of
+Applied Psychology . Advance online publication. https://doi.org/10
+.1037/apl0000976
+Thøgersen-Ntoumani, C., Loughren, E. A., Kinna ﬁck, F. E., Taylor, I. M.,
+Duda, J. L., & Fox, K. R. (2015). Changes in work affect in response to
+lunchtime walking in previously physically inactive employees: A ran-
+domized trial. Scandinavian Journal of Medicine & Science in Sports ,
+25(6), 778 –787. https://doi.org/10.1111/sms.12398
+*Trinkoff, A. M., Le, R., Geiger-Brown, J., & Lipscomb, J. (2007). Work
+schedule, needle use, and needlestick injuries among registered nurses.
+Infection Control and Hospital Epidemiology , 28(2), 156 –164. https://
+doi.org/10.1086/510785
+*Trinkoff, A. M., Le, R., Geiger-Brown, J., Lipscomb, J., & Lang, G.
+(2006). Longitudinal relationship of work hours, mandatory overtime,
+and on-call to musculoskeletal problems in nurses. American Journal
+of Industrial Medicine , 49(11), 964 –971. https://doi.org/10.1002/ajim.
+20330
+Trougakos, J. P., & Hideg, I. (2009). Momentary work recovery: The role of
+within day work breaks. In P. L. Perrew é, D. C. Ganster, & S. Sonnentag
+(Eds.), Research in occupational stress and well-being: Vol. 7. Work
+recovery (pp. 37 –84). JAI Press/Emerald Group Publishing., https://
+doi.org/10.1108/S1479-3555(2009)0000007005
+*Trougakos, J. P., Hidey, I., Cheng, B. H., & Beal, D. J. (2014). Lunch
+breaks unpacked: The role of autonomy as a moderator of recovery during
+lunch. Academy of Management Journal , 57(2), 405–421. https://doi.org/
+10.5465/amj.2011.1072
+Tucker, P. (2003). The impact of rest breaks upon accident risk, fatigue and
+performance: A review. Work and Stress, 17(2), 123–137. https://doi.org/
+10.1080/0267837031000155949
+Tudor-Locke, C., Leonardi, C., Johnson, W. D., & Katzmarzyk, P. T. (2011).
+Time spent in physical activity and sedentary behaviors on the working
+day: The American time use survey. Journal of Occupational and
+Environmental Medicine , 53(12), 1382 –1387. https://doi.org/10.1097/
+JOM.0b013e31823c1402
+U.S. Department of Labor. (2021, January 1). Minimum length of meal
+period required under state law for adult employees in private sector 1 .
+https://www.dol.gov/agencies/whd/state/meal-breaks#Washington
+van Berkel, J., Boot, C. R. L., Proper, K. I., Bongers, P. M., & van der Beek,
+A. J. (2014). Effectiveness of a worksite mindfulness-based multi-
+component intervention on lifestyle behaviors. The International Journal
+of Behavioral Nutrition and Physical Activity , 11(1), Article 9. https://
+doi.org/10.1186/1479-5868-11-9
+van Hooff, M. L. M., Benthem de Grave, R. M., & Geurts, S. A. E. (2019).
+No pain, no gain? Recovery and strenuousness of physical activity.
+Journal of Occupational Health Psychology , 24(5), 499 –511. https://
+doi.org/10.1037/ocp0000141
+Verbeek, J., Ruotsalainen, J., Laitin en, J., Korkiakangas, E., Lusa, S.,
+Mänttäri, S., & Oksanen, T. (2019). Interventions to enhance recovery
+in healthy workers; a scoping review. Occupational Medicine , 69(1),
+54–63. https://doi.org/10.1093/occmed/kqy141
+*Virtanen, A., Van Laethem, M., de Bloom, J., & Kinnunen, U. (2021).
+Drammatic breaks: Break recovery experiences as mediators between job
+demands and affect in the afternoon and evening. Stress and Health, 37(4),
+801–818. https://doi.org/10.1002/smi.3041
+*von Dreden, C., & Binnewies, C. (2017). Choose your lunch companion
+wisely: The relationships between lunch break companionship, psycho-
+logical detachment, and daily vigour. European Journal of Work and
+Organizational Psychology , 26(3), 356 –372. https://doi.org/10.1080/13
+59432X.2017.1301428
+*Waltz, P. R. (2017). Experiencing recovery at work: Energetic bene ﬁts of
+social media microbreaks (Publication No. 10158924) [yDoctoral disser-
+tation, Northern Illinois University]. ProQuest Dissertations Publishing.
+Warr, P. (1987). Work, unemployment, and mental health . Clarendon Press.
+Weiss, H. M., & Cropanzano, R. (1996). Affective events theory. Research
+in Organizational Behavior , 18(1), 1 –74.
+Wendsche, J., Ghadiri, A., Bengsch, A., & Wegge, J. (2017). Antecedents
+and outcomes of nurses ’ rest break organization: A scoping review.
+International Journal of Nursing Studies , 75,6 5 –80. https://doi.org/10
+.1016/j.ijnurstu.2017.07.005
+Wendsche, J., Lohmann-Haislah, A., & Wegge, J. (2016). The impact of
+supplementary short rest breaks on task performance: A meta-analysis.
+Sozialpolitik, 2(2), 1 –24. https://doi.org/10.18753/2297-8224-75
+Westman, M. (2001). Stress and strain crossover. Human Relations, 54(6),
+717–751. https://doi.org/10.1177/0018726701546002
+Williams, J. C., Berdahl, J. L., & Vandello, J. A. (2016). Beyond work-life
+integration. Annual Review of Psychology, 67(1), 515–539. https://doi.org/
+10.1146/annurev-psych-122414-033710
+*Zacher, H., Brailsford, H. A., & Parker, S. L. (2014). Microbreaks matter: A
+diary study on the effects of energy management strategies on occupa-
+tional well-being. Journal of Vocational Behavior , 85(3), 287 –297.
+https://doi.org/10.1016/j.jvb.2014.08.005
+Zhang, C., Yu, M. C., & Marin, S. (2021). Exploring public sentiment on
+enforced remote work during COVID-19. Journal of Applied Psychology,
+106(6), 797 –810. https://doi.org/10.1037/apl0000933
+Received April 30, 2021
+Revision received June 16, 2022
+Accepted July 11, 2022 ▪
+This document is copyrighted by the American Psychological Association or one of its allied publishers.
+This article is intended solely for the personal use of the individual user and is not to be disseminated broadly.
+WORK BREAKS SYSTEMATIC REVIEW 487
+All rights, including for text and data mining, AI training, and similar technologies, are reserved.

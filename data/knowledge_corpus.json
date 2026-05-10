@@ -1,0 +1,50 @@
+[
+  {
+    "id": "k1",
+    "title": "Deep work benefits from protected sessions",
+    "text": "Tasks that require sustained concentration, such as coding and analytical writing, tend to benefit from longer protected sessions when energy is high and interruptions are minimized.",
+    "source": "curated_guidance"
+  },
+  {
+    "id": "k2",
+    "title": "Shorter sessions for low-energy states",
+    "text": "When energy is low, shorter focus sessions with reliable breaks are often more sustainable than trying to force a long block that ends in abandonment or distraction.",
+    "source": "curated_guidance"
+  },
+  {
+    "id": "k3",
+    "title": "Administrative work fits lighter blocks",
+    "text": "Administrative tasks are often easier to finish in short low-friction blocks and can be used as a recovery block between more demanding tasks.",
+    "source": "curated_guidance"
+  },
+  {
+    "id": "k4",
+    "title": "Morning focus advantage",
+    "text": "For many knowledge workers, the first focused block in the morning is the best time for demanding work because attention and motivation are often strongest earlier in the day.",
+    "source": "curated_guidance"
+  },
+  {
+    "id": "k5",
+    "title": "Breaks reduce cognitive fatigue",
+    "text": "Breaks help reduce cognitive fatigue and protect later-session performance, especially after demanding work or when the previous block was extended beyond the original plan.",
+    "source": "curated_guidance"
+  },
+  {
+    "id": "k6",
+    "title": "Interruptions suggest downshifting",
+    "text": "If the last session was interrupted or abandoned, a planner should often shorten the next demanding block and increase the chance of an early reset through a clear break.",
+    "source": "curated_guidance"
+  },
+  {
+    "id": "k7",
+    "title": "Reading declines after lunch",
+    "text": "Reading-heavy tasks can become harder to sustain in the afternoon when alertness drops, so shorter intervals or stronger break structure may be useful.",
+    "source": "curated_guidance"
+  },
+  {
+    "id": "k8",
+    "title": "Return to priority task after reset",
+    "text": "After a lighter recovery block, returning to the main priority task can preserve momentum better than switching among too many different tasks.",
+    "source": "curated_guidance"
+  }
+]

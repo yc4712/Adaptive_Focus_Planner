@@ -1,0 +1,512 @@
+Work 76 (2023) 1039–1045
+DOI:10.3233/WOR-220528
+IOS Press
+1039
+Impact of task variation and microbreaks
+on muscle fatigue at seated and standing
+postures
+Ping Yeap Loha,∗, Jeewon Choib and Yu Linc
+aDepartment of Life Design and Science, Faculty of Design, Kyushu University, Fukuoka, Japan
+bDepartment of Industrial and Management Systems Engineering, Dong-A University, Busan, Korea
+cGraduate School of Design, Kyushu University, Fukuoka, Japan
+Received 14 September 2022
+Accepted 17 February 2023
+Abstract.
+BACKGROUND: Prolonged and sustained work posture among computer users is one of the main factors that contributes
+to musculoskeletal discomfort. Rest-break interventions such as task variation and microbreaks may help prevent muscle
+fatigue and work-related musculoskeletal disorder.
+OBJECTIVE: We aimed to investigate the effects of task variation and microbreaks at seated and standing workstations
+on forearm muscle activity, namely extensor digitorum communis, extensor carpi ulnaris, ﬂexor digitorum superﬁcialis, and
+ﬂexor carpi ulnaris; mouse operation force (vertical compression force); mouse operation parameters; and perceived body
+discomfort during mouse operation.
+METHODS: Twelve healthy right-handed young adults were recruited (male:n = 7, 21.6± 1.4 years; female:n = 5, 21.4± 1.7
+years). Participants performed three blocks of computer tasks (computer mouse operation and typing) in both seated and
+standing postures with each block lasting for 30 min. Surface electromyography (EMG) of the forearm muscles and operation
+force were monitored during computer mouse operation. Body discomfort rating was recorded at the end of each block.
+RESULTS: With simulated task variation and microbreaks, work posture and work time showed no signiﬁcant difference
+with EMG amplitude and mouse operation force.
+CONCLUSION: Task variation and microbreaks could be of beneﬁt to computer users by reducing muscle fatigue during
+long hours of computer work at both seated and standing workstations.
+Keywords: Electromyography, musculoskeletal discomfort, ofﬁce ergonomics, pointing devices, micropauses
+1. Introduction
+Computers have become one of the essential tools
+used in daily work and study. Computer users are
+often prone to musculoskeletal symptoms and work-
+related musculoskeletal disorders [1, 2]. Over the
+years, several risk factors have been identiﬁed such
+as repetitive work, low intensity workload, and static
+∗Address for correspondence: Ping Yeap Loh, Department of
+Life Design and Science, Faculty of Design, Kyushu University,
+Fukuoka, Japan. E-mail: py-loh@design.kyushu-u.ac.jp.
+working posture [3–5]. Working posture is one of
+the main factors that contribute to musculoskeletal
+discomfort. Therefore, ergonomic solutions such as
+workstation design, standing workstation, task vari-
+ation, microbreaks, passive and active pauses, and
+input devices have been suggested to address these
+risk factors.
+Commonly, computer users will use input devices
+and pointing devices such as keyboards and com-
+puter mouses for their daily work. Previous studies
+suggested typing activities and mouse operations are
+ISSN 1051-9815/$35.00 © 2023 – IOS Press. All rights reserved.
+
+1040 P .Y. Loh et al. / Task variation and microbreaks in muscle fatigue
+directly related to muscle fatigue and potential cumu-
+lative trauma disorder such as carpal tunnel syndrome
+[1, 6–8]. Although the forces involved during the use
+of keyboard and computer mouse are relatively small,
+[9–12] prolonged working time with input devices
+may lead to muscle fatigue and increased risk of
+musculoskeletal symptoms [8, 13].
+Conversely, temporal variation and activity vari-
+ation, or in other words, microbreaks and task
+variation, are helpful in reducing cumulative mus-
+cle fatigue among workers [14–17]. Although the
+optimal time for microbreaks remains inconclusive,
+several studies suggest that microbreaks can range
+from 2 to 10 min [15, 18, 19]. However, these studies
+mainly focus on typing activities. Therefore, better
+understanding of task variation and microbreaks on
+computer mouse operation may help prevent muscle
+fatigue and work-related musculoskeletal disorder.
+Additionally, standing workstation is one of the
+ofﬁce ergonomics interventions designed to address
+work-related musculoskeletal disorders. Standing
+workstation as an alternating work posture has shown
+several biomechanical beneﬁts including a reduction
+in physical and mental burden among computer users
+[20, 21]. Since the postural support and freedom
+of movement differs between seated and standing
+workstations, we postulate that these work postures
+may result in different muscle activation patterns,
+manifestation of muscle fatigue, and computer work
+performance.
+In this study, we investigated the effects of task
+variation and microbreaks, at seated and standing
+workstations, on the forearm muscle activity, namely
+extensor digitorum communis (EDC), extensor carpi
+ulnaris (ECU), ﬂexor digitorum superﬁcialis (FDS),
+and ﬂexor carpi ulnaris (FCU), mouse operation
+force (vertical compression force), mouse opera-
+tion parameters, and perceived body discomfort. We
+hypothesized that (a) cumulative working time will
+manifest as muscle fatigue and higher muscle acti-
+vation regardless of working postures and (b) task
+variation and microbreaks would beneﬁt the person-
+nel by improving the mouse operation parameters and
+reducing perceived fatigue.
+2. Materials and Methods
+2.1. Participants
+A convenient sampling method was used to
+recruit participants in this study. Twelve right-handed
+healthy young participants (male: n = 7, 21.6 ± 1.4
+years; female:n = 5, 21.4± 1.7 years) without known
+musculoskeletal disorders were recruited. The hand-
+edness of the participants was determined using the
+Edinburgh Handedness Inventory. The participants
+provided written informed consent and this study
+was approved by Ethics Committee of the Faculty
+of Design, Kyushu University (No. 302-2).
+2.2. Experimental protocol
+All participants were evaluated under both sitting
+and standing conditions on separate days. A random-
+ized sequence of the seated and standing conditions
+was assigned to the participants. For seated work-
+stations, the chair height was adjusted to allow 90
+◦
+knee ﬂexion with the feet rested on the ﬂoor. The
+table height was adjusted such that it aligned with
+the participant’s seated elbow height. For standing
+workstations, the table height was adjusted such that
+it aligned with the participant’s standing elbow height
+with 90
+◦ – 105◦ elbow ﬂexion and 10◦ –2 5◦ shoulder
+abduction. Lastly, the height of the computer monitor
+was set at the participant’s eye level for both seated
+and standing workstations.
+The participants were allowed to familiarize them-
+selves with the posture and computer work in seated
+and standing conditions. In the seated and standing
+conditions, the participants were required to perform
+3 blocks of 30-min computer tasks. Pointing device
+and input device used in this study were wireless
+mouse (M280BK, Logicool), and 106-key Japanese
+keyboard (K120, Logicool), respectively. The key-
+board slope was set at 0
+◦ for all workstations. Each
+30-min time block computer task consisted of two
+12-min computer mouse tasks (pointing and drag-
+ging) and two 3-min bilateral hand typing tasks
+using Microsoft PowerPoint. Mousotron (Black-
+sun Software) was used to monitor and record the
+mouse operation parameters on the monitor screen,
+namely total distance, left click, and double left
+click.
+The three 30-min time blocks of computer work
+were interspaced with 5-min rest time. The tasks
+were to be performed using Microsoft PowerPoint
+and included (1) aim and click, (2) click and trace,
+and (3) click and drag. The sequence of mouse tasks
+was randomized for all participants. Lastly, partici-
+pants rated body discomfort (neck, shoulders, upper
+arm, forearm, wrist, and hand) before the start of the
+ﬁrst time-block and at the end of each block. The
+scale ranged from 1 to 7, where 1 is “no discomfort”
+
+P .Y. Loh et al. / Task variation and microbreaks in muscle fatigue 1041
+Fig. 1. Schematic diagram for experiment protocol and timing of data collection.
+and 7 is “extremely severe”. A schematic diagram of
+the experiment protocol is show in Fig. 1.
+2.3. Data acquisition and analysis
+Muscle activity was assessed by EMG (NIHON
+SANTEKU Co., Ltd, Japan) using active electrodes
+(BA-U410 m, NIHON SANTEKU Co., Ltd, Japan).
+The target muscles were right EDC, right ECU, right
+FDS, and right FCU. The skin was cleaned with 70%
+alcohol to reduce the skin resistance. Bandpass ﬁlter
+(15–500 Hz) was applied for ﬁltering EMG signals.
+Maximal voluntary contraction (MVC) force of
+the muscles (EDC, ECU, FDS, FCU) was measured
+thrice. During measurement of MVC, instructions
+were given to the participants to slowly increase force
+to the maximum and to hold the maximal force for 3–5
+seconds. A 60-second rest period was scheduled in
+between each MVC measurement. The MVC of each
+muscle was used to normalize the muscle activity at
+different working conditions.
+The vertical compression force during mouse oper-
+ation was measured by a custom-made force plate
+with 3 loadcells (MCSR-5L-FG, Toyo Sokki Co.,
+Ltd) secured to the bottom of an aluminum plate
+(200 mm× 200 mm× 5 mm), mounted ﬂush with a
+plywood board. Data from the 3 load cells were sam-
+pled at 1 kHz. Subsequently, load cells and EMG
+ampliﬁer were connected to a personal computer
+via PowerLab 16/30 (PowerLab 16/30, ML880, AD
+Instruments Pty. Ltd., Australia). Load cell data and
+EMG signals were then recorded and synchronized
+by LabChart v7.1.1 (AD Instruments Pty. Ltd., Aus-
+tralia).
+The raw EMG and force data were analyzed by
+LabChart v7.1.1 (AD Instruments Pty. Ltd., Aus-
+tralia). The collected raw EMG data were full-wave
+rectiﬁed and smoothed, and then processed with an
+average rectiﬁed method by calculating the average
+per second. Next, the MVC measurements of each
+muscle were used to normalize the muscle contrac-
+tion recorded under different conditions (%MVC
+EDC,
+%MVCECU, %MVC FDS and %MVC FCU, respec-
+tively). The recorded force data were then ﬁltered
+with a low-pass ﬁlter at 30 Hz in LabChart v7.1.1
+(AD Instruments Pty. Ltd., Australia). The analysis
+period for both EMG and force plate was during the
+mouse operation (12 min).
+2.4. Statistical analysis
+A two-way repeated analysis of variance (2 × 3
+factorial design) was performed with the 2 pos-
+tures (seated and standing) and 3 time blocks (0,
+30, 60 min) as factors to examine the differences in
+%MVC, vertical compression force, and mouse oper-
+ation parameters (total distance, left click and double
+left click). Post-hoc pairwise Bonferroni-corrected
+comparisons were performed to examine the signiﬁ-
+cant differences between conditions.
+A nonparametric Kruskal–Wallis H test was used
+to examine the differences in body discomfort rating.
+Subsequently, the Friedman test was performed to
+examine the repeated measures of mouse operation
+under each condition. All statistical analyses were
+performed using SPSS version 26.0 software (IBM
+Corp., Armonk, NY). The signiﬁcance level was set
+at /H9251= 0.05. EMG and force data were presented as
+mean ± standard deviation (SD), while body discom-
+fort rating was reported as mean ± standard error
+(SE).
+3. Results
+3.1. EMG amplitude of EDC, ECU, FDS and FCU
+Posture had a signiﬁcant effect (F (1, 10) = 9.086,
+p < 0.05) on the EDC. Although EDC muscle activ-
+ity was signiﬁcantly higher in standing posture for
+all 3 time blocks ( p < 0.05) (Fig. 2), there was no
+signiﬁcant effect on the ECU, FDS, and FCU.
+
+1042 P .Y. Loh et al. / Task variation and microbreaks in muscle fatigue
+Fig. 2. EMG amplitude (%MVC) results of EDC, ECU, FDS, FCU muscles by blocks.
+Fig. 3. Vertical compression force (N) during mouse operation by
+blocks.
+3.2. Vertical compression force during mouse
+operation
+The effect of posture and time block were not
+signiﬁcant on the vertical compression force dur-
+ing mouse operation. Although the average vertical
+compression force during time blocks 1 and 2 were
+similar, time block 3 showed decreased values in
+seated posture and increased values in standing pos-
+ture (Fig. 3).
+3.3. Mouse operation parameters
+Although posture had no signiﬁcant effect on
+the mouse operation parameters, time blocks sig-
+niﬁcantly affected total distance (F(2, 18) = 12.403,
+p < 0.01), left click (F(2, 18) = 7.944, p < 0.05), and
+double left click (F(2, 18) = 11.428,p < 0.01) for both
+postures. The mouse operation parameters show an
+increasing trend from block 1 to block 3 (Fig. 4).
+3.4. Body discomfort rating
+For both seated and standing postures, the body
+discomfort rating of neck, bilateral shoulder, right
+upper arm, right forearm, right wrist, and right hand
+were signiﬁcantly increased at the end of block 3
+(p < 0.05). However, there were no signiﬁcant dif-
+ferences between time blocks. Although most of the
+discomfort ratings showed no signiﬁcant differences
+between postures, the discomfort rating of right hand
+at seated posture was signiﬁcantly higher than that of
+standing posture at block 3 (Table 1).
+4. Discussion
+Biomechanical risk factors such as repetitive
+movement and sustained work posture observed dur-
+ing computer use has been associated to work-related
+musculoskeletal disorders. Ergonomics solutions
+such as task variation and microbreaks are beneﬁ-
+cial in reducing the risk of musculoskeletal disorders
+at workplace and relieving acute muscle fatigue [16,
+22–24]. In this study, we aim to investigate the effects
+of task variation and microbreaks on muscle fatigue
+during mouse operation in simulated computer tasks
+at seated and standing postures.
+
+P .Y. Loh et al. / Task variation and microbreaks in muscle fatigue 1043
+Fig. 4. Mouse operation parameters by blocks: (a) Cursor travel distance (m), (b) Left click and (c) Left double click.
+Table 1
+Body discomfort rating in seated and standing posture
+Seated Standing
+Start Block 1 Block 2 Block 3 Start Block 1 Block 2 Block 3
+Neck 1.1 ± 0.1 1.8 ± 0.4 2.9 ± 0.6 3.9 ± 0.5 1 ± 0 1.7 ± 0.3 2.5 ± 0.4 3.1 ± 0.4 * †
+Right Shoulder 1 ± 0 1.1 ± 0.1 1.2 ± 0.2 1.1 ± 0.1 1 ± 01 ± 01 ± 01 ± 0 †
+Right upper arm 1 ± 01 ± 01 ± 01 ± 01 ± 0 1.1 ± 0.1 1 ± 0 1.1 ± 0.1 * †
+Right forearm 1.2 ± 0.2 2.1 ± 0.5 2 ± 0.5 2.1 ± 0.6 1.1 ± 0.1 1.4 ± 0.3 2.1 ± 0.4 2.5 ± 0.3 * †
+Right wrist 1 ± 0.1 3 ± 0.5 2 ± 0.4 3.3 ± 0.5 1.4 ± 0.3 1.6 ± 0.2 1.7 ± 0.3 2.3 ± 0.5 *
+Right hand 1 ± 0 2.4 ± 0.5 2.3 ± 0.4 3.3 ± 0.6‡ 1 ± 0 1.6 ± 0.4 1.5 ± 0.3 1.7 ± 0.4‡ *†
+Left shoulder 1.3 ± 0.2 1.5 ± 0.3 1.6 ± 0.4 2.2 ± 0.4 1 ± 0 1.4 ± 0.2 2 ± 0.4 1.9 ± 0.3 * †
+Left upper arm 1 ± 0 1.1 ± 0.1 1.1 ± 0.1 1.5 ± 0.4 1 ± 01 ± 0 1.2 ± 0.2 1.2 ± 0.2
+Left forearm 1 ± 0 1.2 ± 0.2 1 ± 0 1.8 ± 0.4 1 ± 0 1.2 ± 0.2 1 ± 0 1.1 ± 0.1
+Left wrist 1 ± 0 1.1 ± 0.2 1.4 ± 0.2 2.3 ± 0.4 1 ± 0 1.2 ± 0.2 1.7 ± 0.5 1.7 ± 0.5
+Left hand 1 ± 0 1.7 ± 0.4 1.9 ± 0.4 2.5 ± 0.6 1 ± 0 1.5 ± 0.3 1.5 ± 0.3 1.5 ± 0.3
+*signiﬁcant changes in seated posture (p < 0.05), †signiﬁcant changes in standing posture (p < 0.05), ‡signiﬁcant difference between postures
+(p < 0.05).
+Although the work time and work intensity of
+computer work such as typing and mouse operation
+often results in muscle fatigue and affects work per-
+formances [6, 12, 22], the EMG results indicated a
+comparatively low amplitude for all four muscles,
+EDC, ECU, FDS, and FCU (Fig. 2). Previous studies
+reported a higher muscle activation of extensors dur-
+ing typing activities [6, 12, 25]. Our results indicated a
+similar trend for extensor and ﬂexor muscles in mouse
+operation at both seated and standing postures. Sub-
+sequently, the intensity of simulated computer tasks
+with focus on mouse operation was about 20% of
+the MVC of targeted muscles (Fig. 2). Therefore, our
+ﬁndings suggest that task variation and microbreaks
+could beneﬁt both seated and standing work postures
+such as to maintain a lower muscle activation and
+thus avoid cumulative muscle fatigue at the end of a
+90-min work time.
+Next, we monitored the amount of applied force
+on the pointing device during mouse operation. Pre-
+vious studies reported different contact forces on the
+pointing device such as grip force and force applied
+on pointing devices during computer work [10, 11].
+Comparatively, our study measured vertical compres-
+sion force on the mouse during simulated work tasks
+and observed a force of about 2 N being applied. We
+hypothesized that continuous computer work may
+lead to a higher applied force on the input devices
+
+1044 P .Y. Loh et al. / Task variation and microbreaks in muscle fatigue
+such as the pointing device due to muscle fatigue.
+However, task variation and microbreaks during the
+90-min work may relieve the cumulative forearm
+muscle fatigue and lessen the applied compression
+force during mouse operation.
+Unexpectedly, the mouse operation performances
+remained similar from block 1 to block 3 for both
+seated and standing work postures. Muscular per-
+formances may be affected by cumulative muscle
+fatigue [26] and may eventually have a negative
+impact on the computer task performances [23]. Fur-
+thermore, our simulated computer tasks were rotated;
+mouse cursor traveled distance and left click indicate
+the total count of point-and-click and click-and-drag
+tasks. The mouse operation performances remained
+similar at both working postures, but they showed
+improvement across the 3 blocks of time. Since we
+randomized both work posture sequence and mouse
+operation tasks assigned to participants, the learning
+effects had minimal impact on these performances.
+Studies suggest that implementation of microbreaks
+not only lead to less musculoskeletal discomfort but
+also improves work efﬁciency and productivity [16,
+27]. This experiment led to a similar conclusion that
+task rotation and microbreaks potentially minimize
+cumulative muscle fatigue.
+Participants performed computer tasks at working
+postures recommended by the ergonomics guide-
+lines. Our results indicate that repetitive low intensity
+work may not result in a distinctive difference in EMG
+amplitude or acute muscle fatigue (Fig. 2); however,
+the body discomfort rating of the neck and right upper
+limbs increased from the start to end of block 3, when
+compared to that of the left upper limbs (Table 1).
+This ﬁnding may be due to the accumulated long
+mouse operation time of 72 min out of the 90 min
+for the three blocks. However, the discomfort rat-
+ing of the upper limb showed no consistent trend in
+both seated and standing postures. Regardless of how
+the tasks were rotated, the vertical compression force
+required for the mouse movements and successful
+performance at each trial might have been demand-
+ing. Since the requirements for the mouse movements
+were increasing due to the rapid development of the
+convenient graphical user interfaces, interventions to
+reduce the upper limb fatigue due to mouse usage
+should be sought.
+The present study had some limitations. Firstly,
+the experiment designs such as young university
+participants and simulated typing and mouse tasks
+may limit the application of the current ﬁnding to
+general computer users. Furthermore, we excluded
+the characteristic differences between genders during
+computer use due to limited number of participants.
+Future studies may need to consider the effects of
+various designs of pointing devices such as a vertical
+mouse or trackball, in combination with task rota-
+tion and microbreaks, on muscle fatigue and vertical
+compression force.
+5. Conclusion
+Despite the limitations, the ﬁndings of the present
+study are meaningful and useful to ofﬁce ergonomics.
+This study demonstrated that task variation and
+microbreaks could beneﬁt computer users by reduc-
+ing cumulative muscle fatigue during long hours of
+computer work at both seated and standing worksta-
+tions.
+Ethical approval
+The study was approved by the Ethics Commit-
+tee of the Faculty of Design, Kyushu University (No.
+302-2).
+Informed consent
+Written informed consent was obtained from all
+participants.
+Conﬂict of interest
+The authors declare that they have no conﬂict of
+interest.
+Acknowledgments
+The authors have no acknowledgments.
+Funding
+This work was supported by JSPS KAKENHI
+grant numbers 18K17969 and 21K17686.
+
+P .Y. Loh et al. / Task variation and microbreaks in muscle fatigue 1045
+References
+[1] Dennerlein JT, Johnson PW. Different computer tasks affect
+the exposure of the upper extremity to biomechanical risk
+factors. Ergonomics. 2006;49(1):45-61.
+[2] Huysmans MA, Ijmker S, Blatter BM, Knol DL, van Meche-
+len W, Bongers PM, et al. The relative contribution of work
+exposure, leisure time exposure, and individual character-
+istics in the onset of arm-wrist-hand and neck-shoulder
+symptoms among ofﬁce workers. Int Arch Occup Environ
+Health. 2012;85(6):651-66.
+[3] Gerr F, Marcus M, Ensor C, Kleinbaum D, Cohen S,
+Edwards A, et al. A prospective study of computer users: I.
+Study design and incidence of musculoskeletal symptoms
+and disorders. Am J Ind Med. 2002;41(4):221-35.
+[4] Gerr F, Marcus M, Monteilh C. Epidemiology of muscu-
+loskeletal disorders among computer users: lesson learned
+from the role of posture and keyboard use. J Electromyogr
+Kinesiol. 2004;14(1):25-31.
+[5] Marcus M, Gerr F, Monteilh C, Ortiz DJ, Gentry E, Cohen
+S, et al. A prospective study of computer users: II. Postural
+risk factors for musculoskeletal symptoms and disorders.
+Am J Ind Med. 2002;41(4):236-49.
+[6] Gerard MJ, Armstrong TJ, Foulke JA, Martin BJ. Effects
+of Key Stiffness on Force and the Development of Fatigue
+While Typing. Am Ind Hyg Assoc J. 2010;57(9):849-54.
+[7] Loh PY , Yeoh WL, Nakashima H, Muraki S. Impact of key-
+board typing on the morphological changes of the median
+nerve. J Occup Health. 2017;59(5).
+[8] Wærsted M, Hanvold TN, Veiersted KB. Computer work
+and musculoskeletal disorders of the neck and upper extrem-
+ity: A systematic review. BMC Musculoskelet Disord.
+2010;11(1):79.
+[9] Wahlstrom J, Svensson J, Hagberg M, Johnson PW. Differ-
+ences between work methods and gender in computer mouse
+use. Scand J Work Environ Health. 2000;26(5):390-7.
+[10] Johnson PW, Hagberg M, Wigaeus Hjelm E, Rempel
+D. Measuring and characterizing force exposure during
+computer mouse use. Scand J Work Environ Health.
+2000;26(5):398-405.
+[11] Eijckelhof BHW, Bruno Garza JL, Huysmans MA, Blat-
+ter BM, Johnson PW, van Die ¨en JH, et al. The effect of
+overcommitment and reward on muscle activity, posture,
+and forces in the arm-wrist-hand regio n - a ﬁeld study
+among computer workers. Scand J Work Environ Health.
+2013;39(4):379-89.
+[12] Lin MI, Liang HW, Lin KH, Hwang YH. Electromyo-
+graphical assessment on muscular fatigue—an elaboration
+upon repetitive typing activity. J Electromyogr Kinesiol.
+2004;14(6):661-9.
+[13] Laursen B, Jensen BR. Shoulder muscle activity in young
+and older people during a computer mouse task. Clin
+Biomech. 2000;15, Supple(0):S30-3.
+[14] Luger T, Bosch T, Veeger D, de Looze M. The inﬂuence of
+task variation on manifestation of fatigue is ambiguous - a
+literature review. Ergonomics. 2014;57(2):162-74.
+[15] Luger T, Bosch T, Hoozemans M, de Looze M, Veeger D.
+Task variation during simulated, repetitive, low-intensity
+work–inﬂuence on manifestation of shoulder muscle
+fatigue, perceived discomfort and upper-body postures.
+Ergonomics. 2015;58(11):1851-67.
+[16] McLean L, Tingley M, Scott RN, Rickards J. Computer
+terminal work and the beneﬁt of microbreaks. Appl Ergon.
+2001;32(3):225-37.
+[17] Mainsbridge CP, Cooley D, Dawkins S, de Salas K, Tong J,
+Schmidt MW, et al. Taking a Stand for Ofﬁce-Based Work-
+ers’ Mental Health: The Return of the Microbreak. Front
+Public Heal. 2020;8:215.
+[18] Bennett AA, Gabriel AS, Calderwood C. Examining
+the interplay of micro-break durations and activities for
+employee recovery: A mixed-methods investigation. J
+Occup Health Psychol. 2020;25(2).
+[19] Hallbeck MS, Lowndes BR, Bingener J, Abdelrahman AM,
+Yu D, Bartley A, et al. The impact of intraoperative micro-
+breaks with exercises on surgeons: A multi-center cohort
+study. Appl Ergon. 2017;60:334-41.
+[20] Mula A. Ergonomics and the standing desk. Work.
+2018;60(2):171-4.
+[21] Le P, Marras WS. Evaluating the low back biomechanics
+of three different ofﬁce workstations: Seated, standing, and
+perching. Appl Ergon. 2016;56:170-8.
+[22] Crenshaw AG, Djupsj ¨obacka M, Svedmark ˚A. Oxygena-
+tion, EMG and position sense during computer mouse work.
+Impact of active versus passive pauses. Eur J Appl Physiol.
+2006;97(1):59-67.
+[23] Balci R, Aghazadeh F. The effect of work-rest schedules
+and type of task on the discomfort and performance of VDT
+users. Ergonomics. 2003;46(5):455-65.
+[24] Galinsky TL, Swanson NG, Sauter SL, Hurrell JJ, Schleifer
+LM. A ﬁeld study of supplementary rest breaks for data-
+entry operators. Ergonomics. 2010;43(5):622-38.
+[25] Quemelo PRV , Vieira ER. Biomechanics and performance
+when using a standard and a vertical computer mouse.
+Ergonomics. 2013;56(8):1336-44.
+[26] Enoka RM, Duchateau J. Muscle fatigue: what, why and
+how it inﬂuences muscle function. J Physiol. 2008;586(Pt
+1):11.
+[27] Buckley JP, Hedge A, Yates T, Copeland RJ, Loosemore M,
+Hamer M, et al. The sedentary ofﬁce: An expert statement
+on the growing case for change towards better health and
+productivity. Br J Sports Med. 2015;49(21):1357-62.

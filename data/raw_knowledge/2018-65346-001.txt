@@ -1,0 +1,1132 @@
+Should I Take a Break? A Daily Reconstruction Study on Predicting
+Micro-Breaks at Work
+Christine Bosch and Sabine Sonnentag
+University of Mannheim
+In this day-reconstruction study, we examined predictors of taking a micro-break (i.e., a short break from
+work). On the basis of a resource-regulation perspective, we proposed that micro-breaks are taken in
+states that ask for resource replenishment, and that such states result from how work is experienced.
+Specifically, we hypothesized that need for recovery and desire for self-reward directly relate to taking
+a micro-break, and that experiences while working (i.e., task aversiveness and satisfaction with task
+performance) indirectly relate to taking a micro-break via need for recovery and desire for self-reward.
+Using a day-reconstruction approach, we collected daily survey data over 1 work week from 120
+individuals. Multilevel modeling showed that experiencing task aversiveness indirectly predicted taking
+a micro-break via desire for self-reward. Need for recovery and experiencing satisfaction with task
+performance were not related to taking a micro-break. Findings suggest that individuals do not take a
+micro-break when needed, but instead do so when wishing to give themselves a reward.
+Keywords: micro-breaks, resources, experiences while working, need for recovery, day reconstruction
+Chatting with a colleague about weekend plans, relaxing for a
+moment, or enjoying a nice cup of coffee—micro-breaks during
+the workday offer a brief period away from current work tasks
+(Kim, Park, & Niu, 2017 ). Micro-breaks are informal and usually
+self-chosen, which means it is up to individuals themselves
+whether or not to take a micro-break from work, and how to spend
+it. Previous research has shown that micro-breaks are associated
+with higher energy levels during the following hour ( Zacher,
+Brailsford, & Parker, 2014 ), buffer negative effects of work de-
+mands on affect ( Kim et al., 2017 ), and relate to job performance,
+work engagement, and off-job recovery experiences ( de Bloom,
+Kinnunen, & Korpela, 2015 ; Kühnel, Zacher, de Bloom, & Ble-
+dow, 2017 ). Despite increasing evidence about these benefits for
+well-being and performance, we know surprisingly little about
+what actually makes individuals take a micro-break from work. A
+deeper understanding of what predicts taking a micro-break, how-
+ever, is important for helping individuals to optimize their break-
+taking behavior and to support organizations in creating environ-
+ments that encourage taking a micro-break at the right moment.
+Building on conservation of resources theory ( Hobfoll, 1989 )
+and earlier research ( Kühnel et al., 2017 ; Zacher et al., 2014 ), we
+take a resource-regulation perspective on micro-breaks. We argue
+that micro-breaks are taken in states that require regulating re-
+sources, and that such states develop from how work is experi-
+enced. For instance, individuals might take a micro-break because
+they long for a rest after struggling with a task. Or, they might take
+that micro-break because they feel proud of having done a good
+job. Accordingly, we study states that call for resource replenish-
+ment to explain why individuals decide to take a micro-break.
+Specifically, we look at need for recovery and desire for self-
+reward as direct predictors of taking a micro-break. Moreover, we
+look at negative and positive experiences while working that
+prompt need for recovery and desire for self-reward. In particular,
+we examine task aversiveness and satisfaction with task perfor-
+mance as indirect predictors to explain whether individuals take a
+micro-break. Task aversiveness captures negative experiences, re-
+flecting how much individuals would prefer not to engage in a task
+(Blunt & Pychyl, 2000 ). Satisfaction with task performance cap-
+tures positive experiences, reflecting how pleased individuals are
+with accomplishing their tasks ( Gabriel, Diefendorff, & Erickson,
+2011). Figure 1 shows our conceptual model. To capture within-
+person fluctuation, we apply the day-reconstruction method ( Kah-
+neman, Krueger, Schkade, Schwarz, & Stone, 2004 ). This retro-
+spective approach enables us to assess momentary experiences,
+states, and behavior without interrupting the natural course of
+behavior.
+Our study contributes to recovery literature in general, and to the
+literature on breaks at work in particular, in three important ways.
+First, by highlighting antecedents of taking a break, we extend the
+current perspective on recovery opportunities. Previous studies
+looked at what happens during breaks (e.g., activities, recovery
+experiences), break characteristics (e.g., length), and how breaks
+relate to well-being and performance (cf., Sianoja, Kinnunen, de
+Bloom, & Korpela, 2015 ). To date, only one explorative study
+This article was published Online First December 27, 2018.
+Christine Bosch and Sabine Sonnentag, Department of Psychology,
+University of Mannheim.
+We thank Laura Venz and Wilken Wehrt for helpful comments on an
+earlier version of this article. The basic ideas and data reported in this
+article were presented at the 18th Conference of the European Association
+of Work and Organizational Psychology, which took place in Dublin,
+Ireland.
+Correspondence concerning this article should be addressed to Christine
+Bosch, Department of Psychology, University of Mannheim, Schloss Eh-
+renhof Ost, D-68131 Mannheim, Germany. E-mail: christine.bosch@uni-
+mannheim.de
+This document is copyrighted by the American Psychological Association or one of its allied publishers.
+This article is intended solely for the personal use of the individual user and is not to be disseminated broadly.
+International Journal of Stress Management
+© 2018 American Psychological Association 2019, Vol. 26, No. 4, 378 –388
+1072-5245/19/$12.00 http://dx.doi.org/10.1037/str0000117
+378
+All rights, including for text and data mining, AI training, and similar technologies, are reserved.
+
+investigated reasons for taking a break for students ( Strongman &
+Burt, 2000 ). Our study thus advances a more holistic understand-
+ing of why and out of which work experiences individuals take
+breaks from work, answering a respective research call by Kühnel
+et al. (2017). In doing so, our study allows insight into motivations
+and expectations that underlie break-taking behavior.
+Second, with desire for self-reward as a potential underlying
+process, we look at a further mechanism relevant for break taking,
+in addition to the obvious need for recovery. So far, recovery
+research adopted a predominantly energy-focused approach to-
+ward breaks ( Zacher et al., 2014 ). With our study, we strengthen a
+broader resource perspective on recovery processes, including
+replenishment of not only energetic but also motivational and
+affective resources (cf., Hunter & Wu, 2016 ). Further, we contrib-
+ute to a more complete picture of the temporal direction underlying
+a need or wish to take a break. Although need for recovery is future
+oriented that is concerned with regaining the ability to face up-
+coming demands, desire for self-reward focuses on appreciating
+past performance.
+Third, by investigating task aversiveness and satisfaction with
+task performance, we focus on how individuals subjectively expe-
+rience attending to their tasks. In doing so, we are able to integrate
+perceptions and appraisals of various demands and resources into
+an overall picture of what it feels like to work. By illustrating how
+this experience relates to motivation, energy, and behavior, we
+contribute to the discussion on examining work from individuals’
+subjective point of view ( Weiss & Rupp, 2011 ).
+Micro-Breaks
+A break from work is a period in the course of a workday during
+which employees shift their attention away from current tasks
+(Hunter & Wu, 2016 ; Jett & George, 2003 ). A micro-break is a
+short break from work that lasts a few minutes and that is informal
+and less structured than, for example, a lunch break ( Sianoja et al.,
+2015). Employees initiate a micro-break themselves or deliberately
+decide to join a micro-break initiated by others. Micro-breaks can
+encompass various kinds of activities, including, for example,
+looking out the window, checking in with a favorite colleague, or
+going for a short walk ( Fritz, Lam, & Spreitzer, 2011 ).
+The recovery literature defines a micro-break as a strategy to
+replenish resources ( Kühnel et al., 2017 ; Zacher et al., 2014 ).
+Resource replenishment is essential for human functioning and
+well-being ( Quinn, Spreitzer, & Lam, 2012 ). An overarching the-
+oretical framework for understanding resource replenishment is
+provided by conservation of resources theory (COR; Hobfoll,
+1989). COR theory is well-established in recovery research ( Son-
+nentag, Venz, & Casper, 2017; Trougakos & Hideg, 2009). It holds
+that individuals strive to protect and acquire resources because
+losing resources is distressing. Thereby, resources are broadly
+characterized as valued objects, conditions, personal characteris-
+tics, and states. To protect and acquire resources, individuals can
+use several strategies. One possibility is to lessen demands, an-
+other is to seek after replenishing activities ( Hobfoll, 1989 ). A
+micro-break enables for both, by offering time away from work
+and by allowing one to focus on preferred activities.
+Direct Predictors of Taking a Micro-Break
+Why do individuals take a micro-break? From a resource-
+regulation perspective, it follows that individuals should take a
+micro-break because their resources are low or threatened ( Hob-
+foll, 1989 ). Thus, we argue that individuals take a micro-break to
+protect or replenish work-relevant resources. Among resources
+particularly relevant for work are energy-related and motivational–
+affective resources ( Quinn et al., 2012 ). For instance, a person
+might need energy to concentrate on a complex task or affective–
+motivational resources to continue after a setback.
+So far, research mostly has investigated breaks as a strategy at
+work to recover energy-related resources ( Trougakos, Hideg,
+Cheng, & Beal, 2014 ; Zacher et al., 2014 ). In line with this
+approach, we argue that need for recovery predicts taking a micro-
+break. Need for recovery describes a state in which individuals
+long for a rest and a timeout from work demands ( van Veldhoven
+& Broersen, 2003 ). It is associated with feelings of overload that
+come along with a temporal unwillingness and perceived inability
+to handle work demands. Typically, need for recovery is experi-
+enced as wanting to be left alone or to relax for a moment ( Sluiter,
+Frings-Dresen, van der Beek, & Meijman, 2001 ). A study by
+Sonnentag and Zijlstra (2006) showed that need for recovery
+fluctuates within individuals and relates to impaired well-being.
+Because a break offers the possibility to take a step back from
+current tasks, to leave work demands behind, and to relax, it
+provides a natural and obvious answer to such a need. In line with
+that, need for recovery has actually been described as the urge
+individuals feel for taking a break ( Demerouti, Taris, & Bakker,
+2007). Consequently, we propose that when individuals have a
+high need for recovery, they are more likely to take a micro-break.
+Hypothesis 1: Need for recovery is positively related to taking
+a micro-break.
+Apart from the opportunity to leave work demands behind, a
+micro-break implies freedom of how to spend the break time
+Figure 1. Conceptual model.
+This document is copyrighted by the American Psychological Association or one of its allied publishers.
+This article is intended solely for the personal use of the individual user and is not to be disseminated broadly.
+379PREDICTING MICRO-BREAKS AT WORK
+All rights, including for text and data mining, AI training, and similar technologies, are reserved.
+
+within the given organizational context. Hence, a micro-break
+offers individuals the possibility to reward themselves with an
+activity they like ( Hunter & Wu, 2016 ), such as texting with their
+friends or enjoying their favorite tea. Because activities individuals
+are fond of have a remunerating character ( Berridge & Krin-
+gelbach, 2008 ), micro-breaks possess the potential to provide
+small but immediate rewards during the workday. Such rewards
+may help recover affective–motivational resources that were de-
+pleted while working ( Hobfoll, 1989 ). We therefore argue that
+individuals not only take a micro-break because they need recov-
+ery, but also because they long for a delight. Thus, we propose a
+desire for self-reward (i.e., a wish to give oneself a reward) as a
+second direct predictor of taking a micro-break.
+Hypothesis 2: Desire for self-reward is positively related to
+taking a micro-break.
+Indirect Predictors of Taking a Micro-Break
+To investigate how work links to micro-breaks, we study
+whether specific experiences related to work result in taking a
+micro-break. Because experiences while working are linked to
+resource levels ( Rivkin, Diestel, & Schmidt, 2018 ), we argue that
+individuals decide to take a micro-break based on whether their
+experiences trigger a need to regulate their resources. In particular,
+we expect that such experiences predict whether individuals feel a
+need for recovery or a desire for self-reward.
+Experiences constitute what it is like to live through a situation
+(Weiss & Rupp, 2011 ). In this study, we differentiate between
+negative and positive experiences while working. To broadly cap-
+ture the relevant experiences, we look at an overall evaluation of
+the various negative and positive experiences related to working
+on the tasks at hand (i.e., task experiences). Task aversiveness and
+satisfaction with task performance provide such overall evalua-
+tions. Specifically, when individuals have negative experiences
+while working on their current tasks, we expect that they wish to
+be relieved from these tasks. Task aversiveness refers to the extent
+to which individuals would prefer not to have to perform a specific
+task ( Blunt & Pychyl, 2000 ). Independently from negative expe-
+riences, we expect positive experiences related to working on tasks
+to yield a positive evaluation of performing. Satisfaction with task
+performance refers to how satisfied individuals are with accom-
+plishing their tasks ( Gabriel et al., 2011 ). Thus, task aversiveness
+and satisfaction with task performance can be understood as eval-
+uative judgments that subsume various affective experiences elic-
+ited by the event of working on the present tasks (cf., Ohly &
+Schmitt, 2015; Weiss & Cropanzano, 1996 ). For example, having
+to work on too many problems simultaneously can make individ-
+uals feel worried or angry ( Ohly & Schmitt, 2015 ), and possibly
+results in task aversiveness. Moreover, finishing a task may entail
+feeling enthusiastic or at rest ( Ohly & Schmitt, 2015 ), possibly
+resulting in satisfaction with task performance. That both types of
+experiences—task aversiveness and satisfaction with tasks perfor-
+mance—indirectly predict the same behavior (i.e., taking a micro-
+break) might seem contradictory at first sight. However, it is
+conceivable that these distinct task experiences can occur in the
+same situation. Individuals might be satisfied with their perfor-
+mance on tasks they experienced as aversive, or might find their
+tasks pleasant, but experience no satisfaction with their perfor-
+mance. For instance, a person might experience administrative
+tasks as aversive, but still feel satisfied with his or her performance
+after having accomplished administrative tasks.
+Task Experiences and Need for Recovery
+We propose that negative task experiences relate to a high need
+for recovery because they consume energy-related resources. In
+particular, when individuals experience a task as aversive, they
+would prefer not to work on it ( Blunt & Pychyl, 2000 ). Thus, the
+way they think, feel, and prefer to act facing that specific task
+interferes with purposeful working behavior ( Schmidt & Neubach,
+2007). To accomplish the task, individuals need to overcome their
+lack of motivation and inner resistance. Also, they need to control
+their impulses and resist distractions from their environment
+(Schmidt & Neubach, 2007 ). Doing so requires mental effort to
+override, suppress, or modify spontaneous cognitions, emotions,
+and behavioral response tendencies, which, in turn, depletes
+energy-related resource levels ( Muraven & Baumeister, 2000 ;
+Schmidt & Diestel, 2012 ). Indeed, diary studies showed that hav-
+ing to exert mental effort at work positively predicted fatigue at the
+end of the workday, and need for recovery in the evening ( Rivkin
+et al., 2018 ; van Hooff & Geurts, 2015 ). Taken together, because
+mental effort is needed to perform aversive tasks, we expect that
+experiencing high levels of task aversiveness is positively related
+to a high need for recovery.
+Hypothesis 3a: Task aversiveness is positively related to need
+for recovery.
+Furthermore, we propose that positive task experiences relate to
+a low need for recovery because they save and fuel energy-related
+resources. Being satisfied with one’s performance comes with the
+perception of being able to successfully execute one’s tasks ( Ga-
+briel et al., 2011 ). Feeling able to successfully complete a task is
+associated with experiencing work as less exhausting ( Schreurs,
+van Emmerik, Notelaers, & De Witte, 2010 ; Xanthopoulou, Bak-
+ker, Demerouti, & Schaufeli, 2007 ). Moreover, experiencing pos-
+itive emotions can strengthen resources by broadening thought–
+action repertoires ( Fredrickson, 2001 ). Hence, we state the
+following:
+Hypothesis 3b: Satisfaction with task performance is nega-
+tively related to need for recovery.
+Integrating our reasoning for task experiences and need for
+recovery, we propose that experiences while working can lead to
+taking a micro-break by eliciting need for recovery. Specifically,
+experiencing tasks as aversive should manifest as a high need for
+recovery by drawing on energetic resources. A high need for
+recovery, in turn, should call for taking a break. Experiencing
+satisfaction with performance, however, should be beneficial for
+energy levels and, thus, negatively relate to taking a micro-break
+via a low need for recovery.
+Hypothesis 4a: Task aversiveness has a positive indirect re-
+lationship with taking a micro-break via need for recovery.
+Hypothesis 4b: Satisfaction with task performance has a neg-
+ative indirect relationship with taking a micro-break via need
+for recovery.
+This document is copyrighted by the American Psychological Association or one of its allied publishers.
+This article is intended solely for the personal use of the individual user and is not to be disseminated broadly.
+380 BOSCH AND SONNENTAG
+All rights, including for text and data mining, AI training, and similar technologies, are reserved.
+
+Task Experiences and Desire for Self-Reward
+We propose that negative task experiences relate to a high desire
+for self-reward. When individuals do not like a task, they have to
+make an effort to keep up motivation and to regulate their asso-
+ciated negative emotions ( Blunt & Pychyl, 2000 ). Rewarding
+oneself is a self-regulatory strategy to reinforce desirable and
+productive behaviors ( Bandura, 1976 ; Manz, 1986 ). It can help
+individuals to enhance their motivation and mood to be able to
+continue with their work. Consequently, we argue that individuals
+wish to compensate for unpleasant, effortful experiences, and to
+give themselves a reward for persevering.
+Hypothesis 5a: Task aversiveness is positively related to de-
+sire for self-reward.
+Likewise, we propose that positive task experiences relate to an
+increased desire for self-reward. When individuals are satisfied
+with how they accomplish their tasks, they probably have the
+feeling of deserving a reward. Giving themselves a reward pro-
+vides individuals with an opportunity to value themselves for
+making progress or attaining goals, and to deliberately enjoy their
+success. Doing so might also help to maintain motivation levels
+and a good mood. We therefore propose that when individuals are
+satisfied with their task performance, they want to capitalize on
+this accomplishment and satisfaction by treating themselves with a
+reward.
+Hypothesis 5b: Satisfaction with task performance is posi-
+tively related to desire for self-reward.
+Again, combining our reasoning for task experiences with desire
+for self-reward, we propose an indirect relationship between ex-
+periences while working and taking a micro-break via desire for
+self-reward. Specifically, experiencing one’s tasks as aversive
+should manifest in a high desire for self-reward by drawing on
+affective–motivational resources. And experiencing satisfaction
+with one’s performance should manifest in a high desire for
+self-reward by eliciting a wish to maintain and protect affective–
+motivational resources. A high desire for self-reward, in turn, can
+be answered by taking a micro-break.
+Hypothesis 6a: Task aversiveness has a positive indirect re-
+lationship with taking a micro-break via desire for self-reward.
+Hypothesis 6b: Satisfaction with task performance has a pos-
+itive indirect relationship with taking a micro-break via desire
+for self-reward.
+Method
+Design and Procedure
+The study included a general survey and a daily survey to be
+completed on five consecutive workdays (Monday to Friday). We
+implemented all surveys online with personalized links sent to
+participants by e-mail. Daily surveys were administered after work
+to avoid interfering with work. During work hours, for instance,
+surveys might have been perceived as a substitute for a micro-
+break or as an additional burden that increases the need or desire
+for a micro-break. To reduce recall biases, we designed the daily
+surveys according to the day-reconstruction method ( Kahneman et
+al., 2004 ).
+The day-reconstruction method ( Kahneman et al., 2004 )i sa n
+approach to retrospectively access momentary experiences by ac-
+tivating the corresponding episodic memory traces. Thereby, par-
+ticipants are first asked to reconstruct a given recent time period by
+dividing it into meaningful sections, so-called episodes. Episodes
+are discrete units with a coherent topic that structure the continual
+stream of experiences ( Trougakos et al., 2014 ). Beginning and
+ending of an episode are subjective. Indications for the transition
+from one episode to another are, for instance, changes in environ-
+ment or activities ( Kahneman et al., 2004 ). One afternoon of an
+employee could, for example, include the episodes team meeting ,
+prepare slides, conference call, and e-mails and planning. Follow-
+ing the reconstruction of episodes, for one or more of these
+episodes, participants are then asked questions about location,
+activities, and interaction partners. These questions provide cues
+that help participants to remember the respective episodes, and to
+reactivate the thoughts and feelings they had. This procedure
+facilitates memory retrieval for answering questions on experi-
+ences from the episode’s perspective ( Hertel & Stamov-Roßnagel,
+2013).
+Because we expected micro-breaks to be more likely after
+having already worked for some hours, our study focused on
+participants’ afternoon at work as the most suitable time period for
+day reconstruction in most jobs. Our procedure included four steps
+that were presented to the participants online. In Step 1, we
+introduced participants to the concept of episodes. We applied
+Kahneman et al.’s (2004) analogy to the continuous series of
+scenes in a film and explained the general idea:
+An episode is a time period that you experience as a natural, self-
+contained unit. Episodes can differ in length and follow close upon
+each other. This implies that all your activities this afternoon belong
+to one of your episodes. To identify episodes, it can help to link them
+to work contents.
+Furthermore, we provided a concrete example of an employee’s
+episodes during an afternoon at work. Specifically, we described
+how a person’s afternoon of writing e-mails and editing trip
+applications, attending the team meeting, preparing documents for
+a supervisor, and, before leaving, clearing the desk and making
+some phone calls, could be categorized into the episodes admin-
+istrative matters , meeting, supervisor, and miscellaneous.
+In Step 2, we introduced the concept of micro-breaks and
+emphasized that micro-breaks in this study should be understood
+as part of an episode and not as an episode per se (i.e., a coffee
+break after a conference call is part of the episode with the
+conference call). We then asked participants to list the episodes of
+their afternoon, labeling them briefly (e.g., conference call with K.).
+In Step 3, we randomly chose one episode out of the listed
+episodes. As for this specific episode, we instructed participants to
+vividly reexperience where they were, whom they were with, and
+what they were doing. Again, we illustrated this step based on the
+example given earlier.
+In Step 4, we measured our direct predictors (i.e., need for
+recovery and desire for self-reward) and indirect predictors (i.e.,
+task aversiveness and satisfaction with task performance), with
+reference to this specific episode. In particular, we asked partici-
+pants if and when they took any micro-breaks during this specific
+This document is copyrighted by the American Psychological Association or one of its allied publishers.
+This article is intended solely for the personal use of the individual user and is not to be disseminated broadly.
+381PREDICTING MICRO-BREAKS AT WORK
+All rights, including for text and data mining, AI training, and similar technologies, are reserved.
+
+episode. For episodes without a micro-break or a micro-break at
+the beginning (e.g., a coffee break before the conference call),
+items on predictors referred to the whole part of the episode
+without a break. For episodes with one or more micro-breaks
+during or at the end (e.g., a coffee break after the conference call),
+the items referred to the part of the episode before the (first)
+micro-break.
+Sample
+We recruited participants from a broad range of occupations and
+organizations in Germany. To do so, we distributed information
+about the study along with a registration link via a press release,
+announcements in online networks, and personal contacts. To
+encourage full participation, we offered an information leaflet on
+workplace recovery and the chance to win one of two e-book
+readers (worth 99 euros each) at the end of the study.
+Overall, 198 individuals registered online. Of these, 175 indi-
+viduals completed our general questionnaire. Among them were
+159 individuals who met our criteria of working full-time in a
+regular job, yielding 80% valid general questionnaires. For the 159
+participants who met the inclusion criteria, we checked whether
+daily surveys were filled in at correct times (i.e., after work on the
+respective day). Also, following Nezlek (2012) who recommended
+that at least two within-person-level units per person should be
+available, we only included participants with at least two valid
+daily survey sets. This decision resulted in a final sample of 120
+participants, that is, 76% of the 159 valid general questionnaires
+could be linked to usable daily survey sets.
+Participants’ age ranged from 20 to 64 years ( M /H1100540.1, SD /H11005
+10.9). The majority were female (71%), held a university degree
+(85%), and were not self-employed (88%). Participants came from
+diverse sectors, such as education and science (18%), industry
+(15%), public administration (14%), health and social services
+(8%), or media (7%). On average, 33% of participants worked
+between 30 and 40 hr per week, 58% worked between 40 and 50
+hr, and the remaining 9% worked more than 50 hr. A large part of
+participants had 5 or more years of experience in their current job
+(60%) and organization (52%). Almost all were nonsmokers (94%)
+and took a lunch break on a regular basis (88%).
+The 120 participants reported a total of 429 days with one
+randomly selected afternoon episode each. Hence, our data are
+hierarchically structured with episodes nested in individuals. Be-
+cause there is one episode per day, our data structure also corre-
+sponds to days nested in individuals. Over the data collection, 20%
+of all participants reported no episode with micro-break, 26%
+reported one episode with a micro-break, 26% reported two epi-
+sodes with micro-breaks, and 20% reported three or more episodes
+with micro-breaks. Among the 429 days reported by all partici-
+pants, 208 days (reported by 96 participants) had a micro-break in
+between or at the end of the episode. Of the 208 micro-breaks, the
+majority lasted between 5 and 15 min (54%), 28% were shorter
+than 5 min, and 17% were longer than 15 min. During most
+micro-breaks, participants ate, drank, or visited the restroom
+(79%). Further common activities encompassed contact with oth-
+ers (44%), relaxation (e.g., looking out of the window; 38%), and
+pursuit of personal interests (e.g., surfing the web; 25%). The
+micro-breaks were predominantly spontaneous (75%) and self-
+initiated (67%).
+Measures
+All items were in German. For items not available in German,
+we applied a translation– back translation procedure ( Brislin,
+1970). Unless specified otherwise, participants responded to items
+on a 5-point Likert-type scale ranging from 1 ( strongly disagree )
+t o5( strongly agree). We assessed demographic information in the
+general questionnaire and our core study variables in the daily
+surveys. Table 1 shows multilevel reliability in terms of episode-
+and person-level /H9251(Geldhof, Preacher, & Zyphur, 2014 ).
+Need for recovery. We measured need for recovery during
+the episode with four items slightly adapted from van Veldhoven
+and Broerson’s (2003) scale, omitting the reference to the after-
+work context. A sample item was “I felt tired.”
+Desire for self-reward. To measure participants’ desire to
+reward themselves during the episode, we adapted the three-item
+subscale for self-reward of the Revised Self-Leadership Question-
+naire ( Houghton & Neck, 2002 ; German translation by Andreßen
+& Konradt, 2007 ). Items were “I had the wish to treat myself with
+something,” “I felt the need to reward myself with something
+special,” and “I wished to reward myself with something I like.”
+Task aversiveness. We generated four items to assess how
+aversive participants experienced working on their tasks during the
+episode. Specifically, we built upon three items on the aversive-
+ness of writing a term paper in the Student Procrastination Scale
+(Solomon & Rothblum, 1984 ). These items were “I really disliked
+Table 1
+Multilevel Descriptive Statistics and Intercorrelations
+Variable
+Grand
+mean
+Person-
+level SD
+Episode-
+level SD
+Person-
+level /H9251
+Episode-
+level /H9251I C C 1234 5
+1. Task aversiveness 1.98 .64 .75 .95 .84 .42 — /H11002.34/H11569/H11569/H11569.53/H11569/H11569/H11569.17/H11569/H11569.06
+2. Satisfaction with task
+performance 3.97 .48 .73 .97 .89 .30 /H11002.48/H11569/H11569— /H11002.40/H11569/H11569/H11569/H11002.01 /H11002.09
+3. Need for recovery 2.27 .64 .80 .96 .83 .40 .65 /H11569/H11569/H11569/H11002.53/H11569/H11569/H11569— .28 /H11569/H11569/H11569.10
+4. Desire for self-reward 1.92 .63 .79 .99 .88 .39 .55 /H11569/H11569/H11569/H11002.53/H11569/H11569/H11569.73/H11569/H11569/H11569— .16 /H11569/H11569
+5. Taking a micro-break a 0.48 .16 .47 — — .10 /H11002.10 /H11002.14 .25 .35 —
+Note. Correlations were computed using uncentered values in a two-level model with Mplus to account for nesting of data. Correlations below the
+diagonal are at the person level ( N /H11005120) and based on daily values aggregated to the person level. Correlations above the diagonal are at the episode
+level ( n /H11005429). ICC /H11005intraclass correlation coefficients (i.e., proportion of person-level variance).
+a Dichotomous variable with 1 /H11005micro-break and 0 /H11005no micro-break.
+/H11569/H11569p /H11021.01. /H11569/H11569/H11569p /H11021.001.
+This document is copyrighted by the American Psychological Association or one of its allied publishers.
+This article is intended solely for the personal use of the individual user and is not to be disseminated broadly.
+382 BOSCH AND SONNENTAG
+All rights, including for text and data mining, AI training, and similar technologies, are reserved.
+
+what I had to do,” “It felt it just took too long working on what I
+was doing,” and “I was not up for what I had to do.” Furthermore,
+we added the item “I did not like what had to be done.”
+Satisfaction with task performance. We used three items to
+assess how satisfied participants were with their performance
+during the episode. One item by Baethge and Rigotti (2013) was “I
+satisfied the personal expectations I have of my performance.” The
+other items were self-generated, “I was content with what I had
+accomplished” and “I did a good job.”
+Taking a micro-break. Participants reported in a multiple-
+choice format whether they had taken (1) no micro-break , (2) a
+micro-break in the beginning , (3) one or more micro-breaks in
+between,o r( 4 ) a micro-break at the end of or immediately after
+the episode. Responses (3) and (4) constituted the episodes with a
+micro-break.
+Construct Validity
+To establish discriminant validity among our variables, we
+conducted multilevel confirmatory factor analyses in Mplus 6.1
+(Muthén & Muthén, 1998 –2010 ) using robust maximum likeli-
+hood (MLR) estimator. Specifically, we included the items of need
+for recovery, desire for self-reward, task aversiveness, and satis-
+faction with task performance. Being a single-item measure, we
+did not include taking a micro-break in the confirmatory factor
+analyses. For the analyses, we did not impose any parameter
+constraints. The four-factor model fit the data as follows: /H9273
+2(71) /H11005
+146.99, p /H11021.001, comparative fit index (CFI) /H11005.98, Tucker–
+Lewis index (TLI) /H11005.97, root mean square error of app-
+roximation (RMSEA) /H11005.05, standardized root mean square resid-
+ual (SRMR[within]) /H11005.06. As in many studies, the sample-size
+sensitive exact fit statistic /H92732 indicates misfit (cf., Hooper,
+Coughlan, & Mullen, 2008 ). Alternatively, more robust fit indices,
+however, suggest a good fit. The commonly applied cutoff values
+for these indices are as follows: CFI and TLI /H11021.95, RMSEA /H11021
+.06, and SRMR /H11021.08 ( Hu & Bentler, 1999 ). In addition, /H9273
+2
+difference tests for model comparison showed that our proposed
+four-factor model fit the data better than the best fitting three-
+factor model, with need for recovery and desire for self-reward as
+one factor, /H9273
+2(74) /H11005771.18, p /H11021.001, CFI /H110050.79, TLI /H11005.74,
+RMSEA /H110050.15, SRMR(within) /H11005.11, Satorra–Bentler scaled
+/H92732(3) /H11005395.67, p /H11021.001; the best fitting two-factor model, with
+need for recovery, desire for self-reward, and task aversiveness as
+one factor, /H92732(76) /H110051326.06, p /H11021.001, CFI /H110050.62, TLI /H11005.55,
+RMSEA /H110050.20, SRMR(within) /H11005.12, Satorra–Bentler scaled
+/H92732(5) /H11005874.75, p /H11021.001; and a one-factor model, /H92732(77) /H11005
+1834.98, p /H11021.001, CFI /H110050.47, TLI /H11005.372, RMSEA /H110050.23,
+SRMR(within) /H11005.15, Satorra–Bentler scaled /H92732(6) /H11005969.17, p /H11021
+.001.
+Analyses
+To account for episodes nested in individuals, we performed
+multilevel path analyses using Mplus 6.1 ( Muthén & Muthén,
+1998 –2010). We tested an indirect-effect model with two parallel
+direct predictors (i.e., need for recovery and desire for self-
+reward), two parallel indirect predictors (i.e., task aversiveness and
+satisfaction with task performance), and one outcome (i.e., taking
+a micro-break). With regard to taking a micro-break as a dichot-
+omous outcome variable, we applied an unconflated multilevel-
+modeling approach (UMM; Preacher, Zyphur, & Zhang, 2010 )
+using a MLR estimator and delta parameterization. The UMM
+approach enabled us to consider the nesting of our data. Specifi-
+cally, it allowed us to disentangle episode- and person-level vari-
+ance components in our episode-level variables and thus to obtain
+results at the episode level that are not conflated (i.e., not affected)
+by any person-level influences. For that purpose, we specified our
+model at the episode level based on the person-mean centered
+variables and at the person level based on the person means of the
+variables. In the following, we only interpret the episode-level
+results because our hypotheses exclusively refer to variations at the
+episode level. Moreover, the UMM approach of taking person
+means as proxies for latent person characteristics yields person-
+level results that are biased toward the episode level ( Preacher,
+Zhang, & Zyphur, 2011 ). To test the confidence intervals of the
+indirect effects proposed in Hypotheses 4 and 6, we applied the
+Monte Carlo bootstrapping method ( Selig & Preacher, 2008 ) with
+20,000 repetitions (i.e., 20,000 iterations of random resampling).
+Results
+Means, standard deviations, intraclass correlation coefficients,
+and intercorrelations between variables are displayed in Table 1 .
+We computed intraclass correlation coefficient values in uncondi-
+tional random coefficient models. Results indicated that 58% to
+90% of the total variance in our study variables was at the episode
+level. Estimates for the direct effects proposed in Hypotheses 1 to
+3 and Hypothesis 5 are depicted in Table 2 , and estimates for the
+indirect effects of Hypotheses 4 and 6 are presented in Table 3 .
+1
+In contrast to Hypothesis 1, need for recovery did not predict
+taking a micro-break at the episode level. Desire for self-reward,
+however, positively predicted taking a micro-break at the episode
+level, supporting Hypothesis 2. Results for odds ratios showed that
+for a one-unit increase in desire for self-reward, the odds of taking
+a micro-break increased by factor 1.44 with a 95% confidence
+interval of [1.07, 1.95], holding all other variables constant. In line
+with Hypotheses 3a and 5a, task aversiveness positively predicted
+need for recovery and desire for self-reward at the episode level.
+Satisfaction with task performance negatively predicted need for
+recovery, but did not predict desire for self-reward at the episode
+level, supporting Hypothesis 3b, but not 5b.
+Regarding the indirect effects, Table 2 shows that at the episode
+level, task aversiveness indirectly related to taking a micro-break
+via an increased desire for self-reward, as proposed in Hypothesis
+6a. There was neither an indirect effect at the episode level of
+satisfaction with task performance via desire for self-reward, nor
+were there indirect effects at the episode level of both indirect
+predictors via need for recovery, providing no support for Hypoth-
+eses 4a, 4b, and 6b.
+1 We also analyzed the study model with additional direct effects of task
+aversiveness and satisfaction with task performance on taking a micro-
+break. Importantly, the pattern of results did not change at the episode
+level. Task aversiveness and satisfaction with task performance showed no
+direct effects on taking a micro-break.
+This document is copyrighted by the American Psychological Association or one of its allied publishers.
+This article is intended solely for the personal use of the individual user and is not to be disseminated broadly.
+383PREDICTING MICRO-BREAKS AT WORK
+All rights, including for text and data mining, AI training, and similar technologies, are reserved.
+
+Discussion
+In this study we investigated direct and indirect predictors of
+taking a micro-break. We found that an increased desire for self-
+reward directly predicted taking a micro-break and that experienc-
+ing task aversiveness indirectly predicted taking a micro-break via
+an increased desire for self-reward. Surprisingly, need for recovery
+and experiencing satisfaction with task performance were not
+related to taking a micro-break.
+Theoretical Implications
+Although earlier research focused on the break itself and its
+outcomes (Hunter & Wu, 2016 ; Rhee & Kim, 2016 ; Sianoja et al.,
+2015), this study investigates what happens before a break. By
+offering insight into why and out of which experiences individuals
+take a micro-break from work, our findings contribute to the
+current recovery literature.
+Our results showed that desire for self-reward can explain why
+micro-breaks are taken. Underlining the value of breaks for regu-
+lating affective and motivational resources, this finding suggests
+that individuals take a micro-break because they feel that they
+deserve a reward. Furthermore, this finding indicates that desire
+for self-reward is a salient state that asks for prompt, active
+fulfillment and that this fulfillment is expected to be actualized
+within a micro-break. By contrast, a high need for recovery seems
+to give individuals no immediate reason for taking a micro-break.
+This finding is surprising because it is contrary to perceptions of
+need for recovery in the research literature ( Demerouti et al.,
+2007), and to Strongman and Burt’s (2000) explorative finding that
+exhaustion is, after hunger and thirst, the most frequent reason
+reported by students for taking breaks. Perhaps need for recovery
+is a less pressing state, which does not require individuals to react
+immediately. Research on fatigue trajectories ( Hülsheger, 2016 )
+has suggested that need for recovery builds up gradually over the
+afternoon. Therefore, it may be easily carried on to subsequent
+episodes. In addition, individuals could doubt that it is realistic to
+fully satisfy a need for recovery within a micro-break. Perhaps
+they expect that replenishing depleted resources requires more
+time, and consequently prefer to finish their tasks early and to
+leave work as soon as possible instead of delaying the end of work
+by taking a break. Above that, if individuals do not expect suffi-
+cient recovery, they could be afraid that pulling themselves to-
+gether after a micro-break might be particularly tough. Hence,
+instead of taking a break, they perhaps prefer answering their need
+for recovery with work-related recovery strategies, such as switch-
+ing to a simple task ( Fritz et al., 2011 ).
+Moreover, our results showed that negative experiences while
+working indirectly explain whether individuals take a micro-break.
+Table 2
+Direct Effects on Need for Recovery, Desire for Self-Reward, and Taking a Micro-Break
+Variable
+Need for recovery Desire for self-reward Taking a micro-break
+Estimate SE 95% CI Estimate SE 95% CI Estimate SE 95% CI
+Person level
+Task aversiveness .46 /H11569/H11569/H11569.08 [.31, .61] .33 /H11569/H11569/H11569.09 [.15, .52]
+Satisfaction with task performance /H11002.39/H11569/H11569/H11569.10 [ /H11002.59, /H11002.19] /H11002.21/H11569 .11 [ /H11002.42, /H11002.00]
+Need for recovery .07 .20 [ /H11002.34, .46]
+Desire for self-reward .44/H11569 .21 [.02, .83]
+Episode level
+Task aversiveness .48 /H11569/H11569/H11569.06 [.34, .59] .21 /H11569/H11569.07 [.08, .34]
+Satisfaction with task performance /H11002.27/H11569/H11569/H11569.06 [ /H11002.40, /H11002.14] .05 .07 [ /H11002.08, .19]
+Need for recovery .16 .17 [ /H11002.17, .48]
+Desire for self-reward .37/H11569 .15 [.06, .67]
+Note. CI /H11005confidence interval. Estimates are unstandardized and result from an overall indirect-effects model.
+/H11569p /H11021.05. /H11569/H11569p /H11021.01. /H11569/H11569/H11569p /H11021.001.
+Table 3
+Indirect Effects in Overall Indirect-Effects Model
+Variable
+Indirect effects via need for recovery
+Indirect effects via desire for
+self-reward
+Estimate SE 95% CI Estimate SE 95% CI
+Person level
+Task aversiveness .03 .09 [ /H11002.15, .22] .14 a .08 [.01, .32]
+Satisfaction with task performance /H11002.02 .08 [ /H11002.19, .14] /H11002.09 .07 [ /H11002.26, .01]
+Episode level
+Task aversiveness .07 .08 [ /H11002.09, .22] .08 a .04 [.01, .15]
+Satisfaction with task performance /H11002.04 .05 [ /H11002.15, .04] .02 .03 [ /H11002.03, .10]
+Note. Estimates are unstandardized and result from an overall indirect-effects model. The left side of the table shows the indirect effects via need for
+recovery; the right side the indirect effects via desire for self-reward. CI /H11005confidence interval computed using the Monte Carlo method ( Selig & Preacher,
+2008).
+a 95% CI does not include zero.
+This document is copyrighted by the American Psychological Association or one of its allied publishers.
+This article is intended solely for the personal use of the individual user and is not to be disseminated broadly.
+384 BOSCH AND SONNENTAG
+All rights, including for text and data mining, AI training, and similar technologies, are reserved.
+
+Specifically, we found that experiencing working on the current
+tasks as aversive is an indirect predictor of taking a micro-break.
+This means that individuals take micro-breaks when they have to
+perform tasks that they would prefer not to engage in. Contrary to
+our hypotheses, positive task experiences seem to not be relevant
+for break-taking. Perhaps satisfaction with task performance can
+have different effects on the desire for self-reward, which offset
+each other, depending on how the satisfaction evolved. For in-
+stance, being satisfied after exhausting yet successful task experi-
+ences could necessitate an external reward, whereas being satisfied
+after a neutral or inherently rewarding task experience might not
+elicit a desire for self-reward.
+Limitations and Future Research
+This study is not without limitations. First, we cannot rule out
+common-method bias because we assessed all constructs with
+self-report measures at the same time ( Podsakoff, MacKenzie, &
+Podsakoff, 2012 ). However, investigating subjective experiences
+prototypically calls for a self-report. For example, only study
+participants themselves can report whether they took a micro-
+break when they looked out of the window or whether they looked
+out of the window to thoroughly reflect on a work-related problem.
+Yet, applying the day-reconstruction method ( Kahneman et al.,
+2004) renders participants’ answers more robust regarding
+common-method bias. Particularly, by asking participants to focus
+on and reexperience a specific episode, susceptibility to state-
+congruent recall biases and blurring of experiences, states, and
+behaviors are reduced ( Bolger, Davis, & Rafaeli, 2003 ; Hertel &
+Stamov-Roßnagel, 2013 ). Indeed, the day-reconstruction method
+yields results that closely correspond to real-time reports of par-
+ticipants ( Kahneman et al., 2004 ).
+Second, our day-reconstruction design focuses on explicit
+micro-breaks that individuals remember when reconstructing an
+episode. Very short micro-breaks or micro-breaks that happen
+unconsciously (e.g., sitting back for a few seconds with eyes
+closed) may have gone unnoticed. Future research hence may want
+to take a different approach toward micro-breaks by using expe-
+rience sampling or experimental designs. Experience sampling
+could help to explore micro-breaks the moment they occur. To
+minimize interruptions in natural behavior through surveys within
+the workday, researchers could use an event-based procedure and
+assess relevant states and experiences after participants have fin-
+ished a micro-break. Another possibility would be to ask partici-
+pants whether they experienced completing a survey as a break or
+as an exhausting or neutral activity, and consider this information
+when analyzing the data. To approach unconscious breaks, re-
+searchers could apply experimental designs that build on methods
+to assess mind wandering (e.g., thought probes or eye-gazed based
+measures; Faber, Bixler, & D’Mello, 2018 ; Krimsky, Forster,
+Llabre, & Jha, 2017 ).
+Third, our study design does not allow for causal conclusions
+about the relationship of our variables. To approach the chrono-
+logical order underlying our hypotheses, we used our survey
+instructions to ensure that the predictors precede a micro-break:
+We asked participants to report task experiences, need for recov-
+ery, and desire for self-reward with reference to the part of the
+episode before the micro-break. For the predictors themselves,
+however, the order is less clear. Although the theoretical reasoning
+(Hobfoll, 1989 ) has suggested the assumed sequence of task ex-
+periences followed by need for recovery and desire for self-reward,
+it might also be that, for example, need for recovery predicts task
+aversiveness. Therefore, we encourage future research to take a
+more holistic perspective and examine cycles of work and breaks
+throughout the workday. Specifically, it could be that work and
+break experiences mutually influence each other: Breaks emerge
+from experiences while working, and shape how employees expe-
+rience subsequent work. Within-workday cross-lagged panel de-
+signs may offer ways to study such cycles.
+Fourth, we did not explicitly examine the processes that cause
+experiences while working to influence levels of work-relevant
+resources. Promising directions for future research include exam-
+ining the role of self-control (i.e., regulating emotions, cognitions,
+behavior; Muraven & Baumeister, 2000 ) with regard to task aver-
+siveness, and the role of self-efficacy (i.e., feeling capable; Ban-
+dura, 2006 ) with regard to satisfaction with task performance.
+Doing so could contribute to a better understanding of how posi-
+tive and negative experiences while working translate into break-
+taking behavior.
+Besides overcoming potential limitations, future research might
+want to examine generalizability across occupations. Our sample
+consisted largely of well-educated individuals working in
+knowledge-intensive jobs. Thus, it remains to be seen to what
+extent our findings generalize to employees with less cognitive and
+more manual, physical jobs ( Sianoja, Syrek, de Bloom, Korpela, &
+Kinnunen, 2018 ). For example, one may speculate that need for
+recovery could be more critical for break taking in physically
+exhausting jobs. Future studies could explore micro-breaks across
+various occupations to find out more about job-specific reasons for
+break taking.
+Further, future research could shed light on boundary conditions
+of taking a micro-break. Particularly with respect to practical
+implications, it is important to better understand what hampers
+taking a micro-break. Obviously, external constraints might limit
+the possibilities of taking a break. For example, individuals might
+not be able to take breaks on days with high workload or little
+autonomy. Besides, more subtle context factors, such as the orga-
+nizational break climate, might influence whether individuals in-
+deed take a break. An organizational climate refers to how indi-
+viduals perceive the organization’s policies, practices, and
+procedures related to a certain topic ( Schneider, Ehrhart, & Macey,
+2013). If individuals are under the impression that breaks in their
+organization are regarded as, for instance, a waste of time or
+weakness, they will probably refrain from taking a break.
+Finally, researchers may also want to consider studying breaks
+using person-centered methods, such as latent class analysis. These
+kinds of approaches would allow one to explore whether there are
+groups of individuals with distinct micro-break behaviors.
+Practical Implications
+This study offers recommendations for individuals’ energy man-
+agement at work. First, our results suggest that individuals do not
+immediately take a break when needed. Given the important ben-
+efits of micro-breaks for energy-related outcomes (e.g., vitality,
+work engagement; Kühnel et al., 2017 ; Zacher et al., 2014 ) and the
+dangers of insufficient recovery during the workday ( de Bloom et
+al., 2015), individuals might be well advised to try not to delay or
+This document is copyrighted by the American Psychological Association or one of its allied publishers.
+This article is intended solely for the personal use of the individual user and is not to be disseminated broadly.
+385PREDICTING MICRO-BREAKS AT WORK
+All rights, including for text and data mining, AI training, and similar technologies, are reserved.
+
+omit taking breaks. Break schedules and rituals can aid in remem-
+bering to take micro-breaks. Also, being mindful (i.e., being aware
+of and attentive to current experiences) fosters individuals’ sensi-
+tivity and sympathy toward themselves (Shapiro, Carlson, Astin, &
+Freedman, 2006 ), and may therefore facilitate thinking of and
+presuming to take micro-breaks. Organizations can support their
+employees in taking timely breaks, as well. Managers could, for
+instance, emphasize that they appreciate breaks as a recovery
+opportunity and serve as role models themselves. Also, providing
+appealing and easily accessible facilities for short rest breaks, such
+as a lounge area, a terrace, or a fresh fruit station, could help to
+increase employees’ awareness of looking after themselves.
+Second, task aversiveness should be counteracted because of its
+negative associations with energy and motivation. To do so, indi-
+viduals may consider crafting their jobs or changing the way they
+perceive their tasks to better fit their needs, values, and abilities
+(Wrzesniewski & Dutton, 2001 ). A simple strategy might be to
+reflect on positive aspects or events at work to direct attention
+away from negative experiences, or at least to keep in mind that
+positive experiences exist as well. Empirical studies show that
+such small mental exercises can foster well-being ( Bono, Glomb,
+Shen, Kim, & Koch, 2013 ). Organizations could think of reducing
+factors that might render task aversiveness more likely, such as
+situational constraints or high workload. Moreover, organizations
+could support their employees in handling task aversiveness by
+encouraging an accepting and relaxed attitude toward negative
+experiences (Lloyd, Bond, & Flaxman, 2013 ). Here as well, man-
+agers could lead by example.
+Conclusion
+With this study, we advanced the existing perspective on breaks
+by providing evidence that experiences while working indirectly
+relate to taking a micro-break via desire for self-reward. In doing
+so, we highlight the importance of considering what happens
+before a break to better understand breaks. Moreover, our study
+points to the day-reconstruction method ( Kahneman et al., 2004 )
+as a useful method for investigating breaks at work without inter-
+rupting the natural course of behavior.
+References
+Andreßen, P., & Konradt, U. (2007). Messung von Selbstführung: Psy-
+chometrische U¨ berprüfung der deutschsprachigen Version des Revised
+Self-Leadership Questionnaire [Measuring self-leadership: Psychomet-
+ric test of the German version of the Revised Self-Leadership Question-
+naire]. Zeitschrift für Personalpsychologie, 6, 117–128. http://dx.doi
+.org/10.1026/1617-6391.6.3.117
+Baethge, A., & Rigotti, T. (2013). Interruptions to workflow: Their rela-
+tionship with irritation and satisfaction with performance, and the me-
+diating roles of time pressure and mental demands. Work and Stress, 27,
+43– 63. http://dx.doi.org/10.1080/02678373.2013.761783
+Bandura, A. (1976). Self-reinforcement: Theoretical and methodological
+considerations. Behaviorism, 4, 135–155.
+Bandura, A. (2006). Guide for constructing self-efficacy scales. In F.
+Pajares & T. Urdan (Eds.), Self-efficacy beliefs of adolescents (pp.
+307–337). Greenwich, CT: Information Age.
+Berridge, K. C., & Kringelbach, M. L. (2008). Affective neuroscience of
+pleasure: Reward in humans and animals. Psychopharmacology, 199,
+457– 480. http://dx.doi.org/10.1007/s00213-008-1099-6
+Blunt, A. K., & Pychyl, T. A. (2000). Task aversiveness and procrastina-
+tion: A multi-dimensional approach to task aversiveness across stages of
+personal projects. Personality and Individual Differences, 28, 153–167.
+http://dx.doi.org/10.1016/S0191-8869(99)00091-4
+Bolger, N., Davis, A., & Rafaeli, E. (2003). Diary methods: Capturing life
+as it is lived. Annual Review of Psychology, 54, 579 – 616. http://dx.doi
+.org/10.1146/annurev.psych.54.101601.145030
+Bono, J. E., Glomb, T. M., Shen, W., Kim, E., & Koch, A. J. (2013).
+Building positive resources: Effects of positive events and positive
+reflection on work stress and health. Academy of Management Journal,
+56, 1601–1627. http://dx.doi.org/10.5465/amj.2011.0272
+Brislin, R. W. (1970). Back-translation for cross-cultural research. Journal
+of Cross-Cultural Psychology, 1, 185–216. http://dx.doi.org/10.1177/
+135910457000100301
+de Bloom, J., Kinnunen, U., & Korpela, K. (2015). Recovery processes
+during and after work: Associations with health, work engagement, and
+job performance. Journal of Occupational and Environmental Medicine,
+57, 732–742. http://dx.doi.org/10.1097/JOM.0000000000000475
+Demerouti, E., Taris, T. W., & Bakker, A. B. (2007). Need for recovery,
+home-work interference and performance: Is lack of concentration the
+link? Journal of Vocational Behavior, 71, 204 –220. http://dx.doi.org/10
+.1016/j.jvb.2007.06.002
+Faber, M., Bixler, R., & D’Mello, S. K. (2018). An automated behavioral
+measure of mind wandering during computerized reading. Behavior
+Research Methods, 50, 134 –150. http://dx.doi.org/10.3758/s13428-017-
+0857-y
+Fredrickson, B. L. (2001). The role of positive emotions in positive
+psychology. The broaden-and-build theory of positive emotions. Amer-
+ican Psychologist, 56, 218 –226. http://dx.doi.org/10.1037/0003-066X
+.56.3.218
+Fritz, C., Lam, C. F., & Spreitzer, G. M. (2011). It’s the little things that
+matter: An examination of knowledge workers’ energy management.
+The Academy of Management Perspectives, 25, 28 –39.
+Gabriel, A. S., Diefendorff, J. M., & Erickson, R. J. (2011). The relations
+of daily task accomplishment satisfaction with changes in affect: A
+multilevel study in nurses. Journal of Applied Psychology, 96, 1095–
+1104. http://dx.doi.org/10.1037/a0023937
+Geldhof, G. J., Preacher, K. J., & Zyphur, M. J. (2014). Reliability
+estimation in a multilevel confirmatory factor analysis framework. Psy-
+chological Methods, 19, 72–91. http://dx.doi.org/10.1037/a0032138
+Hertel, G., & Stamov-Roßnagel, C. (2013). Reconstruction methods: Using
+episodic memory traces to capture experiences at work efficiently. In
+A. B. Bakker & K. Daniels (Eds.), A day in the life of a happy worker
+(pp. 100 –113). New York, NY: Psychology Press.
+Hobfoll, S. E. (1989). Conservation of resources. A new attempt at con-
+ceptualizing stress. American Psychologist, 44, 513–524.
+http://dx.doi
+.org/10.1037/0003-066X.44.3.513
+Hooper, D., Coughlan, J., & Mullen, M. R. (2008). Structural equation
+modelling: Guidelines for determining model fit. Electronic Journal of
+Business Research Methods, 6, 53– 60. Retrieved from www.ejbrm.com
+Houghton, J. D., & Neck, C. P. (2002). The Revised Self-Leadership
+Questionnaire: Testing a hierarchical factor structure for self-leadership.
+Journal of Managerial Psychology, 17, 672– 691. http://dx.doi.org/10
+.1108/02683940210450484
+Hu, L., & Bentler, P. M. (1999). Cutoff criteria for fit indexes in covariance
+structure analysis: Conventional criteria versus new alternatives. Struc-
+tural Equation Modeling, 6, 1–55. http://dx.doi.org/10.1080/
+10705519909540118
+Hülsheger, U. R. (2016). From dawn till dusk: Shedding light on the
+recovery process by investigating daily change patterns in fatigue. Jour-
+nal of Applied Psychology, 101, 905–914. http://dx.doi.org/10.1037/
+apl0000104
+Hunter, E. M., & Wu, C. (2016). Give me a better break: Choosing
+workday break activities to maximize resource recovery. Journal of
+Applied Psychology, 101, 302–311. http://dx.doi.org/10.1037/
+apl0000045
+This document is copyrighted by the American Psychological Association or one of its allied publishers.
+This article is intended solely for the personal use of the individual user and is not to be disseminated broadly.
+386 BOSCH AND SONNENTAG
+All rights, including for text and data mining, AI training, and similar technologies, are reserved.
+
+Jett, Q. R., & George, J. M. (2003). Work interrupted: A closer look at the
+role of interruptions in organizational life. The Academy of Management
+Review, 28, 494 –507. http://dx.doi.org/10.5465/amr.2003.10196791
+Kahneman, D., Krueger, A. B., Schkade, D. A., Schwarz, N., & Stone,
+A. A. (2004). A survey method for characterizing daily life experience:
+The day reconstruction method. Science, 306, 1776 –1780. http://dx.doi
+.org/10.1126/science.1103572
+Kim, S., Park, Y., & Niu, Q. (2017). Micro-break activities at work to
+recover from daily work demands. Journal of Organizational Behavior,
+38, 28 – 44. http://dx.doi.org/10.1002/job.2109
+Krimsky, M., Forster, D. E., Llabre, M. M., & Jha, A. P. (2017). The
+influence of time on task on mind wandering and visual working
+memory. Cognition, 169, 84 –90. http://dx.doi.org/10.1016/j.cognition
+.2017.08.006
+Kühnel, J., Zacher, H., de Bloom, J., & Bledow, R. (2017). Take a break!
+Benefits of sleep and short breaks for daily work engagement. European
+Journal of Work and Organizational Psychology, 26, 481– 491. http://
+dx.doi.org/10.1080/1359432X.2016.1269750
+Lloyd, J., Bond, F. W., & Flaxman, P. E. (2013). The value of psycholog-
+ical flexibility: Examining psychological mechanisms underpinning a
+cognitive behavioural therapy intervention for burnout. Work and Stress,
+27, 181–199. http://dx.doi.org/10.1080/02678373.2013.782157
+Manz, C. C. (1986). Self-leadership: Toward an expanded theory of self-
+influence processes in organizations. The Academy of Management
+Review, 11, 585– 600. http://dx.doi.org/10.5465/amr.1986.4306232
+Muraven, M., & Baumeister, R. F. (2000). Self-regulation and depletion of
+limited resources: Does self-control resemble a muscle? Psychological
+Bulletin, 126, 247–259. http://dx.doi.org/10.1037/0033-2909.126.2.247
+Muthén, L. K., & Muthén, B. O. (1998). Mplus user’s guide (6th ed.). Los
+Angeles, CA: Author.
+Nezlek, J. B. (2012). Multilevel modeling analyses of diary-style data. In
+M. R. Mehl & T. S. Conner (Eds.), Handbook of research methods for
+studying daily life (pp. 357–383). New York, NY: Guilford Press.
+Ohly, S., & Schmitt, A. (2015). What makes us enthusiastic, angry, feeling
+at rest or worried? Development and validation of an affective work
+events taxonomy using concept mapping methodology. Journal of Busi-
+ness and Psychology, 30, 15–35. http://dx.doi.org/10.1007/s10869-013-
+9328-3
+Podsakoff, P. M., MacKenzie, S. B., & Podsakoff, N. P. (2012). Sources of
+method bias in social science research and recommendations on how to
+control it. Annual Review of Psychology, 63, 539 –569. http://dx.doi.org/
+10.1146/annurev-psych-120710-100452
+Preacher, K. J., Zhang, Z., & Zyphur, M. J. (2011). Alternative methods for
+assessing mediation in multilevel data: The advantages of multilevel
+SEM. Structural Equation Modeling, 18, 161–182. http://dx.doi.org/10
+.1080/10705511.2011.557329
+Preacher, K. J., Zyphur, M. J., & Zhang, Z. (2010). A general multilevel
+SEM framework for assessing multilevel mediation. Psychological
+Methods, 15, 209 –233. http://dx.doi.org/10.1037/a0020141
+Quinn, R. W., Spreitzer, G. M., & Lam, C. F. (2012). Building a sustain-
+able model of human energy in organizations: Exploring the critical role
+of resources. The Academy of Management Annals, 6, 337–396. http://
+dx.doi.org/10.5465/19416520.2012.676762
+Rhee, H., & Kim, S. (2016). Effects of breaks on regaining vitality at work:
+An empirical comparison of “conventional” and “smart phone” breaks.
+Computers in Human Behavior, 57, 160 –167. http://dx.doi.org/10.1016/
+j.chb.2015.11.056
+Rivkin, W., Diestel, S., & Schmidt, K.-H. (2018). Which daily experiences
+can foster well-being at work? A diary study on the interplay between
+flow experiences, affective commitment, and self-control demands.
+Journal of Occupational Health Psychology, 23, 99 –111. http://dx.doi
+.org/10.1037/ocp0000039
+Schmidt, K.-H., & Diestel, S. (2012). The relation of self-control demands
+to job strain: The moderating role of organisational commitment.
+Ap-
+plied Psychology, 61, 479 – 497. http://dx.doi.org/10.1111/j.1464-0597
+.2011.00479.x
+Schmidt, K.-H., & Neubach, B. (2007). Self-control demands: A source of
+stress at work. International Journal of Stress Management, 14, 398 –
+416. http://dx.doi.org/10.1037/1072-5245.14.4.398
+Schneider, B., Ehrhart, M. G., & Macey, W. H. (2013). Organizational
+climate and culture. Annual Review of Psychology, 64, 361–388. http://
+dx.doi.org/10.1146/annurev-psych-113011-143809
+Schreurs, B., van Emmerik, H., Notelaers, G., & De Witte, H. (2010). Job
+insecurity and employee health: The buffering potential of job control
+and job self-efficacy. Work and Stress, 24, 56 –72. http://dx.doi.org/10
+.1080/02678371003718733
+Selig, J. P., & Preacher, K. J. (2008). Monte Carlo method for assessing
+mediation: An interactive tool for creating confidence intervals for
+indirect effects [Computer software]. Retrieved from http://quantpsy.org/
+Shapiro, S. L., Carlson, L. E., Astin, J. A., & Freedman, B. (2006).
+Mechanisms of mindfulness. Journal of Clinical Psychology, 62, 373–
+386. http://dx.doi.org/10.1002/jclp.20237
+Sianoja, M., Kinnunen, U., de Bloom, J., & Korpela, K. (2015). Insuffi-
+cient recovery from job stress as a risk factor for poor health and
+well-being. In C. R. Hopkins, U. Kinnunen, & J. de Bloom (Eds.), Job
+stress: Risk factors, health effects and coping strategies (pp. 1–21).
+Hauppauge, NY: Nova Science.
+Sianoja, M., Syrek, C. J., de Bloom, J., Korpela, K., & Kinnunen, U.
+(2018). Enhancing daily well-being at work through lunchtime park
+walks and relaxation exercises: Recovery experiences as mediators.
+Journal of Occupational Health Psychology, 23, 428 – 442. http://dx.doi
+.org/10.1037/ocp0000083
+Sluiter, J. K., Frings-Dresen, M. H. W., van der Beek, A. J., & Meijman,
+T. F. (2001). The relation between work-induced neuroendocrine reac-
+tivity and recovery, subjective need for recovery, and health status.
+Journal of Psychosomatic Research, 50, 29 –37. http://dx.doi.org/10
+.1016/S0022-3999(00)00213-0
+Solomon, L. J., & Rothblum, E. D. (1984). Academic procrastination:
+Frequency and cognitive-behavioral correlates. Journal of Counseling
+Psychology, 31, 503–509. http://dx.doi.org/10.1037/0022-0167.31.4.503
+Sonnentag, S., Venz, L., & Casper, A. (2017). Advances in recovery
+research: What have we learned? What should be done next? Journal of
+Occupational Health Psychology, 22, 365–380. http://dx.doi.org/10
+.1037/ocp0000079
+Sonnentag, S., & Zijlstra, F. R. H. (2006). Job characteristics and off-job
+activities as predictors of need for recovery, well-being, and fatigue.
+Journal of Applied Psychology, 91, 330 –350. http://dx.doi.org/10.1037/
+0021-9010.91.2.330
+Strongman, K. T., & Burt, C. D. B. (2000). Taking breaks from work: An
+exploratory inquiry. The Journal of Psychology: Interdisciplinary and
+Applied, 134, 229 –242. http://dx.doi.org/10.1080/00223980009600864
+Trougakos, J. P., & Hideg, I. (2009). Momentary work recovery: The role
+of within-day work breaks. In S. Sonnentag, P. L. Perrewé, & D. C.
+Ganster (Eds.), Current perspectives on job-stress recovery (pp. 37– 84).
+Bingley, United Kingdom: JAI Press/Emerald.
+Trougakos, J. P., Hideg, I., Cheng, B. H., & Beal, D. J. (2014). Lunch
+breaks unpacked: The role of autonomy as a moderator of recovery
+during lunch. Academy of Management Journal, 57, 405– 421. http://dx
+.doi.org/10.5465/amj.2011.1072
+van Hooff, M. L. M., & Geurts, S. A. E. (2015). Need satisfaction and
+employees’ recovery state at work: A daily diary study. Journal of
+Occupational Health Psychology, 20, 377–387. http://dx.doi.org/10
+.1037/a0038761
+van Veldhoven, M., & Broersen, S. (2003). Measurement quality and
+validity of the “need for recovery scale”. Occupational and Environ-
+mental Medicine, 60 (Suppl 1), i3–i9. http://dx.doi.org/10.1136/oem.60
+.suppl_1.i3
+This document is copyrighted by the American Psychological Association or one of its allied publishers.
+This article is intended solely for the personal use of the individual user and is not to be disseminated broadly.
+387PREDICTING MICRO-BREAKS AT WORK
+All rights, including for text and data mining, AI training, and similar technologies, are reserved.
+
+Weiss, H. M., & Cropanzano, R. (1996). Affective Events Theory: A
+theoretical discussion of the structure, causes and consequences of
+affective experiences at work. In B. M. Staw & L. L. Cummings (Eds.),
+Research in organizational behavior (Vol. 18, pp. 1–74). London, Eng-
+land: Elsevier Science/JAI Press.
+Weiss, H. M., & Rupp, D. E. (2011). Experiencing work: An essay on a
+person-centric work psychology. Industrial and Organizational Psy-
+chology: Perspectives on Science and Practice, 4, 83–97. http://dx.doi
+.org/10.1111/j.1754-9434.2010.01302.x
+Wrzesniewski, A., & Dutton, J. E. (2001). Crafting a job: Revisioning
+employees as active crafters of their work. Academy of Management
+Review, 26, 179 –201. http://dx.doi.org/10.5465/amr.2001.4378011
+Xanthopoulou, D., Bakker, A. B., Demerouti, E., & Schaufeli, W. B.
+(2007). The role of personal resources in the job demands-resources
+model. International Journal of Stress Management, 14, 121–141. http://
+dx.doi.org/10.1037/1072-5245.14.2.121
+Zacher, H., Brailsford, H. A., & Parker, S. L. (2014). Micro-breaks matter:
+A diary study on the effects of energy management strategies on occu-
+pational well-being. Journal of Vocational Behavior, 85, 287–297.
+http://dx.doi.org/10.1016/j.jvb.2014.08.005
+Received December 3, 2017
+Revision received August 8, 2018
+Accepted August 12, 2018 /H18546
+This document is copyrighted by the American Psychological Association or one of its allied publishers.
+This article is intended solely for the personal use of the individual user and is not to be disseminated broadly.
+388 BOSCH AND SONNENTAG
+All rights, including for text and data mining, AI training, and similar technologies, are reserved.

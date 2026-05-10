@@ -1,0 +1,911 @@
+ORIGINAL RESEARCH
+published: 11 June 2020
+doi: 10.3389/fpubh.2020.00215
+Frontiers in Public Health | www.frontiersin.org 1 June 2020 | Volume 8 | Article 215
+Edited by:
+Danijela Gasevic,
+Monash University, Australia
+Reviewed by:
+Yuke Tien Fong,
+Singapore General
+Hospital, Singapore
+Sok King Ong,
+Ministry of Health, Brunei
+*Correspondence:
+Casey Peter Mainsbridge
+casey.mainsbridge@utas.edu.au
+Jiajin Tong
+tongttong@163.com
+Specialty section:
+This article was submitted to
+Occupational Health and Safety,
+a section of the journal
+Frontiers in Public Health
+Received: 01 April 2020
+Accepted: 11 May 2020
+Published: 11 June 2020
+Citation:
+Mainsbridge CP , Cooley D, Dawkins S,
+de Salas K, Tong J, Schmidt MW and
+Pedersen SJ (2020) Taking a Stand for
+Ofﬁce-Based Workers’ Mental Health:
+The Return of the Microbreak.
+Front. Public Health 8:215.
+doi: 10.3389/fpubh.2020.00215
+T aking a Stand for Ofﬁce-Based
+Workers’ Mental Health: The Return
+of the Microbreak
+Casey Peter Mainsbridge 1*, Dean Cooley 2, Sarah Dawkins 3, Kristy de Salas 4,
+Jiajin Tong 5*, Matthew Wade Schmidt 6 and Scott J. Pedersen 1
+1 School of Education, Launceston, TAS, Australia, 2 School of Education, Ballarat, VIC, Australia, 3 Tasmanian School of
+Business and Economics, Hobart, TAS, Australia, 4 School of Technology, Environments, and Design, Hobart, TA S, Australia,
+5 School of Psychological and Cognitive Sciences, Beijing Ke y Laboratory of Behavior and Mental Health, Beijing, China,
+6 School of Health Sciences, Hobart, TAS, Australia
+There is evidence that movement-based microbreaks can impr ove the cardiovascular
+health of desk-based employees, but their effect on mood states is yet to be investigated.
+As daily work tasks can potentially result in the loss of phys ical and psychological
+resources, the objective of this study was to measure the effect of movement microbreaks
+during formal work time on mood states. In a randomized-cont rolled pilot study
+with repeated measures (baseline, post-test, washout) of s elf-reported job stress and
+mood states (fatigue and vigor), police ofﬁcers ( N = 43) were exposed to movement
+microbreaks during work hours. A multivariate signiﬁcant d ifference between groups
+was noted after the intervention period. Further analysis r evealed that the experimental
+group reported a latent reduction in job-related stress after the 3-months washout period.
+Although the study was conducted with a small sample, our pre liminary ﬁndings suggest
+that interrupting sedentary work with movement microbreak s may have beneﬁcial
+effects on employee mental health. The implications of move ment microbreaks for
+mitigating work-related stress of ﬁrst responders, includ ing police, is discussed, along
+with directives for future research.
+Keywords: occupational health, mental health, microbreaks, stress, fatigue, vigor, prolonged sitting
+INTRODUCTION
+Technology in the workplace has altered the pace, intensity, eﬃciency, and duration of oﬃce-based
+work. The advent of internet and devices such as smart phones (
+1) has led to changes in working
+practices such as 24-h access, teleworking, hot desking, and ﬂexitime ( 2, 3). One unintended
+outcome of these changes is reduced opportunity for physical mo vement at work, which has
+resulted in prolonged periods of sitting at work, particularly i n desk-based roles. The ﬂow on
+eﬀect is a concomitant rise in cumulative trauma disorders (C TD) (4). CTD are a range of health
+complaints such as stress, pain, mood swings, and fatigue that underpin more serious diseases.
+Research indicates that CTD have negative long-term eﬀects on health status ( 5–8). Moreover,
+the changes in workﬂow due to technology advances has seen th e loss of the microbreak ( 9). The
+microbreak is a short, informal break which can occur spontan eously throughout the workday
+(10, 11). Microbreaks are associated with reducing the incidences o f CTD ( 4) because the break is
+taken in response to a perceived loss of a resource, such as an in ability to maintain attention or
+change in mood state ( 12). Microbreaks therefore provide an opportunity to improve percept ions
+of stress and mood state in desk-based workers. The aim of thi s study was to reintroduce the
+microbreak back into desk-based work to determine its eﬀect o n workers’ aﬀective states.
+
+Mainsbridge et al. The Return of the Microbreak
+Employees can experience job-related stress due to a range
+of stressors such as excessive or undue work demands,
+management of their own work responsibilities, tasks of their
+own, and pressure to meet objectives (
+13). Subsequently,
+employees can suﬀer from personal diﬃculty, strain, anxiety,
+and worry in attempts to countering such stressors. In a study
+(
+14) composed of government, private, and non-government
+organizations, employees reported high work demands, low-
+control over work situations, eﬀort-reward imbalance relat ed to
+working conditions, and management style were the primary
+causes of work-related stress (
+15). Stress emanating from work
+can contribute to psychological distress, physical, and ment al
+illness ( 16–18). It is generally acknowledged by employers and
+employees that stressful work environments at times can be
+unavoidable. Consequently, organizations implement a rang e of
+therapeutic interventions to aid employees to recover from wo rk
+demands and creating healthy work-life balance. A strategy from
+such programs is the use of work breaks as a key to combatting
+work stress (
+15).
+Apart from CTD, work stress can also be manifested through
+physical and emotional responses, which negatively impact upon
+psychological factors such as mood. Mood can be measured using
+ﬁve negative states; “tension-anxiety, ” “depression-deje ction, ”
+“anger-hostility, ” “fatigue-inertia, ” “confusion-bewi lderment, ”
+and one positive state, “vigor-activity” (
+19). Each state has
+a bi-directional relationship or hedonic ﬂexibility princi ple,
+indicating employees can change their mood by engaging in a
+range of activities or by changing their environments (
+20). For
+example, sunshine and higher temperatures made travel mood
+more positive and relaxed for vehicle and public transport user s
+but led to negative mood for cycling and walking commuters
+in three diﬀerent Swedish cities (
+21). Conversely, an inability to
+maintain the ideal mood state has been associated with stres s
+(22, 23) and adverse health symptomology ( 24, 25).
+Following the hedonic ﬂexibility principle, mood states impact
+on employees’ choices of activities. Speciﬁcally, employees u se
+their mood as a resource ( 26, 27). When employees feel
+good, they can endure tasks which they ﬁnd tedious, such
+as completing repetitive work tasks. When employees ﬁnd
+themselves feeling mentally fatigued, they can swap and eng age
+in diﬀerent activities which can alter their mood. Low energy -
+based activities that incorporate movement and physical acti on
+are associated with a range of mood alterations. For example,
+interrupting occupational sitting by standing and walking wit hin
+the workplace to talk to a colleague is associated with a
+corresponding elevation in positive moods (
+12, 28–30). Similarly,
+a brief session of yoga in the workplace resulted in a reductio n in
+the negative mood state of fatigue, and a concurrent increas e in
+employee’s positive mood state of vigor ( 31). Increasing energy
+expenditure activities also reﬂect the hedonic ﬂexibility pr inciple
+with one daily 15-min session of aerobic exercise resulting
+in attenuated mood states for anger and hostility, as well as
+depressive symptomology (
+32). A more comprehensive Bosster
+Break intervention (including aerobic exercises, strengt hening
+exercises, and ﬂexibility exercises) resulted in reports of reduced
+stress, increases in enjoyment and health awareness, facili tated
+behavior change, and enhanced workplace social interaction
+(33). Comparably, changes of the work environment also
+are associated with mood alterations. For instance, univers ity
+students who physically moved to view a ﬂowery meadow
+roof scene, compared to a concrete scene, reported improved
+attention, attention control, and vigor (
+11). These ﬁndings
+provide evidence to suggest that a change to the environment
+by including some form of movement has a positive eﬀect on
+employees’ mood states, speciﬁcally reversing negative mood
+states to be more positive.
+Despite these positive associations, there are shortcomings
+when applied to workplace settings. Primarily interventions a nd
+approaches to date have incorporated movement breaks into
+the workday by means of a single break and for a continuous
+period of time (such as 15 min). In some cases, this might not be
+possible in all workplaces, such as in call centers, with emerge ncy
+contact response employees, reception and ﬁrst point of contact
+employees, information technology employees, air traﬃc cont rol
+employees, and occupations that are performed primarily
+through a computer. Moreover, the use of traditional forms of
+physical activity exclude non-leisure time exercisers. There is
+some evidence that non-leisure time exercisers are willing to
+engage in non-exercise physical activity (NEPA). In a series o f
+studies (
+34–39) of Tasmanian government employees classiﬁed
+as non-leisure time exercisers, elected to incorporate into h ourly
+prompted microbreaks throughout a normal workday. In these
+studies, employees engaged in movement microbreaks were
+operationally deﬁned as low-intensity, short-duration, NEP A.
+NEPA were comprised of movements that allowed incorporation
+into the normal daily work routine. For example, standing up
+from a seated position to take a telephone call; or taking the stairs,
+rather than taking the elevator, to attend a meeting. Althou gh
+participation was voluntary, once in the study, employees had
+hourly prompted software installed on their work computers to
+take a micro-movement break. Employees were able to self-select
+the type of movement, the duration, and repetitions. Results
+revealed high adherence and compliance rates over 13 weeks
+(
+37, 39). Moreover, the samples self-reported increases in daily
+energy expenditure ( 36), and perceptions of quality of life ( 38);
+with associated reductions in blood pressure ( 34, 35). These
+results suggest that NEPA might also be associated with chang es
+in mood state, especially in a population that rejects traditio nal
+forms of leisure time exercise.
+The focus of this study was to investigate if microbreaks
+comprised of regular, low-dose NEPA, would alter desk-
+based employees’ mood states and perceptions of job-related
+stress. In particular, we were interested in the mood states
+of vigor and fatigue as there is evidence that participation in
+physical activity is associated with increases and decrease s,
+respectively (
+34–39). We were also interested to explore if
+the movement microbreaks would ameliorate perceptions
+of stress associated with work tasks. Based on a lack of
+literature related to the impact of low-dose, movement
+microbreaks on measures of mental health status, in this
+pilot study we tested the null hypothesis that regular
+movement microbreaks would not signiﬁcantly change
+desk-based employees’ mood states and perceptions of
+organizational stress.
+Frontiers in Public Health | www.frontiersin.org 2 June 2020 | Volume 8 | Article 215
+
+Mainsbridge et al. The Return of the Microbreak
+METHOD
+Research Design
+We conducted a pilot quasi-experimental, ﬁeld-based, repeated
+measures (pre-intervention, post-intervention, washout)
+research design with random assignment with replacement
+to an experimental or control group. The experimental group
+received the movement microbreak software (
+39) on their
+work computers for 13 weeks during the intervention period.
+Both groups were followed for an additional 13 weeks after
+the intervention was removed from the experimental group
+(washout period).
+Participants
+The participants of this study were identiﬁed within the
+Tasmanian Department of Police and Emergency Management
+(TDPEM). Policing environments are diverse, with stressors
+emanating from a combination of danger, ambiguity, human
+misery, and death, yet also involve stressors such as ineﬀect ive
+workplace organizational structures and operational process es
+such as shift work, excessive overtime and poor communicatio n
+(
+40, 41). Unsurprisingly, police employees disproportionally
+experience poorer mental and physical health than the general
+population (
+41, 42). With a mission to deliver policing services
+to build a safe, secure, and resilient Tasmania, the TDPEM
+understood that many of their employees spend a considerable
+amount of their time sitting isolated in front of desktop
+computers and sought an opportunity to engage them in
+improving their workplace mental health.
+Participants for this ﬁeld-based, randomized-control pilot
+study were selected from a state-wide population of TDPEM
+employees. The structure of this organization included 70
+Police stations spread across the state, each varying in size
+and infrastructure. All police employees were contacted by th e
+TDPEM occupational health and safety oﬃcer through email.
+The email contained health information about prolonged bouts
+of sitting and an invitation to use the intervention designe d
+by the research team to prompt seated employees to stand up
+every hour to engage in a self-selected movement microbreak .
+The researchers received a 25 per cent positive return ( N =
+91). To adequately power the study, we selected a stratiﬁed
+sample with equal representation from the employment regions
+of the organization based on the percentage of desk-based
+employees speciﬁc to that region. We deemed that a medium
+eﬀect size would be meaningful for each dependent variable.
+A priori calculations for adequate participant numbers were
+set with power at 0.80, and α at 0.05, for a planned medium
+eﬀect ( d = 0.25), which indicated a total sample size of 76 was
+deemed suﬃcient.
+From the initial number ( N = 91) pool, the research team
+applied selection criteria; (1) full-time employee with primar ily
+desk-based job responsibilities being available to complete t he
+study requirements; (2) used a personal computer with interne t
+access to perform work; (3) classiﬁed as a non-exerciser (<30 min
+of exercise per week for a period of 3 months), were prepared
+to engage in behavior change (
+43); (4) were deemed medically
+healthy via a PAR-Questionnaire ( 44) to perform the self-
+selected, movement microbreaks suggested by the software; and
+TABLE 1 | Participant demographic data.
+Gender (N = 43) Age (years) Weight (kg) Height (cm) BMI
+Female (n = 32) 41.69 (12.07) 72.69 (13.82) 164.09 (6.68) 26.98 (4.71)
+Male (n = 11) 44.27 (6.84) 98.27 (17.73) 178.45 (3.64) 30.80 (5.01)
+Values are means (standard deviations).
+(5) available for a 6-months study including baseline, post-t est
+(after 13 weeks) and washout (after 26 weeks) data collectio n
+points. This screening excluded 48 employees because of their
+inability to meet all the selection criteria (ethics #H0010 875).
+After the application of selection criteria, 43 employees
+(32 females and 11 males; mean age = 42.52 ± 10.89) were
+included in the study and subjected to randomization softwa re
+to select the experimental groups. All excluded participants
+were informed of the reasons for non-selection into the stud y
+and were provided with the intervention at the conclusion of
+the study. Types of occupations included in this investigatio n
+were receptionist, administrative support, call center, fore nsic
+analysis, community liaison, media liaison, transcription, and
+tech support. Demographic data were all electronically self-
+reported during work hours ( Table 1), as were the data collected
+on the scales for the dependent variables described below. A
+ﬂow diagram for invitation to participate, group, allocation, and
+follow up is presented in Figure 1.
+Measures
+To assess the impact of the workplace intervention on
+participants’ mood states and self-reported job stress, two
+measures were employed electronically: a Police Stress
+Questionnaire (
+45) and the Proﬁle of Mood States (POMS)
+inventory (19).
+Police Stress Questionnaire
+Stress was measured using the Police Stress Questionnaire (
+45).
+This 40-item self-report questionnaire contains two subsca les:
+operational stressors relating to job content, such as ﬁeld
+work; and organizational stressors relating to job context , such
+as clerical work. The Police Stress Questionnaire is scored
+as a cumulative sum for each subscale, with higher scores
+reﬂecting greater perceived stress during work. In this pilot
+study only the organizational stress subscale (PSQ-Org) was
+employed, as the population of interest were administrative
+and not involved in police operational duties (i.e., arrests,
+foot and traﬃc patrols, special operations teams). To measure
+perceived organizational stress derived from environmenta l
+sources, participants responded to 20 items regarding their
+experience of stress at work over the past 3 months on
+a 7-point Likert scale anchored from (1) “no stress at all”
+to (7) “a lot of stress.” Individual items were summed for
+the PSQ-Org and reported as mean and standard deviation.
+Example items included “too much computer work” and
+“If you are sick or injured your co-workers seem to look
+down on you.” The original authors reported acceptable
+coeﬃcients for validity ( r2 values ranging from 7 to 22%) and
+internal reliability ( α = 0.92) for the PSQ-Org (
+45). In the
+Frontiers in Public Health | www.frontiersin.org 3 June 2020 | Volume 8 | Article 215
+
+Mainsbridge et al. The Return of the Microbreak
+FIGURE 1 | Consort ﬂow diagram of invitation to participate, group, all ocation and follow-up.
+present study, the internal consistencies for perceived stre ss
+were 0.93, 0.92, and 0.94 for the three data collection time
+points, respectively.
+Proﬁle of Mood States (POMS) Inventory
+Two of the subscales of the POMS inventory are related to
+changes in mood or feelings of energy: the energy-speciﬁc
+Frontiers in Public Health | www.frontiersin.org 4 June 2020 | Volume 8 | Article 215
+
+Mainsbridge et al. The Return of the Microbreak
+vigor-activity (POMS-Vigor: n = 8 items) subscale for positive
+mood, and the fatigue-inertia (POMS-Fatigue: n = 7 items)
+subscale to measure negative mood ( 24, 46, 47). Participants
+completed these two subscales presented individually on 5-poin t
+Likert-type scales (0 = “Not at all” to 5 = “Extremely, ”). Items
+were summed separately for each subscale and reported as
+means and standard deviations. Higher scores indicate high er
+levels of the mood states (e.g., energy-speciﬁc vigor-activ ity and
+fatigue-inertia) that participants experienced during work h ours
+over the past week. We selected the stem, “In the last 7 days”
+rather than a shorter time period because we were interested i n
+assessing if the intervention had a sustainable eﬀect on mood
+states rather than transient eﬀects. Suitable measures of in ternal
+consistency reliability ( α > 0.80) and concurrent validity ( α >
+0.74) have been previously reported for these POMS subscales
+(
+46, 47). In the present study, the internal consistencies for
+both subscales were acceptable (POMS-Fatigue = 0.96 for both
+baseline and post-test, and 0.97 for the washout test; and POMS -
+Vigor = 0.94 for baseline and 0.95 for both post-test and
+washout test).
+PROCEDURES
+Pre-intervention Phase
+The research team conducted an orientation session with all
+participants. The purpose of this session was to discuss using
+the movement microbreak intervention during work hours.
+Baseline data collection and experimental group allocation for
+our ﬁeld-based trial were also accomplished during this sess ion.
+During the orientation session participants were informed of
+possible health eﬀects associated with prolonged sitting at
+work and provided strategies for interrupting sitting during
+the workday. The last portion of the session was dedicated to
+trialing the movement microbreak software. Some participant s
+asked questions about being away from their computer, or
+what to do during meetings and video conferences. These
+participants were reassured that movement microbreak prompts
+were just prompts and engaging in the healthy behavior
+suggestions during work was an individual discretion. Ther e
+were no restrictions placed on frequency or intensity during
+the prompted hourly microbreaks. Once all questions were
+answered, baseline data were collected through a digital we b-
+based survey tool. Average time to complete the online survey
+was 12 ± 2.34 min.
+After baseline data were collected participants were randoml y
+assigned with replacement to either an experimental group
+(n = 17; 82% Female; MeanAge= 40.18 ± 12.94 years) who had
+the intervention installed on their work computers, with nex t
+day implementation; or a control group ( n = 26; 70% Female;
+MeanAge = 43.77 ± 9.44 years) who continued to work as normal.
+All participants were asked not to make any changes to other
+aspects of their lifestyle during the 26-weeks experimental pe riod
+such as starting any other new exercise programs, well-being
+strategies, or fad diets. Those participants randomly assign ed to
+the control group were informed that they would receive the
+intervention once the six-month study period was over.
+Intervention Phase
+The intervention involved a prompting sequence to encourage
+participants to rethink their decision to remain seated after
+60 min of computer work. The prompt was a small window
+that appeared in the lower right hand of the computer screen
+indicating that 60 min of continual computer work had elapsed,
+and the microbreak screen was going to initiate. At this point ,
+participants could choose to engage the microbreak selection
+sequence immediately; or postpone the sequence once for 15 min.
+At the end of this 15-min interval, the microbreak selection
+sequence screens covers the employee’s entire computer scree n
+preventing the continuance of computer work. This screen
+displays until participants complete a movement microbreak of
+their choice (e.g., chair squats) and record their progress. At this
+point, the hostage screen disengages, and participants can acce ss
+their working screen(s). The decision for an hourly prompt time
+was based on national guidelines for oﬃce employees (
+48).
+The microbreak selection screen contained 65 diﬀerent NEPA
+choices (e.g., stair climb, stork stand, walking), with dig ital video
+coaching. All participants were informed during the orientat ion
+session that the decision on type of activity, duration, and
+intensity was an individual choice. However, the prompt was
+passive in delivery during the ﬁrst 3 months (in that participant s
+did not need to engage in responding to the system), thereby
+forcing participants to engage with the intervention on an
+hourly basis. During the 13-weeks intervention period, each
+movement microbreak was date/time stamped by the software
+once employees recorded their progress (activity speciﬁc—eit her
+in terms of the number of repetitions or duration in seconds).
+This daily progress could be optionally viewed by participants a s
+bar graphs, measured in caloric expenditure and non-sedentar y
+time, at the end of each movement microbreak sequence. On
+average, aggregate daily use of the software self-reported b y the
+experimental group was 7.21 ± 2.56 times per workday.
+Post Intervention Phase
+After the 13-week intervention period baseline measures
+were repeated and reported as post-test data. At this time,
+the movement microbreak software was removed from all
+computers. After a second 13-weeks period (washout) the
+baseline measures were repeated once more.
+Data Analysis
+To examine if there were signiﬁcant diﬀerences in predicting
+the three dependent variables (vigor, fatigue, & organizati onal
+stress) between experimental and control groups at post-test an d
+after the washout period, we conducted a one-way multivariat e
+analysis of variance (MANOV A) after controlling for baseline
+scores, age, and gender. Signiﬁcant multivariate ﬁndings w ere
+followed up with univariate ANOV A procedures including
+simple main eﬀects and independent sample t-tests for post hoc
+analysis. A priori alpha levels were set at 0.05 for all inferential
+tests of signiﬁcance. Due to the pilot nature of this investig ation
+and the underpowered sample size, to control against type 2
+error eﬀect sizes ( η2 and Cohen’s d statistic) were reported for
+the appropriate statistical analyses. All data were analyzed u sing
+PASW version 18.0 (
+49).
+Frontiers in Public Health | www.frontiersin.org 5 June 2020 | Volume 8 | Article 215
+
+Mainsbridge et al. The Return of the Microbreak
+TABLE 2 | Descriptive statistics for the control and experimental gr oups across
+time.
+Variable Group Baseline Post-test Washout
+Experimental 2.23 (1.11) 2.40 (1.08) 2.12 (1.06)*
+Perceived stress
+Control 2.66 (1.13) 2.59 (1.10) 3.03 (1.23)
+Experimental 3.17 (0.88) 3.62 (0.61) 3.38 (0.70)
+Vigor
+Control 2.81 (0.86) 2.89 (0.93) 2.89 (0.91)
+Experimental 1.93 (0.70) 1.67 (0.47) 1.85 (0.66)
+Fatigue
+Control 2.32 (1.06) 2.35 (1.08) 2.40 (1.17)
+Values are Likert scale means (standard deviations). Group mean difference (*p < 0.05).
+RESUL TS
+The multivariate, mixed design analysis suggested a signiﬁ cant
+between-group diﬀerence at post-test (Wilk’s? = 0.79,
+multivariate F(3,34) = 3.09, p = 0.04, η2 = 0.21), but not
+at washout (Wilk’s? =0.85, multivariate F(3,34) = 2.08, p =
+0.12, η2 = 0.16). To examine the function of the movement
+microbreak intervention, we further compared group diﬀerenc es
+at each time point on each outcome variable. We proceeded with
+three separate univariate ANOV A using a 2 (group: experimental,
+control) X 3 (time: baseline, post-test, washout) mixed desi gn
+ANOV A separately for the three dependent variables (PSQ-Org,
+POMS-Fatigue, and POMS-Vigor).
+In predicting perceived stress (PSQ-Org), the ANOV A results
+showed a signiﬁcant interaction between group and time
+after controlling for age and gender, F(2,78) = 4.21, p =
+0.02, η2 = 0.10. Follow-up analysis revealed no signiﬁcant
+diﬀerences between the groups for baseline and the post-test
+(d = 0.36 ± 0.36 & 0.21 ± 0.35, t = 1.02 & 0.60, p >
+0.10), but a signiﬁcant diﬀerence between groups during the
+washout test ( d = 0.85 ± 0.38, t = 2.23, p = 0.03), with a
+medium eﬀect size ( Cohen’s d = 0.77, 95% CI = 0.14∼1.40).
+Thus, we rejected our null hypothesis that police oﬃcers
+allocated to desk-based duties who interrupted their occupational
+sitting would not experience a reduction in self-reported str ess
+stemming from their organizational environment, compared
+to their colleagues who maintained their normal desk-based
+occupational patterns.
+Univariate analyses for mood proﬁle changes revealed no
+signiﬁcant interactions between group and time for fatigue
+(POMS-Fatigue), F(2,78) = 1.39, p = 0.25, η2 = 0.04, or for
+vigor (POMS-Vigor), F(2,78) = 1.92, p = 0.15, η2 = 0.05, after
+controlling for baseline, age, and gender. Group mean diﬀerences
+for the three dependent variables are indicated in Table 2.
+DISCUSSION
+Our pilot study ﬁndings indicated that desk-based employees
+engaged in desk-based work who were exposed to sustained and
+regular prompts to complete low dose NEPA (i.e., microbreaks)
+demonstrated a signiﬁcant interaction between job-relate d stress
+and the mood states of vigor and fatigue. The directional
+movement of these three combined dependent variables in the
+experimental group over time indicates that perceptions of str ess
+and mood states can be positively aﬀected by using targeted
+movement microbreaks designed to instigate interruptions t o
+sitting posture, and then have employees engage in some form
+of physical activity. This multivariate analysis suggested that
+both stress and mood variables have a possible inﬂuence on
+the other. Despite being pilot in nature and being low in
+power, this novel ﬁnding requires further exploration. With n o
+previous literature to refer to within this experimental desi gn
+it is diﬃcult to speculate on the meaning of this multivariate
+ﬁnding. Nonetheless, previous research in the workplace has
+acknowledged the inter-relationship between stress, depre ssion,
+and anxiety, and the various eﬀects these variables can have o n
+health broadly (
+15). Thus, we followed this analysis with separate
+univariate analysis.
+Our novel ﬁnding has implications for the health of desk-
+based workers who suﬀer from stress and negative mood
+states (
+50). Workplace stress can adversely impact components
+of mood states such as anxiety, fatigue, and depression,
+thus decreasing stress in the workplace may improve mood
+over the long-term possibly leading to employees feeling
+positive (
+50). Cautiously, it would appear that our microbreak
+strategy signiﬁcantly decreased job-related stress compar ed to
+their counterparts who maintained their regular occupationa l
+sitting habits. Notwithstanding, changes in perceptions of s tress
+are not easily realized through short-term, non-therapeuti c
+interventions ( 51–53). Thus, our intervention strategy oﬀers
+the ﬁrst evidence that organizational stress can possibly be
+attenuated by having desk-based workers take a break from
+their tasks to engage in some self-determined movement acti vity.
+Second, despite the evidence that employees’ probability of
+signing up and adhering to workplace programs is related to
+prior exercise habits, time costs, taste for ﬁtness, conﬁdenc e,
+and positive attitude toward ﬁtness (
+54, 55) our intervention
+realized a positive outcome for adherence and compliance
+in a non-exercising population. We argue that this result
+was achieved by having movement break activities that were
+self-determined, oﬃce-appropriate, did not require specialize d
+equipment or a change of clothing, and were short in duration.
+This ﬁnding has potential implications for the design of
+future workplace health and wellbeing studies, especially thos e
+which target individuals who are most likely to experience
+the largest eﬀect as a result of initiating a movement-based
+program (
+56, 57).
+There are some notes of caution for the stress-related resul ts
+reported in this study. The use of a self-report to determine
+perceptions of stress rather than a biological measure is open t o
+subjective error (
+58). For example, some individual Likert scale
+items had standard deviations >2. Moreover, the stem for each
+item on the inventory directed participants to think about str ess
+in the previous 3 months ( 45). There are memory and positivity-
+bias issues with using self-recall data ( 59). Although diﬀerent in
+regard to time (immediate vs. recall) a biological measure taken at
+the time of the microbreak would have provided an instantaneous
+Frontiers in Public Health | www.frontiersin.org 6 June 2020 | Volume 8 | Article 215
+
+Mainsbridge et al. The Return of the Microbreak
+measure of how participating in NEPA microbreaks not only
+aided in oﬀsetting the physical eﬀects of prolonged sitting but
+also had a concomitant eﬀect of stress. We would suggest that
+future designs use a measure of salivary cortisol to determi ne a
+more precise interpretation of eﬀect. Such evidence would reduce
+the subjectivity of our ﬁndings and allow for the generalization of
+our data toward the development of targeted workplace policies
+and practices.
+Despite the multivariate interaction of the three dependent
+variables, when measured independently both mood state
+variables did not exhibit signiﬁcant diﬀerences between gro ups
+across time points. A possible explanation for the non-interaction
+is the high reactivity of mood to environmental and personal
+experiences and the possible latency associated with change
+in mood (
+20, 59). For example, mood state is inﬂuenced
+by many diﬀerent factors (i.e., time of day, presence of
+others, hunger) and hence a single measure of mood proﬁle
+on any given day or time might have been confounded
+by an immediate reaction present in the environment not
+measured in this study. Moreover, during the washout period,
+the change to environment (e.g., prompted microbreaks)
+initiated by the software had ceased for participants, so
+it could be somewhat expected that once the prompt had
+ceased, any beneﬁt to mood would also stop. The use of
+a mood diary (
+60, 61) in combination with the current
+study design could potentially counter this limitation for
+future research.
+Similarly, there is debate about the various methods used
+to measure mood (
+62, 63). It is acknowledged that from
+both a physiological and cognitive standpoint that accuratel y
+and consistently capturing valid and reliable data can be
+biased toward emotionally salient information that reﬂect s one’s
+emotional state at that present moment (
+61). Whilst arguments
+that self-report instruments are acceptable for measuring ce rtain
+psychological states such as mood and stress ( 64), objective
+measures (e.g., biomarkers such as cortisol) might provide amore
+immediate temporal link to participation in microbreaks and
+changes in mood states.
+Overall, our pilot study provides preliminary evidence for
+the consideration of ‘old wine in a new bottle’ policy, the
+return of microbreaks to workﬂow (
+65). Moreover, designing
+microbreaks to include regular, low-dose, movement-based
+activities to help improve or sustain employees’ health. Such
+a policy would be advantageous in that it would be inclusive
+of more technology into the workplace, increased changes to
+work, while providing a mechanism to maintain good mental
+health. In this study, the advent of regular movement-based
+microbreaks during work hours resulted in a self-reported
+latent decrease in job-related stress. We suggest to furthe r
+evaluate this ﬁnding that future ﬁeld-based work include a
+washout period and be conducted for longer duration (e.g.,
+>6 months). Finally, a comment on the use of persuasive
+technology driven behavior change. Future ﬁeld-based resea rch
+should be mindful that persuasive technologies can suﬀer from
+a lack of adoption (
+66, 67), particularly during work hours.
+One reason for this can be attributed to a lack of theoretical
+understanding of human behavior change that these technologies
+are being developed to impact upon. If technologists engage
+with theory, for example the Behavior Change Wheel (BCW)
+(
+68) to inform the content and process within their technology,
+this would improve its suitability for the target behaviors. The
+BCW describes a methodology by which intervention designers
+can systematically examine the behaviors the intervention aims
+to target. BCW then has recommendations for target audience s
+to enhance engagement, eﬃcacy, opportunity and motivation
+(
+68). Our method, while not informed by the BCW, reﬂects
+this approach. If technical developers incorporate some of
+the elements of our method into their technology designed
+to change target behaviors, they are likely to increase the
+robustness of the technology and its capacity to achieve its g oal
+of behavior change.
+DATA AVAILABILITY STATEMENT
+The raw data supporting the conclusions of this article will be
+made available by the authors, without undue reservation.
+ETHICS STATEMENT
+The studies involving human participants were reviewed and
+approved by Tasmania Social Sciences Human Research
+Ethics Committee, reference number H0018075. The
+patients/participants provided their written informed consent to
+participate in this study.
+AUTHOR CONTRIBUTIONS
+SP , DC, and CM conceived the presented idea, carried out the
+experiment, collected the data for this study, and took the le ad in
+writing the manuscript. SP , DC, CM, SD, KS, and JT developed
+the theory and performed the calculations and analysis of the
+data. SP , DC, CM, and JT veriﬁed the statistical and analytical
+methods. SD, KS, MS, JT , SP , DC, and CM contributed to
+the interpretation of the results. SP , DC, and CM wrote the
+manuscript with support from SD, KS, and MS. SP , DC, CM, and
+SD contributed to the ﬁnal version of the manuscript. All authors
+discussed the results and commented on the manuscript design
+and presentation, provided critical feedback and helped shape the
+research, analysis, and manuscript.
+FUNDING
+This research submitted was partially funded by a Tasmanian
+Government Healthy at Work grant.
+ACKNOWLEDGMENTS
+The authors of this manuscript acknowledge The Tasmanian
+Department of Police and Emergency Services organisation fo r
+allowing access to various worksites and employees.
+Frontiers in Public Health | www.frontiersin.org 7 June 2020 | Volume 8 | Article 215
+
+Mainsbridge et al. The Return of the Microbreak
+REFERENCES
+1. Jayantha W, Oladinrin O. Evaluating the eﬀect of new working prac tices
+on oﬃce space usage in Hong Kong . J Corp Real Estate. (2019) 21:346–66.
+doi: 10.1108/JCRE-06-2019-0030
+2. Clemes SA, O’ connell SE, Edwardson CL. Oﬃce workers’ objective ly measured
+sedentary behaviour and physical activity during and outside working hours. J
+Occup Environ Med. (2014) 56:298–303. doi: 10.1097/Jom.0000000000000101
+3. Haynes BP , Fawcett W, Rigby D. The interaction of activity,
+space and cost variables in oﬃce workstation sharing. J
+Corp Real Estate . (2009) 11:38–51. doi: 10.1108/146300109109
+40543
+4. McLean L, Tingley M, Scott RN, Rickards J. Computer terminal
+work and the beneﬁt of microbreaks . Appl Ergon. (2001) 32:225–37.
+doi: 10.1016/S0003-6870(00)00071-5
+5. Biddle S, Bennie J, Bauman A, Chau J, Dunstan D, Owen N, et al. To o much
+sitting and all -cause mortality: is there a causal link? BMC Public Health.
+(2016) 16:635. doi: 10.1186/s12889-016-3307-3
+6. Chandola T , Brunner E, Marmot M. Chronic stress at work and
+the metabolic syndrome: prospective study. BMJ. (2006) 332:521–5.
+doi: 10.1136/bmj.38693.435301.80
+7. Mcdonald B, Janssen X, Kirk A, Patience M, Gibson Am. An integrat ive,
+systematic review exploring the research, eﬀectiveness, adoption ,
+implementation, and maintenance of interventions to reduce seden tary
+behaviour in oﬃce workers. Int J Environ Res Public Health . (2018) 15:E2876.
+doi: 10.3390/Ijerph15122876
+8. Ren X, Yu B, Lu Y , Zhang B, Hu J, Brombacher A. LightSit: an unobtru sive
+health-promoting system for relaxation and ﬁtness microbreaks at work .
+Sensors. (2019) 19:2162. doi: 10.3390/s19092162
+9. Ajunwa I, Crawford K, Schultz J. Limitless work surveillance . Calif L Review .
+(2017) 105:735. doi: 10.15779/Z38BR8MF94
+10. Henning R, Sauter SL, Salvendy G, Krieg EF Jr. Microbreak length,
+performance, and stress in a data entry task. Ergonomics. (1989) 32:855–64.
+doi: 10.1080/00140138908966848
+11. Lee KE, Williams KJ, Sargent LD, Williams NS, Johnson KA. 40-sec ond green
+roof views sustain attention: the role of micro breaks in attention restoration.
+J Environ Psychol. (2015) 42:182–9. doi: 10.1016/j.jenvp.2015.04.003
+12. Jett QR, George JM. Work interrupted: a closer look at the role of
+interruptions in organisational life . Acad Manage Rev. (2003) 28:494–507.
+doi: 10.5465/amr.2003.10196791
+13. Stranks J. Stress at Work: Management and Prevention . Massachusetts, MA:
+Elsevier Butterworth-Heinemann. (2015).
+14. Fritz C, Ellis AM, Demsky CA, Lin B, Guros F. Embracing work
+breaks: recovering from work stress . Organ Dyn. (2013) 42:274–80.
+doi: 10.1016/j.orgdyn.2013.07.005
+15. Bhui K, Dinos S, Galant-Miecznikowska M, de Jongh B, Stans feld
+S. Perceptions of work stress causes and eﬀective intervention s in
+employees working in public, private and non-governmental organisati ons:
+a qualitative study. BJPsych Bull. (2016) 40:318–25. doi: 10.1192/pb.bp.115.0
+50823
+16. Chandola T , Heraclides A, Kumari M. Psychobiological biomarkers
+of workplace stressors . Neurosci Biobehav Rev. (2010) 35:51–7.
+doi: 10.1016/j.neubiorev.2009.11.005
+17. Eskelinen L, Toikkanen J, Tuomi K, Mauno I, Nygard CH, Ilmarinen J .
+Symptoms of mental and physical stress in diﬀerent categories of munic ipal
+work. Scand J Work Environ Health. (1991) 17:82–6.
+18. Nieuwenhuijsen K, Bruinvels D, Frings-Dresen M. Psychosoci al work
+environments and stress-related disorders, a systematic review . Occup Med.
+(2010) 60:277–86. doi: 10.1093/occmed/kqq081
+19. Ekman P , Davidson RJ. (eds.). Series in Aﬀective Science. The Nature of
+Emotion: Fundamental Questions. Oxford University Press (1994).
+20. Ettema D, Friman M, Olssen LE, Garling T. Season and weather eﬀec ts
+on travel-related mood and travel satisfaction . Front Psychol. (2017) 8:140.
+doi: 10.3389/fpsyg.2017.00140
+21. Chennaoui M, Arnal PJ, Sauvet F , Leger D. Sleep and exercise : a reciprocal
+issue. Sleep Med Rev. (2015) 20:59–72. doi: 10.1016/j.smrv.2014.06.008
+22. Evangelista AL, Santos EMM, do Socorro Maciel M, Bocalini DS, Rica RL,
+Costa EF , et al. Associations of quality of life, physical activity and mood states
+in women with breast cancer treated with curative intent . Appl Res Qual Life.
+(2016) 11:445–59. doi: 10.1007/s11482-014-9373-8
+23. Barbosa-Leiker C, Kostick M, Lei M, McPherson S, Roper V , Ho ekstra
+T , et al. Measurement invariance of the perceived stress scale and lat ent
+mean diﬀerences across gender and time . Stress Health. (2013) 29:253–60.
+doi: 10.1002/smi.2463
+24. Bergouignan A, Legget KT , De Jong N, Kealey EH, Groppel J, Chris J , et al.
+Eﬀect of frequent interruptions of prolonged sitting on self-perceiv ed levels
+of energy, mood, food cravings and cognitive function . Int J Behav Nutr Phys
+Act. (2016) 13:113. doi: 10.1186/s12966-016-0437-z
+25. Riley KE, Park CL. How does yoga reduce stress? A systematic revie w of
+mechanisms of change and guide to future inquiry. Health Psychol Rev. (2015)
+9:379–96. doi: 10.1080/17437199.2014.981778
+26. Taquet M, Quoidbach Y A, Desseilles M, Gross JJ. Hedonism and t he choice
+of everyday activities . Proc Natl Acad Sci USA. (2016) 113:201519998.
+doi: 10.1073/pnas.1519998113
+27. Jaﬀery A, Edwards MK, Loprinzi PD. Randomised control interven tion
+evaluating the eﬀects of acute exercise on depression and mood proﬁ le:
+solomon experimental design . Mayo Clinic Proc. (2017) 92:480–1.
+doi: 10.1016/j.mayocp.2016.12.017
+28. Hobfoll SE. Conservation of resources. A new attempt at concept ualising
+stress. Am Psychol. (1989) 44:513–24. doi: 10.1037/0003-066X.44.3.513
+29. Hobfoll SE. The inﬂuence of culture, community, and the nested- self in
+the stress process: advancing conservation of resources theory . Appl Psychol.
+(2001) 50:337–421. doi: 10.1111/1464-0597.00062
+30. Sonnentag S, Binnewies C, Mojza EJ. Staying well and engag ed when demands
+are high: the role of psychological detachment . J Appl Psychol. (2010) 95:965–
+76. doi: 10.1037/a0020032
+31. Yoshihara K, Hiramoto T , Oka T , Sudo C, Kubo N. Eﬀect of 12 weeks of yoga
+on the somatisaion, psychological symptoms, and stress-related biomarkers of
+healthy women. Biopsychosoc Med. (2014) 8:1. doi: 10.1186/1751-0759-8-1
+32. Taylor WC, King, KE, Shegog R, Paxton RJ, Evans-Hudnall GL, R empel
+DM, et al. Booster break in the workplace: participants’ perspectives
+on health-promoting work breaks . Health Educ Res. (2013) 28:414–25.
+doi: 10.1093/her/cyt001
+33. Mainsbridge CP , Ahuja K, Williams A, Bird M-L, Cooley D,
+Pedersen SJ. Blood pressure response to interrupting workplace
+sitting time with non-exercise physical activity . J Occup
+Environ Med. (2018) 60:769–74. doi: 10.1097/JOM.0000000000
+001377
+34. Mainsbridge CP , Cooley D, Pedersen SJ. The eﬀect of an e-hea lth intervention
+designed to reduce prolonged occupational sitting on mean arterial pre ssure.
+J Occup Environ Med. (2014) 56:1189–94. doi: 10.1097/JOM.00000000000
+00243
+35. Pedersen SJ, Cooley D, Mainsbridge CP. An e-health interven tion designed
+to increase energy expenditure by reducing prolonged occupational s itting
+habits. Work. (2014) 49:289–95. doi: 10.3233/WOR-131644
+36. Cooley D, Pedersen SJ, Mainsbridge CP. Assessment of a workplac e
+intervention to reduce prolonged occupational sitting time . Qual Health Res.
+(2013) 24:90–101. doi: 10.1177/1049732313513503
+37. Mainsbridge CP , Cooley D, Fraser SP , Pedersen SJ. A workplace
+intervention designed to interrupt prolonged occupational sittin g: self-
+reported perceptions of health from a cohort of desk-based employees
+over 26 weeks . Int J Workplace Health Manage. (2016) 9:221–37.
+doi: 10.1108/IJWHM-01-2015-0005
+38. Cooley D, Pedersen SJ. A pilot study of increasing nonpurposeful movement
+breaks at works as a means of reducing prolonged sitting . J Environ Public
+Health. (2013) 2013:128376. doi: 10.1155/2013/128376
+39. Lagestad P , van den Tillaar R. A comparison of training and physic al
+performance of police students at the start and at the end of a
+three-year police education . J Strength Cond Res. (2014) 28:1394–400.
+doi: 10.1519/JSC.0000000000000273
+40. Tang TL, Hammontree ML. The eﬀects of hardiness, stress, and lif e stress on
+police oﬃcers’ illness and absenteeism. Public Pers Manage . (1992) 21:493–
+510. doi: 10.1177/009102609202100406
+41. MacMillan F , Karamacoska D, El Masri A, McBride KA, Steiner GZ, C ook
+A, et al. A systematic review of health promotion intervention studi es in
+the police force: study characteristics, intervention design a nd impacts on
+Frontiers in Public Health | www.frontiersin.org 8 June 2020 | Volume 8 | Article 215
+
+Mainsbridge et al. The Return of the Microbreak
+health. J Occup Environ Med. (2017) 4:913–23. doi: 10.1136/oemed-2017-
+104430
+42. Marcus B, Rakowski W, Rossi J. Assessing motivational read iness
+and decision making for exercise . Health Psychol. (1992) 11:257–61.
+doi: 10.1037/0278-6133.11.4.257
+43. Shephard RJ. PAR-Q, canadian home ﬁtness test and exercise a lternatives. J
+Sports Med. (1988) 5:185–95. doi: 10.2165/00007256-198805030-00005
+44. McCreary D, Thompson M. Development of two reliable and valid
+measures of stressors in policing: the operational and organisatio nal
+police stress questionnaires . Int J Stress Manage. (2006) 13:494–518.
+doi: 10.1037/1072-5245.13.4.494
+45. Fink A, Eckhardt M, Jones J, Kruse D, Ryan C, Zerwic J. Psychome tric
+properties of three instruments to measure fatigue with myocardial
+infarction. West J Nurs Res . (2010) 32:967–83. doi: 10.1177/01939459103
+71320
+46. Wood C, Magnello M, Jewell T. Measuring vitality. J R Soc Med . (1990).
+80:486–9. doi: 10.1177/014107689008300803
+47. Commonwealth Government of Australia. Guidance Note for the Prevention
+of Occupational Overuse Syndrome in Keyboard Employment. National
+Occupational Health and Safety Commission.1996. Canberra, ACT:
+Australian Government Publishing Service.
+48. Norusis M. Statistical Package for Social Science. Chicago, IL: SPSS Inc. (1986).
+49. Toker S, Biron M. Job burnout and depression: unravelling their t emporal
+relationship and considering the role of physical activity. J Appl Psychol.(2012)
+97:699–710. doi: 10.1037/a0026914
+50. van der Klink J, Blonk R, Schene A, V an Dijk F. The beneﬁts of
+interventions for work-related stress. Am J Public Health. (2001) 91:270–7.
+doi: 10.2105/AJPH.91.2.270
+51. McNair DM, Lorr M, Droppleman LF. Proﬁle of Mood States. San Diego:
+Educational and Industrial Testing Service. (1981).
+52. Abraham JM, Feldman R, Nyman JA, Barleen N. What factors
+inﬂuence participation in an exercise-focused, employer-based w ellness
+program? Inquiry. (2011) 48:221–41. doi: 10.5034/inquiryjrnl_48.
+03.01
+53. King AC, Taylor CB, Haskell WL, DeBusk RF. Identifying strat egies
+for increasing employee physical activity levels: ﬁndings from the
+Stanford/Lockheed exercise survey . Health Educ Q. (1990) 17:269–85.
+doi: 10.1177/109019819001700304
+54. Pringle A, Parnell D, Zwolinsky S, Hargreaves J, McKenna J. Eﬀec t of a health-
+improvement pilot programme for older adults delivered by a professional
+football club: the burton albion case study. Soccer Soc . (2014) 15:902–18.
+doi: 10.1080/14660970.2014.920625
+55. Zwolinsky S, McKenna J, Pringle A, Widdop P , Griﬃths C. Physic al activity
+assessment for health: eﬃcacious use of a single-measure item. Public Health.
+(2015) 129:1630–6. doi: 10.1016/j.puhe.2015.07.015
+56. Ogden J, Mtandabari T. Examination of stress and changes in mo od
+and health related behaviours. Psychol Health . (1997) 12:289–99.
+doi: 10.1080/08870449708407406
+57. Lucas RE. Reevaluating the strengths and weaknesses of self -report measures
+of subjective wellbeing. In: Diener E, Oishi S, Tay L, editors. Handbook of
+Well-being. Salt Lake City, UT: DEF Publishers (2018). p. 1–12.
+58. Horiuchi M, Endo J, Akatusuka S, Uno T , Hasegawa, T , et al. Inﬂu ence
+of forest walking on blood pressure, proﬁle of mood states and stress
+markers from the viewpoint of aging . J Aging Gerontol. (2013) 1:9–17.
+doi: 10.12974/2309-6128.2013.01.01.2
+59. Caldeira C, Chen W, Chan L, Pham V , Chen Y , Zheng K. Mobile apps fo r
+mood tracking: an analysis of features and user reviews . AMIA Annu Symp
+Proc. (2017) 495–504.
+60. Yetton BD, Revord J, Margolls S, Lyubomirsky S, Seitz AR. Cogn itive and
+physiological measures in well-being science: limitations and lesso ns. Front
+Psychol. (2019) 10:1630. doi: 10.3389/fpsyg.2019.01630
+61. Desment PMA, V astenburg MH, Romero N. Mood measurement with pick-
+a-mood: review of current methods and design of a pictorial self-report s cale.
+J Des Res. (2016) 14:241–79. doi: 10.1504/JDR.2016.079751
+62. Lucas G. Gut thinking: the gut microbiome and mental health
+beyond the head . Microb Ecol Health Dis. (2018) 29:1548250.
+doi: 10.1080/16512235.2018.1548250
+63. Spector PE. Method variance in organisational research: tru th or urban
+legend. Organ Res Methods. (2006) 9:221–32. doi: 10.1177/1094428105284955
+64. Synder CR, Smith TW. Symptoms as self-handicapping strategies: t he virtues
+of old wine in a new bottle. In: Wery G, Mirels HL, editors. Integrations of
+Clinical and Social Psychology. New York: Oxford University Press (1982). p.
+314–21.
+65. Orji R, Moﬀatt K. Persuasive technology for health and wellne ss: state-
+of-the-art and emerging trends . Health Informatics J. (2018) 24:66–91.
+doi: 10.1177/1460458216650979
+66. Fogg BJ. Creating persuasive technologies: an eight-step d esign process. In:
+Proceedings of the 4 th International Conference on Persuasive Technology.
+Claremont, CA. (2009). p. 44. doi: 10.1145/1541948.1542005
+67. Michie S, van Stralen MM, West R. The behaviour change wheel: a new
+method for characterising and designing behaviour change inte rventions.
+BMC Implement Sci. (2011) 6:42. doi: 10.1186/1748-5908-6-42
+68. Michie S, Atkins L, West R. Book Review: The behaviour cha nge wheel: a guide
+to designing interventions. Canadian Physician Leadersh J. (2015) 2:26–27.
+Conﬂict of Interest: The authors declare that the research was conducted in the
+absence of any commercial or ﬁnancial relationships that could be c onstrued as a
+potential conﬂict of interest.
+Copyright © 2020 Mainsbridge, Cooley, Dawkins, de Salas, Tong, Sc hmidt and
+Pedersen. This is an open-access article distributed under the terms of the Creative
+Commons Attribution License (CC BY). The use, distribution or reproduction in
+other forums is permitted, provided the original author(s) and the copyright owner(s)
+are credited and that the original publication in this journ al is cited, in accordance
+with accepted academic practice. No use, distribution or re production is permitted
+which does not comply with these terms.
+Frontiers in Public Health | www.frontiersin.org 9 June 2020 | Volume 8 | Article 215

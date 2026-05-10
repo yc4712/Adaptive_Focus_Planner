@@ -1,0 +1,1153 @@
+fpsyg-13-857318 July 22, 2022 Time: 14:56 # 1
+TYPE Original Research
+PUBLISHED 28 July 2022
+DOI 10.3389/fpsyg.2022.857318
+OPEN ACCESS
+EDITED BY
+Jan Dettmers,
+University of Hagen, Germany
+REVIEWED BY
+Oliver Weigelt,
+Leipzig University, Germany
+Xi Wen Chan,
+Grifﬁth University, Australia
+*CORRESPONDENCE
+Jørn Hetland
+joern.hetland@uib.no
+SPECIALTY SECTION
+This article was submitted to
+Organizational Psychology,
+a section of the journal
+Frontiers in Psychology
+RECEIVED 18 January 2022
+ACCEPTED 27 June 2022
+PUBLISHED 28 July 2022
+CITATION
+Hetland J, Bakker AB, Espevik R and
+Olsen OK (2022) Daily work pressure
+and task performance: The moderating
+role of recovery and sleep.
+Front. Psychol. 13:857318.
+doi: 10.3389/fpsyg.2022.857318
+COPYRIGHT
+© 2022 Hetland, Bakker, Espevik and
+Olsen. This is an open-access article
+distributed under the terms of the
+Creative Commons Attribution License
+(CC BY). The use, distribution or
+reproduction in other forums is
+permitted, provided the original
+author(s) and the copyright owner(s)
+are credited and that the original
+publication in this journal is cited, in
+accordance with accepted academic
+practice. No use, distribution or
+reproduction is permitted which does
+not comply with these terms.
+Daily work pressure and task
+performance: The moderating
+role of recovery and sleep
+Jørn Hetland1*, Arnold B. Bakker2,3, Roar Espevik1,4 and
+Olav K. Olsen1
+1Department of Psychosocial Science, Faculty of Psychology, University of Bergen, Bergen, Norway,
+2Center of Excellence for Positive Organizational Psychology, Erasmus University Rotterdam,
+Rotterdam, Netherlands, 3Department of Industrial Psychology and People Management, University
+of Johannesburg, Johannesburg, South Africa, 4Department of Leadership and Command &
+Control, Swedish Defence University, Stockholm, Sweden
+Whereas previous research has focused on the link between (mental and
+physical) workload and task performance, less is known about the intervening
+mechanisms inﬂuencing this relationship. In the present study, we test the
+moderating roles of daily recovery and total sleep time in the relationship
+between work pressure and daily task performance. Using performance
+and recovery theories, we hypothesized that (a) work pressure relates
+positively to daily task performance, and that both (b) daily recovery in the
+form of psychological detachment and relaxation, and (c) total sleep time
+independently enhance this relationship. Our hypotheses were tested in a
+30-day diary study with 110 ofﬁcer cadets on a cross-Atlantic voyage on a
+Naval sail ship. The results of multilevel modeling lend support to all three
+hypotheses. Taken together, our ﬁndings suggest that recovery and sleep
+duration between shifts play a key role in the relationship between daily work
+pressure and task performance. We discuss the implications of these ﬁndings
+for the stressor-detachment model.
+KEYWORDS
+recovery, performance, work pressure, longitudinal diary-study, sleep
+Introduction
+Work in high reliability organizations (HRO) can be very demanding. For example,
+naval ﬂight operations in the military and computer operations in a nuclear power plant
+involve complex work activities in a high-risk environment, where individuals need to
+work in an almost error-free manner (Vogus et al., 2014). As an example from military
+operations, Bartone (2006) identiﬁed stressors like isolation, uncertainty, boredom,
+powerlessness, danger, and high workload as typical stressors soldiers face in their work.
+In such contexts, where severe unanticipated interaction of multiple failures is more
+likely to occur than in most other work environments–high-quality work performance
+is of paramount importance, particularly in periods of high peaks in demands and
+production (La Porte, 1996; Rochlin et al., 1998; Vogus et al., 2014). Hence, the possible
+detrimental eﬀects of impaired task performance in these settings may be catastrophic,
+Frontiers in Psychology 01 frontiersin.org
+
+fpsyg-13-857318 July 22, 2022 Time: 14:56 # 2
+Hetland et al. 10.3389/fpsyg.2022.857318
+as witnessed for example in the Chernobyl nuclear reactor
+explosion in Ukraine in 1986 (LaPorte and Consolini, 1991).
+High-quality work performance in these settings requires
+highly knowledgeable and technically skilled employees
+(Rochlin et al., 1998; Vogus et al., 2014). These employees
+must also be in optimal physical and mental states in order
+to obtain and maintain high levels of alertness, vigilance and
+situational awareness (Bakker, 2011), and thus able to fulﬁll
+their tasks eﬀectively in dangerous situations, like during
+hurricanes or when confronted with an aggressive ﬁre (Flin,
+1996). Notably, several studies have identiﬁed recovery from
+work as an important mechanism behind employees’ cognitive
+and physical functioning over time, by revitalizing depleted
+cognitive and physical resources (Sonnentag and Fritz, 2015).
+Indeed, Shimazu et al. (2012) have shown that lack of rest
+and detachment from work (i.e., lack of recovery) coincides
+with reduced work engagement, psychological distress, and
+physical complaints. In the same vein, several studies have
+shown that lack of sleep, as a highly prevalent challenge in
+operational contexts (Miller et al., 2011), impairs performance
+on a wide range of cognitive, emotional, and technical tasks–
+and subsequently impairs task performance in professional
+settings by depleting personal resources (Harrison and Horne,
+2000; Olsen et al., 2016). In contrast, recovery sleep after sleep
+deprivation shows restoring eﬀects on these personal resources
+(Bonnet, 2011).
+In their recent meta-analysis on employee recovery from
+work, Steed et al. (2021) point to the importance of both
+studying what people do to recover (e.g., recovery sleep) and
+their recovery experiences to capture a more comprehensive
+picture of the total recovery processes during both day and
+night. This may be especially important in HRO operational
+work-settings, where the quantitative workload and time
+pressure may ﬂuctuate unexpectedly from very low to very high
+from one day to the next, and the consequences of impaired
+task performance can be devastating. Therefore, most HRO’s
+apply rigorous selection processes based on trait research in
+order to secure employees generally match the work challenges.
+However, studies show that even employees who generally
+perform well, may have oﬀ-days, which may be detrimental
+in a HRO setting. Thus, in addition to knowledge about
+between-person diﬀerences in explaining work performance, we
+need to expand knowledge regarding within-person diﬀerences.
+Within-person variations in exposure to work pressure and
+recovery may explain why individual performance ﬂuctuates
+from one work-shift to the next (Beal et al., 2005). To
+examine daily ﬂuctuations in work pressure and recovery, as
+well as performance, we designed a quantitative diary study
+encompassing 30 days of measurement in two samples of naval
+cadets on two 75-day training voyages across the North Sea and
+the Atlantic during the storm season on a 100-years old sail ship.
+With this study, we aim to contribute to the literature
+in at least three ways. First, we contribute to the recovery
+literature by investigating the possible moderating roles
+of recovery experiences and total sleep time in the link
+between work pressure and task performance–on a daily
+basis. Do experience-based recovery strategies like psychological
+detachment and relaxation, and amount of sleep in-between
+shifts, strengthen the positive relationship between daily work
+pressure and performance? Whereas previous research has
+established relationships of daily work pressure with wellbeing
+(e.g., Sonnentag et al., 2010; Hetland et al., 2021), we focus
+on task performance in the current study. We use eﬀort-
+recovery (Meijman and Mulder, 1998) and stressor-detachment
+(Sonnentag and Fritz, 2015) models to argue that eﬀort
+expenditure at work is associated with acute load reactions (e.g.,
+accelerated heart rate, fatigue) which demand compensatory
+eﬀort in order to perform adequately at work. Speciﬁcally,
+we propose that recovery experiences and sleep can prevent
+an accumulation of strain and thus facilitate performance in
+response to daily work pressure. Second, we contribute to the
+work performance literature by providing important knowledge
+about what individual employees can do in order to optimize
+their task performance under high pressure. Third and ﬁnally,
+by conducting the study in an operational naval setting, our
+research also contributes to the ﬁeld of operational psychology
+in HRO settings–adding knowledge about factors enhancing
+safety and operational performance. Thus, the present study
+may also provide novel insights relevant to the generalizability
+of evidence conducted in work settings where employees
+work under less constrained conditions like among knowledge
+workers and land-based industries.
+Work pressure and task performance
+Task performance can be deﬁned as the eﬀectiveness with
+which an employee performs activities that contribute to the
+organization’s technical core, either directly by implementing
+a part of its technological process, or indirectly by providing
+it with needed materials or services (Borman and Motowidlo,
+1993). For a naval oﬃcer, performing controlled navigation,
+leading combat or salvage operations, maneuvering a ship, and
+maintaining safety behavior are examples of such task behaviors,
+often corresponding to formal job descriptions. In the present
+study, we argue that naval cadets who are exposed to high levels
+of daily work pressure, will perform well–particularly if they
+have opportunities to recover between shifts.
+According to the challenge-hindrance stressor model
+(Cavanaugh et al., 2000; LePine et al., 2005), there are two
+types of job demands, namely, hindrance and challenge job
+demands. Hindrance job demands refer to conditions and
+tasks that require eﬀort and energy, but do not have much
+potential for learning and growth (LePine et al., 2005; Van
+den Broeck et al., 2010). Typical hindrance demands are role
+conﬂict, bureaucracy, and job insecurity, such job demands
+Frontiers in Psychology 02 frontiersin.org
+
+fpsyg-13-857318 July 22, 2022 Time: 14:56 # 3
+Hetland et al. 10.3389/fpsyg.2022.857318
+can actually thwart basic psychological needs (Coxen et al.,
+2021). In contrast, challenge job demands, including workload,
+task complexity, and deadlines present conditions and tasks
+that require eﬀort and energy, but eﬀectively dealing with
+them may result in growth, learning, and goal attainment. For
+example, short deadlines may require high levels of energy,
+but ﬁnishing tasks before the deadline can also promote
+mastery and competence.
+Given that high work pressure on board of a sailing ship
+is often related to rapid handling of challenging and risky
+situations (e.g., a storm requiring hours of salvaging sails 40 m
+above deck at night), such work pressure may be perceived as
+an experience that motivates and stimulates performance, from
+day to day. Indeed, several previous diary studies have indicated
+that work pressure can act as a challenge job demand that is
+positively related to the willingness to invest considerable eﬀort
+in work and perform well (e.g., Tadi ´c et al., 2015; De Gieter
+et al., 2018). It should be noted that some diary studies did not
+ﬁnd evidence for a direct positive relationship between work
+pressure and performance (e.g., Prem et al., 2018).
+Work pressure may foster focus, involvement, and learning,
+and will challenge employees to use a variety of personal
+strengths and act proactively to reach their daily work goals.
+Approaching this issue from the opposite direction, Gardner
+(1986) argues that low levels of activation that may be due
+to a low work pressure, may cause apathy and low levels of
+performance. The idea here is that increases in work-related
+stimulation energize workers and their subsequent performance
+when the current stimulation level is low. At this backdrop,
+we also operationalize daily work pressure in the current study
+as work-pace demands and amount of work facing the oﬃcers
+(Van Veldhoven, 2014). Our quantitative diary study with
+repeated assessments allows us to control for an individual’s
+performance the previous day, and, consequently, examine
+to what extent daily work pressure is related to day-to-day
+changes in performance. We propose that daily work-pressure
+challenges naval cadets to invest all possible eﬀort, which
+facilitates daily performance.
+Hypothesis 1: Daily work pressure is positively related to
+daily task performance.
+The impact of recovery on the work
+pressure–performance relationship
+The somewhat unclear association between work pressure
+and performance has led researchers to search for moderators
+of the relationship (de Jonge et al., 2012). Given the expected
+high expenditure of cognitive and physical resources when
+facing high work pressure in a HRO context like sailing a ship,
+we propose that the ability to regain personal resources, in
+terms of recovery, moderates this relationship. Recovery is a
+process during which individual functional systems that have
+been activated during a stressful experience return to their pre-
+stressor levels (Meijman and Mulder, 1998). This process can be
+viewed as the opposite of the strain process, encompassing both
+the ability to refrain from work demands (i.e., avoiding activities
+that call upon the same internal resources as those required
+at work), and gain new internal resources such as energy, self-
+eﬃcacy, or positive mood, which may help to restore threatened
+resources (Sonnentag and Fritz, 2007).
+Sonnentag and Fritz (2007) have argued that employees may
+engage in several oﬀ-job time activities to recover from work-
+related eﬀort, but that recovery experiences are most important.
+The authors suggest four diﬀerent recovery experiences, namely,
+psychological detachment, relaxation, mastery, and control.
+A review by Bennett et al. (2018) has shown that the ﬁrst
+two strategies are most often investigated. Detachment from
+work refers to refraining from job-related activities and not
+thinking about work during non-work time. Relaxation implies
+low levels of mental or physical activation and little physical
+or intellectual eﬀort. On a ship, mental distancing may take
+shape as planning of leisure activities at homecoming or
+daydreaming about family, and relaxation can be achieved
+during daily activities like training in the gym, watching movies,
+or reading books. However, such daily recovery experiences
+may be diﬃcult to realize on a ship, where oﬀ-job time is
+spent on the workplace, physical space for leisure activities is
+sparse, and resting hours often disrupted by noise or even alarms
+involving all personnel. Therefore, it is likely that recovery will
+diﬀer from day to day for individual oﬃcers. On the basis of
+previous studies, such lack in recovery is expected to impair
+task performance, particularly during high work pressure, due
+to sustained sympathetic activation (Meijman and Mulder,
+1998). Impaired restoration of personal resources will mean that
+individuals have less energy and less cognitive capacity to carry
+out the work tasks (Binnewies et al., 2009; Hooﬀ and Geurts,
+2014).
+Conversely, on days with low work pressure, high recovery
+may have a negative eﬀect on performance, by adding more
+relaxation, and more resources into a state of already low
+activation, which may give rise to apathy and disengagement
+(Gardner, 1986). Furthermore, it can be expected that on days
+with low work pressure, a state of low recovery has less impact
+on performance, compared to a state of high recovery, because
+the body of resources needed to master work demands on such
+days are so low that performance will be maintained, despite lack
+of recovery. However, during days with high work pressure, such
+lack of recovery, and subsequently reduced personal resources,
+may lead to lower performance compared to high recovery
+states. Formally stated:
+Hypothesis 2a: Daily psychological detachment moderates
+the positive relationship between daily work pressure and
+daily task performance. This relationship is stronger for
+those reporting high (vs. low) psychological detachment
+between work shifts.
+Frontiers in Psychology 03 frontiersin.org
+
+fpsyg-13-857318 July 22, 2022 Time: 14:56 # 4
+Hetland et al. 10.3389/fpsyg.2022.857318
+Hypothesis 2b: Daily relaxation moderates the positive
+relationship between daily work pressure and daily
+task performance. This relationship is stronger for
+those reporting high (vs. low) psychological detachment
+between work shifts.
+The role of sleep
+A central assumption in the present study is that recovery
+sleep and recovery experiences contribute to a person’s state
+of being recovered in a complementary way. The negative
+eﬀects of sleep loss on performance are well documented in
+research covering a wide range of cognitive tasks and sensory
+functions, including skills relevant to eﬀective functioning
+in an operational setting, like decision-making and planning
+(Harrison and Horne, 2000) as well as mood and positive
+aﬀect (Dinges et al., 1997). According to Hobfoll (1989) an
+individual facing such resource depletion, particularly over time,
+will avoid challenges and transfer assignments to others in
+order to avoid investing further resources, and subsequently
+protecting a sense of mastery and self-image. This claim is
+supported for example by Olsen et al.’s (2016) ﬁnding that lack
+of daily sleep strongly impaired leadership performance in a
+naval bridge-team. Conversely, studies have shown that only
+one night of recovery sleep after even several days of sleep-
+deprivation has a strong and almost immediate positive impact
+on cognitive, technical, and physical performance, underscoring
+the restorative eﬀect of sleep as part of the recovery process
+(Bonnet, 2011).
+In sum, we suggest that it is likely that lack of daily sleep,
+particularly in situations with high workload and challenges, by
+depleting cognitive, aﬀective, and motoric personal resources,
+may impair daily job performance (and vice versa). Hence, the
+relationship between work pressure and task performance may
+be moderated by total sleep time and sleepiness. As for recovery,
+we suggest that this relationship will be sensitive toward levels of
+work pressure. Thus, high job demands including work pressure
+may proﬁt from longer sleep duration because sleep replenishes
+depleted resources, needed to master work tasks. In contrast,
+when the work pressure is relatively low, task performance may
+be less dependent of such restoration of resources and may even
+increase apathy and reduce performance due to a larger gap
+between energy levels and task demands (Gardner, 1986). It is
+also noteworthy that sleep diﬀers greatly from night to night
+for the individual oﬃcers, due to factors like noise, alarms, and
+weather conditions (Nordmo et al., 2020). Notably, even though
+recovery processes contribute to replenishment of resources, we
+argue that sleep represents a supplementary strategy adding to
+the eﬀects of physical and mental recovery, as deﬁned in the
+current study. While detachment from work and relaxation can
+be considered as cognitive and emotional recovery processes
+obtained during waking time, sleep has additional and unique
+recovery characteristics in terms of biological recuperative
+processes that has been described in terms of several cellular
+mechanisms (e.g., Bonnet, 2011). Thus, we propose:
+Hypothesis 3: Total sleep time moderates the positive
+relationship between daily work pressure and daily task
+performance. This relationship is stronger for those
+reporting high (vs. low) total sleep time between shifts.
+Materials and methods
+Participants and procedure
+A total of 115 Norwegian naval cadets from a Military
+University College participated in our study. As part of their
+leadership training, the cadets traveled across the North Sea
+and the Atlantic from northern Europe to North America
+by sail ship. The data for the present study were collected
+during two voyages that took place in the fall of 2010 and
+the fall of 2011. All cadets participating on the two voyages
+were invited, and all the invited cadets volunteered to take
+part in the study. As an incentive to participate the cadets
+were promised to receive an individual report based on the
+daily measurements to be used for their personal development
+when they returned from the voyage. The invited participants
+were informed about the objective of the study and gave their
+written consent to participate 2 or 3 days before leaving port.
+In the written consent, it was clearly stated that participation
+was totally voluntary and that the cadets were free to withdraw
+from the study at any point in time without providing any
+reason. During the voyage the cadets participate in several
+diﬀerent work tasks like sailing maneuvers, safety drills, and
+maintenance of the ship. Both in 2010 and 2011, data were
+collected using two diﬀerent questionnaires. First, prior to the
+voyages, participants responded to a general survey measuring
+individual diﬀerences including demographics and participants’
+general task performance. Secondly, the participants received
+a booklet with diary questionnaires for the ﬁrst 30 days of
+their voyage including questions assessing work pressure, task
+performance, psychological detachment, relaxation, and total
+sleep time. We requested the cadets to ﬁll out the questionnaire
+at 5 p.m. on each day. The initial sample of the ﬁrst data
+collection consisted of 54 cadets, while the initial sample of
+the second data collection consisted of 61 cadets. In the initial
+sample of the second data collection, ﬁve of the participants
+did not respond to the general questionnaire and were therefore
+excluded from the ﬁnal sample. The ﬁnal sample, combining the
+two data collections, consisted of 95 male cadets (86.4%) and 15
+female cadets (13.6%) making up a total of 110 participants. The
+mean age of the participants was 23.46 years ( SD = 2.96), and
+their age ranged from 19 to 33. Of the 110 cadets participating
+in the study, 98 were from the naval branch, 11 from the
+Frontiers in Psychology 04 frontiersin.org
+
+fpsyg-13-857318 July 22, 2022 Time: 14:56 # 5
+Hetland et al. 10.3389/fpsyg.2022.857318
+armed forces, and 1 from the air force. Out of the possible 3300
+measurement occasions we obtained 2381 responses, yielding a
+response rate of 72.15% across the 30 days.
+Measures
+All measures used in the present study were based on
+existing scales translated to Norwegian using translation and
+back-translation (Brislin, 1970).
+Trait survey
+In order to measure general task performance we used
+four items from the task performance subscale developed
+by Goodman and Svyantek (1999). The participants were
+asked to respond to the following statements about their
+usual performance when they are on duty. Example items
+are: “I achieve the objectives of my job, ” and “I fulﬁll all
+the requirements of my job.” The respondents were asked to
+respond on a ﬁve-point scale ranging from totally disagree
+(1) to totally agree (5). The scale showed reasonable reliability
+(Cronbach’sα = 0.74).
+Daily diary booklet
+We used daily diaries to measure ﬂuctuations in our study
+variables. All day-level questionnaires were adapted versions of
+existing scales. We adapted the time frame of the scales and the
+number of items so the questions could be answered on a daily
+basis (cf. Ohly et al., 2010). Moreover, some of the introductory
+text and items were also adjusted to ﬁt the military context on
+board of the sail ship.
+Day-level work pressure was measured with four items
+referring to quantitative and time pressuring aspects of work.
+Items were based on a scale developed by Van Veldhoven
+et al. (2002). The items are “Today, I have had to work extra
+hard in order to complete something, ” “Today, I had to work
+fast, ” “Today, I had too much work to do, ” and “Today, I
+have been working under time constraints.” Responses were
+given on a ﬁve-point frequency scale, ranging from not at
+all (1) to a very large degree (5). The average within-level
+reliability coeﬃcient (Cronbach’s alpha) was 0.91, and reliability
+coeﬃcients were in the range from 0.82 to 0.95 across the
+30 days. The Norwegian version of the scale have been used three
+previous studies functioning as theoretically expected (Bakker
+et al., 2020; Ågotnes et al., 2021; Hetland et al., 2021).
+Day-level recovery was measured with six items from
+the Recovery Experience Questionnaire (Sonnentag and Fritz,
+2007) where three of the items were from the psychological
+detachment subscale and three from the relaxation subscale.
+The items were following a headline stating “When I have not
+been on duty the last twenty-four hours . . .” Example items
+are “I have distanced myself from my work” (psychological
+detachment), and “I have done relaxing things” (relaxation).
+We used the same answer format as for task performance.
+The internal consistencies for the two subscales were tested
+across all days. The average within-level reliability coeﬃcient
+(Cronbach’s alpha) for the psychological detachment subscale
+was 0.75, and reliability coeﬃcients were in the range from 0.56
+to 0.86 across the 30 days. For the relaxation subscale the average
+within-level reliability coeﬃcient (Cronbach’s alpha) was 0.89,
+and reliability coeﬃcients were in the range from 0.77 to 0.94
+across the 30 days. The Norwegian version of the scales has
+shown to be functioning as theoretically expected in a previous
+study (Hetland et al., 2021).
+Total sleep time was measured by one single item. The item
+was phrased in the following way: “How many hours have you
+been sleeping the last twenty-four hours?” followed by a line
+where to enter the number of hours.
+Day-level task performance was assessed with four adjusted
+items from the task performance subscale developed by
+Goodman and Svyantek (1999). Example items are “Today, I
+have achieved the objectives of my job”; “Today, I have fulﬁlled
+all the requirements of my job.” Responses were given on a
+ﬁve-point frequency scale, ranging from totally disagree (1) to
+totally agree (5). The average within-level reliability coeﬃcient
+(Cronbach’s alpha) was 0.89, and reliability coeﬃcients were in
+the range from 0.75 to 0.97 across the 30 days. The Norwegian
+version of the scale has shown to be functioning as theoretically
+expected in three previous studies (Bakker et al., 2020, 2022;
+Sørlie et al., 2022).
+Strategy of analysis
+In order to capture the multilevel structure of the data,
+implying that the 30 daily measurements (level 1) of the study
+constructs were nested within individuals (level 2), we applied
+multilevel analyses by the use of MLwiN 3.05. In the analyses,
+the level 1 (day level) predictors were centered on the respective
+person mean, while the level 2 (person level) variable was
+centered on the grand mean. In the multilevel analyses, we
+tested four models in the prediction of task performance. First
+an unpredicted null model (model 1) was tested, followed by
+a predicted main eﬀect model (model 2), and two interaction
+models (Model 3 and 4). In all of the predicted models, we
+included the respondents general task performance and the
+average score of all predictors on the person-level following the
+procedure suggested by Bolger and Laurenceau (2013, pp. 77–
+78). In main eﬀect model, we added the day-level predictors
+(daily work pressure, psychological detachment, relaxation, and
+total sleep time). In the ﬁrst of the two interaction models
+(Model 3), the three hypothesized interactions between work
+pressure and the three predictors were added to the main eﬀect
+model, while in the second interaction model (Model 4) we
+also included previous-day task performance. By controlling
+for the uncentered levels of previous-day task performance
+Frontiers in Psychology 05 frontiersin.org
+
+fpsyg-13-857318 July 22, 2022 Time: 14:56 # 6
+Hetland et al. 10.3389/fpsyg.2022.857318
+TABLE 1 Means, standard deviation, and within person- and between person level correlations for study variables ( N = 3300 occasions, N = 110
+participants).
+Variables ¯x SD 1. 2. 3. 4. 5. 6.
+Day-level
+1. Task performance 3.96 0.58 0.08* –0.07** –0.03 –0.04* –
+2. Work pressure 2.50 0.88 –0.26* –0.19** –0.26** -0.15** –
+3. Psychological detachment 2.67 0.87 0.00 –0.16 0.31** 0.11** –
+4. Relaxation 2.73 1.03 0.20 –0.26* 0.37** 0.18** –
+5. Total sleep time 6.09 1.25 0.15 –0.12 0.12 0.32** –
+Person-level
+6. General task performance 4.23 0.46 0.52** –0.02 –0.04 0.19 0.05
+Correlations below the diagonal are correlations on the between (person) level and correlations above the diagonal are correlations on the within (day) level.
+*p < 0.05, **p < 0.001.
+in the second interaction model, the temporal stability in
+the construct is accounted for. Hence, the explained variance
+in daily task performance can be interpreted as a positive
+or negative change in task performance from the previous
+to current day. In contrast, the relationship in the model
+not controlling for previous-day task performance should be
+regarded as a simultaneous (cross-sectional) eﬀect.
+Pre-analysis
+To rule out the potential danger of conceptual overlap
+between the daily measurement of work pressure and work
+performance, we conducted a multilevel conﬁrmatory factor
+analysis using their respective observed indicators across the
+30 days. Testing the expected correlated two-factor solution
+resulted in a good overall ﬁt to the data ( χ2 = 219.85, DF = 38,
+CFI = 0.98, TLI = 0.98, and RMSEA = 0.04), as well as a good
+ﬁt on the two speciﬁc levels (SRMR within = 0.02 and SRMR
+between = 0.03). On the within-level, factor loadings were in
+the range of 0.66–0.89, and on the between-level in the range
+of 0.85–0.98. The two constructs correlated positively on the
+within-level (r = 0.10, p < 0.001) and negatively on the between-
+level (r = −0.28, p < 0.001). Hence, the multilevel factor analysis
+supported the validity of considering the two concepts as two
+separate constructs on both levels.
+Results
+Descriptive statistics
+Means, standard deviations, within person- and between
+person-level correlations for all study variables are presented
+in Table 1 . A signiﬁcant, but weak positive correlation was
+found between daily work pressure and task performance
+the same day at the within-level ( r = 0.08, p < 0.001).
+Moreover, a signiﬁcant negative association was found between
+psychological detachment and task performance ( r = −0.07,
+p < 0.001), and between total sleep time and task performance
+(r = −0.04, p = 0.034). Daily relaxation was not related to task
+performance at the within-level (r = −0.03, p = 0.101).
+Multilevel analysis
+Table 2 presents the results from the multilevel analysis
+predicting daily task performance. Prior to testing the predicted
+models, an unpredicted model (null-model) should be tested to
+conﬁrm that there is suﬃcient day-level variance in the current
+dependent variable. As shown in Table 2, the initial unpredicted
+model revealed signiﬁcant variation in daily task performance
+on both the day-level (70.6%) and person-level (29.4%) allowing
+us to proceed with testing the hypothesized multilevel models.
+In hypothesis 1, we propose a positive relationship between
+work pressure and daily task performance. As can be seen in
+Table 2, in the main eﬀect model a positive relationship was
+found between daily work pressure and daily task performance
+(B = 0.051, p < 0.001) after controlling for general task
+performance and the average scores for all predictors at the
+person-level. Hence, hypothesis 1 was supported. Moreover,
+the main eﬀect model also revealed a signiﬁcant negative
+relationship between daily psychological detachment and daily
+task performance (B = −0.042, p < 0.001), while no signiﬁcant
+main eﬀects were found for either relaxation, or sleep duration.
+In hypothesis 2a and 2b, we predict that daily psychological
+detachment and relaxation positively moderate the relationship
+between work pressure and daily task performance. As shown in
+Table 2, the ﬁrst interaction model investigating simultaneous
+eﬀects (Model 3), revealed a signiﬁcant interaction between
+work pressure and relaxation ( B = 041, p < 0.001), while
+the hypothesized interaction eﬀect between work pressure
+and psychological detachment was not signiﬁcant ( B = 0.034,
+p = 0.053). The work pressure × relaxation interaction eﬀect
+is illustrated in Figure 1 . The ﬁgure indicates higher task
+performance on days with higher work pressure among naval
+cadets who reported high relaxation between shifts, while task
+performance is unrelated to work pressure among those who
+reported low relaxation. To formally test the signiﬁcance of the
+Frontiers in Psychology 06 frontiersin.org
+
+fpsyg-13-857318 July 22, 2022 Time: 14:56 # 7
+Hetland et al. 10.3389/fpsyg.2022.857318
+TABLE 2 Multilevel analysis.
+Null model Main eﬀect
+model
+Interaction model 1
+(Simultaneous-eﬀect)
+Interaction model 2
+(Change-eﬀect)
+B SE B SE B SE B SE
+Intercept 3.955** 0.032 3.953** 0.027 3.965** 0.027 3.971** 0.027
+General task performance 0.352** 0.060 0.356** 0.060 0.359** 0.061
+Average work pressure (person level) –0.131** 0.051 –0.125* 0.051 –0.113* 0.051
+Average psychological detachment
+(person level)
+–0.021 0.048 –0.019 0.048 –0.023 0.048
+Average relaxation (person level) 0.014 0.054 0.009 0.055 0.007 0.055
+Average total sleep time (person
+level)
+0.039 0.047 0.044 0.048 0.035 0.048
+Work pressure 0.051** 0.014 0.060** 0.014 0.053** 0.014
+Psychological detachment –0.042** 0.016 –0.042** 0.016 –0.038* 0.016
+Relaxation 0.006 0.012 0.009 0.012 0.031** 0.012
+Total sleep time –0.012 0.009 –0.012 0.009 –0.005 0.009
+Work load × Psychological
+detachment
+0.034 0.021 0.044* 0.022
+Work load × Relaxation 0.041** 0.016 0.013 0.017
+Work load × Total sleep time 0.035** 0.011 0.028* 0.012
+Task performance previous day 0.184** 0.020
+Variance level 2 (person level) 0.099 0.015 0.067 0.010 0.069 0.011 0.069 0.011
+Variance level 1 (day level) 0.238 0.07 0.237 0.007 0.234 0.007 0.210 0.006
+-2 Log likelihood 4131.764 3978.732 3947.936 3261.274
+Daily task performance by work pressure, psychological detachment, relaxation, and total sleep time controlled for general task performance and average person-level scores for all
+predictors (N = 3300 occasions, N = 110 participants).
+**p < 0.01, *p < 0.05.
+slopes in the interaction, we conducted a simple slope test at the
+condition of ±1 SD for both the predictor and moderator. The
+results revealed a signiﬁcant positive slope for those reporting
+high relaxation (Slope = 0.102, z = 4.649, p < 0.001), and
+a non-signiﬁcant slope for those scoring low in relaxation
+(Slope = 0.018, z = −0.798, p = 0.425). In sum, the results
+from the interaction model investigating simultaneous eﬀects
+supported hypothesis 2b, while hypothesis 2a was not supported
+in the simultaneous-eﬀect model.
+In the second interaction model (Model 4), we controlled
+for previous day’s levels of task performance in addition to the
+main eﬀects and interaction eﬀects included in simultaneous
+eﬀect model. Hence, a positive relationship represents an
+increase in task performance from the previous day to the
+current day, and a negative relationship would represent
+a respective decrease in task performance. As shown in
+Table 2 , the work pressure × relaxation interaction eﬀect
+was not signiﬁcant ( B = 0.013, p = 0.222) when predicting
+change in daily task performance, whereas now the work
+pressure × psychological detachment interaction became
+signiﬁcant ( B = 0.044, p = 0.023). In accordance with the
+hypothesized enhancing eﬀect of psychological detachment in
+hypothesis 2a, Figure 2 indicates a clear positive relationship
+between work pressure and daily changes in task performance
+among cadets reporting high psychological detachment, while
+the corresponding relationship among those reporting low
+psychological detachment was almost ﬂat. Noteworthy, cadets
+who reported high psychological detachment between shifts
+showed lower daily task performance compared to cadets
+scoring low psychological detachment when work pressure
+was low. Consistent with Figure 2 , formal testing of the
+slopes revealed a signiﬁcant positive slope for those reporting
+high psychological detachment (Slope = 0.091, z = 3.71,
+p < 0.001), and a non-signiﬁcant slope for those reporting low
+psychological detachment (Slope = 0.015, z = 0.269, p = 0.529).
+Hence, the second interaction model predicting change in daily
+task performance supported hypothesis 2a, while hypothesis 2b
+was not supported in the model.
+In hypothesis 3, we propose that sleep time during the
+previous night positively moderates the relationship between
+daily work pressure and daily task performance. As can be seen
+in Table 2, the work pressure× total sleep time interaction eﬀect
+was signiﬁcant in both interaction models ( B = 0.035, p < 0.001
+and B = 0.28, p = 0.010, in the simultaneous-eﬀect model and
+change-eﬀect model, respectively). The interaction eﬀect from
+the change-eﬀect model is illustrated inFigure 3. As can be seen,
+work pressure resulted in positive changes in task performance
+for individuals who reported high total sleep time, while there
+was no such eﬀect for individuals who reported low total sleep
+time. Notably, cadets reporting high total sleep time showed
+lower daily task performance compared to cadets reporting
+low total sleep time when work pressure was low. In line with
+Frontiers in Psychology 07 frontiersin.org
+
+fpsyg-13-857318 July 22, 2022 Time: 14:56 # 8
+Hetland et al. 10.3389/fpsyg.2022.857318
+FIGURE 1
+Signiﬁcant interaction effect between daily work pressure and daily relaxation on daily task performance (Simultaneous-effect model).
+predictions, formal testing of the slopes at the conditions of ±1
+SD for both the predictor and moderator revealed a signiﬁcant
+positive slope for those with many sleep hours in-between the
+shifts (Slope = 0.088, z = 4009, p < 0.001), while the slope
+for those with limited number of sleeping hours was non-
+signiﬁcant (slope = 0.018, z = 0.918, p = 0.359). The pattern
+and slopes of the interaction eﬀect revealed in the simultaneous-
+eﬀect model was almost identical to the interaction revealed in
+the change-eﬀect model. Hence, hypothesis 3 was supported in
+both interaction models.
+Discussion
+The present study tested the link between work pressure
+and day-to-day changes in task performance in an operational
+naval setting. The central aim was to investigate whether daily
+recovery experiences and sleep duration would qualify this
+relationship. The results provide evidence for a direct link
+between daily work pressure and daily task performance,
+supporting that work pressure generally acts as a challenge
+demand for all individuals. Moreover, as hypothesized,
+the ﬁndings revealed that recovery experiences and total
+sleep time in-between shifts positively moderated the
+work pressure–performance relationship. Nevertheless,
+some temporal diﬀerences were found in the functioning of
+relaxation and psychological detachment in the work pressure–
+performance relationship. Work pressure was positively
+related to simultaneous levels of task performance on the
+days that were preceded by relaxation, while work pressure
+was related to positive changes in task performance on the
+days preceded by psychological detachment. In what follows,
+we discuss the most important theoretical and practical
+contributions of the study.
+Theoretical contributions
+Individuals who work in HRO are often exposed to high
+job demands, but are expected to work in an error-free
+manner (Vogus et al., 2014). Particularly on the days that
+there are high peaks in demands–for example, when confronted
+with extreme weather conditions, high work pressure and
+intense training–high-quality work performance is crucial (La
+Porte, 1996; Rochlin et al., 1998; Vogus et al., 2014). In the
+present study, daily work pressure was positively related to
+job performance, but this relationship was relatively weak.
+Moreover, when controlling for previous-day performance, the
+work pressure–performance relationship disappeared. These
+ﬁndings indicate that work pressure was not a positive predictor
+of performance, which is inconsistent with the challenge-
+hindrance stressor framework (Cavanaugh et al., 2000; LePine
+et al., 2005). According to this framework, hindrance job
+demands such as role ambiguity and interpersonal conﬂicts
+present conditions that require eﬀort and energy, but do not
+have growth potential and do not contribute to performance
+(LePine et al., 2005; Crawford et al., 2010). In contrast, challenge
+demands, including work pressure and job complexity present
+work tasks and conditions that require eﬀort and energy, but
+eﬃcient dealing with them results in growth, mastery, and goal
+attainment. It should be noted that Prem et al. (2018) in a
+previous diary study also failed to demonstrate the expected
+positive link between time pressure and performance on the
+within-level among knowledge workers in diverse occupations
+and industries. Hence, this suggests that the ﬁndings from the
+present study may provide useful insights that also generalize
+to more mundane contexts than the constrained HRO setting
+being the focus of the present study.
+One possible explanation for the null ﬁnding in the present
+study may be that the work pressure was simultaneously
+Frontiers in Psychology 08 frontiersin.org
+
+fpsyg-13-857318 July 22, 2022 Time: 14:56 # 9
+Hetland et al. 10.3389/fpsyg.2022.857318
+FIGURE 2
+Signiﬁcant interaction effect between daily work pressure and daily psychological detachment on daily change in task performance
+(Change-effect model).
+FIGURE 3
+Signiﬁcant interaction effect between daily work pressure and total sleep time on daily change in task performance (Change-effect model).
+motivating and exhausting for the naval cadets–together
+resulting in a null eﬀect on performance. Importantly, most
+previous studies on the hindrance-challenge stressor framework
+have used cross-sectional or longitudinal research designs–
+testing diﬀerences in wellbeing (which would help to perform
+well) between individuals exposed to low versus high levels of
+work pressure. The present study shows that when the focus
+shifts to within-person eﬀects–i.e., on variations in work pressure
+from day to day, work pressure may actually not contribute to
+explaining wellbeing and goal attainment (see also Breevaart and
+Bakker, 2018).
+Another explanation for the null ﬁndings oﬀered by the
+current study is that not all cadets recovered suﬃciently in-
+between the shifts to be able to respond to work pressure
+with excellent performance. According to both the eﬀort-
+recovery model (Meijman and Mulder, 1998) and the stressor-
+detachment model (Sonnentag and Fritz, 2015), recovery
+experiences can buﬀer the link between job demands and
+strain. The model proposes that psychological detachment
+from work oﬀers opportunities to recover from work-related
+stress and build new physical and psychological resources (e.g.,
+vitality). Such resources can then be used to perform well,
+and particularly on days with high work pressure. Hetland
+et al. (2021) expanded this model by proposing and empirically
+investigating that relaxation may similarly oﬀer opportunities
+for recovery, so that employees have suﬃcient energy to
+optimize their performances on challenging days. Although
+their ﬁndings only supported the job demands × recovery
+interaction for psychological detachment, the current study
+found evidence for a boosting role of relaxation as well as
+sleep duration. Thus, cadets who relaxed and slept well in-
+between shifts were better able to transform work pressure
+into adequate performance. These ﬁndings expand the stressor-
+detachment model by showing that next to psychological
+Frontiers in Psychology 09 frontiersin.org
+
+fpsyg-13-857318 July 22, 2022 Time: 14:56 # 10
+Hetland et al. 10.3389/fpsyg.2022.857318
+detachment it is relaxation and sleep duration that presumably
+restore the energy reservoir so that employees can perform
+well on busy days.
+Nevertheless, one interesting ﬁnding is that relaxation
+only boosts the work pressure-task performance relationship
+when looking at simultaneous eﬀects within the same day,
+while the boosting role of psychological detachment only
+occurred when predicting changes in task performance from
+one day to another. A possible explanation to this is
+that detachment relates more explicitly to what happened
+yesterday (e.g., not thinking about work when oﬀ duty) than
+relaxation. The individual distances themselves psychologically
+from the events that happened at work, including all events
+that aﬀected performance. This works particularly well when
+analyzing changes in job performance. On the days individuals
+realize an increase in their performance, they have to invest
+additional eﬀort, which is more likely after shifts during
+which cadets have detached from previous-day’s events that
+inﬂuenced previous-days’ performance. When cadets detach
+from their work-related eﬀorts, they can build new energy
+resources by engaging in leisure time activities such as
+studying, exercising, and socializing. These new resources can
+be used during the next day to deal with work pressure
+and perform well.
+It should be noted that an interesting sub-ﬁnding in the
+present study is a negative relationship between psychological
+detachment and daily task performance. One possible
+explanation to this unexpected negative relationship could
+be that when individuals detach themselves psychologically
+from their work, they no longer invest energy in the work
+activity. In contrast, when still thinking about work during
+oﬀ-job time, people may solve problems that may facilitate
+performance in the short run. Indeed, Niks et al. (2017) found
+that employees who did not detach from work during leisure
+time were more creative.
+A last noteworthy ﬁnding in the present study was that the
+items supposed to measure psychological detachment evoked
+inconsistent responses, resulting in an unreliable measure
+during four of the 30 days of study (in 13% of the cases).
+Although it is not unusual to see ﬂuctuations in reliabilities
+across days in diary studies, these ﬁndings suggest that
+distancing from work was not perceived similarly across days.
+We can only speculate about the reasons for this, and this may
+be fruitful for future research in which scholars try to explain
+inconsistencies in their daily assessments. For example, it is
+conceivable that detachment from work is more diﬃcult and
+psychologically diﬀerent if one tries to recover on the work
+location as compared to home or another oﬀ-job location.
+Of course, the cadets who participated in the present study
+were each day requested to report the extent to which they
+could psychologically detach from work. Perhaps detachment
+was almost impossible on some of the days (e.g., days with
+stormy weather), making the concept erroneous during these
+days. The lesson for diary research is that the phenomenology
+of the concepts studied may ﬂuctuate and be a function of the
+environment in which these concepts are studied.
+Limitations and future research
+The present study has several limitations that should be
+taken into account when interpreting the ﬁndings. First, we used
+self-reports, which may have led to common method variance–
+which increases the risk of inﬂated correlations. However,
+the correlations in the present study were generally low,
+which speaks against inﬂated correlations. Still, future research
+may want to include other-ratings of job performance and a
+separation in time of the independent and dependent variables.
+Second, applying booklets usually gives researchers no or very
+limited control over when participants ﬁll in the survey. It might
+be that some participants ﬁlled in several surveys at the same
+time. It might be that they responded to the surveys at bedtime
+rather than in the afternoon. However, in order to make sure
+that participants ﬁlled in the daily questionnaires at the correct
+time (each day at 5 p.m.), we asked squad leaders to motivate
+the cadets to ﬁll out the booklets at the right time. Also, the
+researcher on board on the ship saw to it that the right procedure
+was followed. It should also be noted that at the time of the study,
+we did not have an alternative to booklets, because in the mid
+of the North Sea and the Atlantic Ocean cadets have no access
+to the internet.
+Third, our sample of naval cadets was rather speciﬁc,
+and can of course not be taken as representative of the
+general working population. Still, the ﬁndings were generally
+in line with stressor-detachment and eﬀort-recovery models,
+which have mostly been studied among white-collar, oﬃce
+workers. Moreover, our ﬁndings do have relevant implications
+for studying task performance in oﬃce workers. Our ﬁndings
+show that employee job performance changes as a function of
+ﬂuctuations in work pressure (from very low to very high),
+and that recovery is crucial for a positive linkage between work
+pressure and performance. Previous studies among employees
+working in a range of occupations (e.g., Tadi ´c et al., 2015;
+De Gieter et al., 2018) have indicated that such ﬂuctuations
+can be found in most sectors, and that therefore psychological
+detachment, relaxation, and sleep most likely have a similar
+restorative function in other occupational groups. Nevertheless,
+as discussed above, the working conditions on board of the
+sail ship are rather unique in that the participants spend
+most of their time together during an extended period of
+time. Moreover, oﬀ-job time is spent on the same location as
+work, which most likely increases the risk of work-to-non-
+work interference and decreases opportunities for distancing
+from work. Future research should therefore try to replicate
+the current ﬁndings in other occupational settings. Finally, the
+sample used in the present study was young (23 years), and
+most participants were male. Research has shown that with
+increasing age, individuals lose and gain personal resources (e.g.,
+Frontiers in Psychology 10 frontiersin.org
+
+fpsyg-13-857318 July 22, 2022 Time: 14:56 # 11
+Hetland et al. 10.3389/fpsyg.2022.857318
+decreased ﬂuid intelligence, increased crystallized intelligence,
+decreased physical health, increased wisdom and experience;
+Truxillo et al., 2015)–which may all aﬀect how individuals deal
+with and respond to job demands. It would seem important and
+interesting to test age eﬀects in the stressor-detachment model
+in future research.
+Practical implications
+The ﬁndings from the present study have several practical
+implications. First, in order to optimize employee job
+performance on days with high work pressure, organizations
+and their leaders should assure that employees have suﬃcient
+opportunities to recover and actually engage in recovery
+activities during their oﬀ-job time. This is especially
+important in a work setting where employees both work
+and recover within the same physical environment like
+on board of an oil-tanker, oﬀ-shore platform or during
+military operations on board of a ship. Hence, in such work
+settings organizations should assure that employees have
+appropriate conditions to disengage from work and relax.
+This could for example be done by providing access to a
+suﬃcient number of quiet rooms ideal for reading a book,
+using a tablet, and watching a movie (using head phones)
+or a gym and swimming pool where employees can exercise,
+relax, and socialize.
+Second, the knowledge from the present study could also
+be used by HR departments and consultancy ﬁrms to develop
+training programs to improve and facilitate employees’ recovery
+experiences and activities. We have shown that recovery
+experiences as well as sleep have the potential to facilitate
+employee functioning when confronted with high levels of daily
+work pressure. Trainers may use this knowledge to develop tools
+and exercises through which employees learn how, when, and
+where to detach from work and relax–by engaging in certain
+activities during leisure time (e.g., socializing, reading, exercise)
+and abstaining from other activities (e.g., using smartphones just
+before bedtime). Finally, the ﬁndings from the present study
+show that total sleep time has an additional and complementary
+boosting eﬀect on the link between the eﬀort invested by the
+employees and their performance. Hence, organizations and
+their leaders should also assure good facilities and conditions
+for employees’ recovery sleep. They may distribute educative
+apps and video material developed to facilitate falling to
+sleep and maintaining consistent sleep through the whole
+sleeping period.
+Conclusion
+The present study shows that psychological detachment,
+relaxation, and suﬃcient sleep help dealing with daily job
+demands in the form of work pressure. Individuals who
+are able to detach from their work, relax during their
+leisure time and who get enough sleep seem able to
+change high work pressure into a challenge job demand
+that helps them to perform well. Since previous research
+has shown that work pressure is an important predictor of
+job stress that undermines performance (e.g., Taris, 2006),
+the current study shows that daily recovery is crucial for
+eﬀective coping with daily job demands and eﬃcacious daily
+job performance.
+Data availability statement
+The raw data supporting the conclusions of this
+article will be made available by the corresponding author
+on resonable request.
+Ethics statement
+Ethical review and approval was not required for
+the study on human participants in accordance with
+the local legislation and institutional requirements. The
+patients/participants provided their written informed consent
+to participate in this study.
+Author contributions
+JH organized the database and performed the statistical
+analysis. JH, AB, and OO were responsible for writing the ﬁrst
+draft of the manuscript. All authors contributed to study design,
+data collection, and manuscript revision, read, and approved the
+submitted version.
+Conﬂict of interest
+The authors declare that the research was conducted in the
+absence of any commercial or ﬁnancial relationships that could
+be construed as a potential conﬂict of interest.
+Publisher’s note
+All claims expressed in this article are solely those of the
+authors and do not necessarily represent those of their aﬃliated
+organizations, or those of the publisher, the editors and the
+reviewers. Any product that may be evaluated in this article, or
+claim that may be made by its manufacturer, is not guaranteed
+or endorsed by the publisher.
+Frontiers in Psychology 11 frontiersin.org
+
+fpsyg-13-857318 July 22, 2022 Time: 14:56 # 12
+Hetland et al. 10.3389/fpsyg.2022.857318
+References
+Ågotnes, K. W., Skogstad, A., Hetland, J., Olsen, O. K., Espevik, R., Bakker, A. B.,
+et al. (2021). Daily work pressure and exposure to bullying-related negative acts:
+the role of daily transformational and laissez-faire leadership. Eur. Manag. J. 39,
+423–433. doi: 10.1016/j.emj.2020.09.011
+Bakker, A. B. (2011). An evidence-based model of work engagement. Curr. Dir.
+Psychol. Sci. 20, 265–269. doi: 10.1177/0963721411414534
+Bakker, A. B., Hetland, J., Olsen, O. K., and Espevik, R. (2022). Daily
+transformational leadership: a source of inspiration for follower performance?Eur.
+Manag. J. doi: 10.1016/j.emj.2022.04.004 [Epub ahead of print].
+Bakker, A. B., Hetland, J., Olsen, O. K., Espevik, R., and De Vries, J. D. (2020).
+Job crafting and playful work design: links with performance during busy and
+quiet days. J. Vocat. Behav. 122:103478. doi: 10.1016/j.jvb.2020.103478
+Bartone, P. T. (2006). Resilience under military operational stress: can leaders
+inﬂuence hardiness? Mil. Psychol. 18, 131–148. doi: 10.1207/s15327876mp1803s_
+10
+Beal, D. J., Weiss, H. M., Barros, E., and MacDermid, S. M. (2005). An
+episodic process model of aﬀective inﬂuences on performance. J. Appl. Psychol.
+90, 1054–1068. doi: 10.1037/0021-9010.90.6.1054
+Bennett, A. A., Bakker, A. B., and Field, J. G. (2018). Recovery from work-related
+eﬀort: a meta-analysis. J. Organ. Behav. 39, 262–275.
+Binnewies, C., Sonnentag, S., and Mojza, E. J. (2009). Daily performance at
+work: feeling recovered in the morning as a predictor of day-level job performance.
+J. Organ. Behav. 30, 67–93. doi: 10.1002/job.541
+Bolger, N., and Laurenceau, J.-P. (2013). Intensive Longitudinal Methods: An
+Introduction to Diary and Experience Sampling Research . New York, NY: Guilford
+Press.
+Bonnet, M. H. (2011). “Acute sleep deprivation, ” in Principles and Practice
+of Sleep Medicine , 5th Edn, eds M. H. Kryger, T. Roth, and W. C.
+Dement (Philadelphia, PA: Elsevier), 54–66. doi: 10.1016/B978-1-4160-6645-3.0
+0005-0
+Borman, W. C., and Motowidlo, S. (1993). “Expanding the criterion domain
+to include elements of contextual performance, ” in Personnel Selection in
+Organizations, eds N. Schmitt and W. C. Borman (San Francisco, CA: Jossey-Bass),
+71–98.
+Breevaart, K., and Bakker, A. B. (2018). Daily job demands and employee work
+engagement: the role of daily transformational leadership behavior. J. Occup.
+Health Psychol. 23, 338–349. doi: 10.1037/ocp0000082
+Brislin, R. W. (1970). Back-translation for cross-cultural research. J. Cross Cult.
+Psychol. 1, 185–216. doi: 10.1177/135910457000100301
+Cavanaugh, M. A., Boswell, W. R., Roehling, M. V., and Boudreau, J. W. (2000).
+An empirical examination of self-reported work stress among US managers.
+J. Appl. Psychol. 85, 65–74. doi: 10.1037//0021-9010.85.1.65
+Coxen, L., Van Der Vaart, L., Van den Broeck, A., and Rothmann, S. (2021).
+Basic psychological needs in the work context: a systematic literature review of
+diary studies. Front. Psychol. 12:698526. doi: 10.3389/fpsyg.2021.698526
+Crawford, E. R., LePine, J. A., and Rich, B. L. (2010). Linking job demands
+and resources to employee engagement and burnout: a theoretical extension and
+meta-analytic test. J. Appl. Psychol. 95, 834–848. doi: 10.1037/a0019364
+De Gieter, S., Hofmans, J., and Bakker, A. B. (2018). Need satisfaction at work,
+job strain, and performance: a diary study. J. Occup. Health Psychol. 23, 361–372.
+doi: 10.1037/ocp0000098
+de Jonge, J., Spoor, E., Sonnentag, S., Dormann, C., and van den Tooren, M.
+(2012). “Take a break?!” Oﬀ-job recovery, job demands, and job resources as
+predictors of health, active learning, and creativity. Eur. J. Work Organ. Psychol.
+21, 321–348. doi: 10.1080/1359432X.2011.576009
+Dinges, D. F., Pack, F., Williams, K., Gillen, K. A., Powell, J. W., Ott, G. E.,
+et al. (1997). Cumulative sleepiness, mood disturbance, and psychomotor vigilance
+performance decrements during a week of sleep restricted to 4–5 hours per night.
+Sleep 20, 267–277.
+Flin, R. (1996). Sitting in the Hot Seat: Leaders and Teams for Critical Incident
+Management. Hoboken, NJ: Wiley.
+Gardner, D. G. (1986). Activation theory and task design: an empirical test of
+several new predictions. J. Appl. Psychol. 71, 411–418. doi: 10.1037/0021-9010.71.
+3.411
+Goodman, S. A., and Svyantek, D. J. (1999). Person–organization ﬁt and
+contextual performance: do shared values matter. J. Vocat. Behav. 55, 254–275.
+doi: 10.1006/jvbe.1998.1682
+Harrison, Y., and Horne, J. A. (2000). The impact of sleep deprivation on
+decision making: a review. J. Exp. Psychol. Appl. 6, 236–249. doi: 10.1037/1076-
+898X.6.3.236
+Hetland, J., Bakker, A. B., Demerouti, E., Espevik, R., and Olsen, O. K. (2021).
+Work pressure and recovery during a cross-Atlantic voyage: a test of the stressor-
+detachment model. Int. J. Stress Manag. 28, 245–255. doi: 10.1037/str0000170
+Hobfoll, S. E. (1989). Conservation of resources: a new attempt at
+conceptualizing stress. Am. Psychol. 44, 513–524. doi: 10.1037/0003-066X.44.3.513
+Hooﬀ, M. L., and Geurts, S. A. (2014). Need satisfaction during free evening
+hours: examining its role in daily recovery.Stress Health 30, 198–208. doi: 10.1002/
+smi.2595
+La Porte, T. R. (1996). High reliability organizations: unlikely, demanding and
+at risk. J. Contingencies Crisis Manag. 4, 60–71. doi: 10.1111/j.1468-5973.1996.
+tb00078.x
+LaPorte, T. R., and Consolini, P. M. (1991). Working in practice but not in
+theory: theoretical challenges of " high-reliability organizations". J. Public Adm.
+Res. Theory 1, 19–48.
+LePine, J. A., Podsakoﬀ, N. P., and LePine, M. A. (2005). A meta-analytic
+test of the challenge stressor–hindrance stressor framework: an explanation for
+inconsistent relationships among stressors and performance. Acad. Manag. J. 48,
+764–775. doi: 10.5465/amj.2005.18803921
+Meijman, T. F., and Mulder, G. (1998). “Psychological aspects of workload, ” in
+Handbook of Work and Organizational Psychology , Vol. 2, eds P. J. D. Drenth, H.
+Tihierry, and C. J. de Wolﬀ (Hove: Psychological Press).
+Miller, N. L., Shattuck, L. G., and Matsangas, P. (2011). Sleep and fatigue issues
+in continuous operations: a survey of US Army oﬃcers.Behav. Sleep Med.9, 53–65.
+doi: 10.1080/15402002.2011.533994
+Niks, I. M., de Jonge, J., Gevers, J. M., and Houtman, I. L. (2017). Divergent
+eﬀects of detachment from work: a day-level study on employee creativity. Eur. J.
+Work Organ. Psychol. 26, 183–194. doi: 10.1080/1359432X.2016.1241767
+Nordmo, M., Olsen, O. K., Hetland, J., Espevik, R., Bakker, A. B., and Pallesen,
+S. (2020). It’s been a hard day’s night: a diary study on hardiness and reduced
+sleep quality among naval sailors. Pers. Individ. Dif. 153:109635. doi: 10.1016/j.
+paid.2019.109635
+Ohly, S., Sonnentag, S., Niessen, C., and Zapf, D. (2010). Diary studies in
+organizational research. J. Pers. Psychol. 9, 79–93. doi: 10.1027/1866-5888/a000009
+Olsen, O. K., Pallesen, S., Torsheim, T., and Espevik, R. (2016). The eﬀect of
+sleep deprivation on leadership behaviour in military oﬃcers: an experimental
+study. J. Sleep Res. 25, 683–689. doi: 10.1111/jsr.12431
+Prem, R., Paškvan, M., Kubicek, B., and Korunka, C. (2018). Exploring the
+ambivalence of time pressure in daily working life. Int. J. Stress Manag. 25, 35–43.
+doi: 10.1037/str0000044
+Rochlin, G. I., La Porte, T. R., and Roberts, K. H. (1998). The self-designing
+high-reliability organization: aircraft carrier ﬂight operations at sea. Naval War
+Coll. Rev. 51, 97–113.
+Shimazu, A., Sonnentag, S., Kubota, K., and Kawakami, N. (2012). Validation of
+the Japanese version of the recovery experience questionnaire.J. Occup. Health 54,
+196–205. doi: 10.1539/joh.11-0220-OA
+Sonnentag, S., Binnewies, C., and Mojza, E. J. (2010). Staying well and engaged
+when demands are high: the role of psychological detachment. J. Appl. Psychol. 95,
+965–976. doi: 10.1037/a0020032
+Sonnentag, S., and Fritz, C. (2007). The Recovery Experience Questionnaire:
+development and validation of a measure for assessing recuperation and
+unwinding from work. J. Occup. Health Psychol. 12, 204–221. doi: 10.1037/1076-
+8998.12.3.204
+Sonnentag, S., and Fritz, C. (2015). Recovery from job stress: the stressor-
+detachment model as an integrative framework. J. Organ. Behav. 36, 72–103.
+doi: 10.1002/job.1924
+Sørlie, H. O., Hetland, J., Bakker, A. B., Espevik, R., and Olsen, O. K. (2022).
+Daily autonomy and job performance: does person-organization ﬁt act as a key
+resource? J. Vocat. Behav. 133:103691. doi: 10.1016/j.jvb.2022.103691
+Steed, L. B., Swider, B. W., Keem, S., and Liu, J. T. (2021). Leaving work at work:
+a meta-analysis on employee recovery from work. J. Manage. 47, 867–897.
+Tadi´c, M., Bakker, A. B., and Oerlemans, W. G. (2015). Challenge versus
+hindrance job demands and well-being: a diary study on the moderating role
+of job resources. J. Occup. Organ. Psychol. 88, 702–725. doi: 10.1111/joop.
+12094
+Frontiers in Psychology 12 frontiersin.org
+
+fpsyg-13-857318 July 22, 2022 Time: 14:56 # 13
+Hetland et al. 10.3389/fpsyg.2022.857318
+Taris, T. W. (2006). Is there a relationship between burnout and objective
+performance? A critical review of 16 studies. Work & Stress 20, 316–334. doi:
+10.1080/02678370601065893
+Truxillo, D. M., Cadiz, D. M., and Hammer, L. B. (2015). Supporting the aging
+workforce: a review and recommendations for workplace intervention research.
+Annu. Rev. Organ. Psychol. Organ. Behav. 2, 351–381. doi: 10.1146/annurev-
+orgpsych-032414-111435
+Van den Broeck, A., De Cuyper, N., De Witte, H., and Vansteenkiste, M. (2010).
+Not all job demands are equal: diﬀerentiating job hindrances and job challenges in
+the job demands–resources model. Eur. J. Work Organ. Psychol. 19, 735–759.
+Van Veldhoven, M. (2014). “Quantitative job demands, ” in An Introduction to
+Contemporary Work Psychology , 1st Edn, eds M. C. W. Peeters, J. de Jonge, and
+T. W. Taris (Hoboken, NJ: John Wiley & Sons, Ltd), 117–143.
+Veldhoven, M. V., Jonge, J. D., Broersen, S., Kompier, M., and Meijman, T.
+(2002). Speciﬁc relationships between psychosocial job conditions and job-related
+stress: a three-level analytic approach. Work Stress 16, 207–228. doi: 10.1080/
+02678370210166399
+Vogus, T. J., Rothman, N. B., Sutcliﬀe, K. M., and Weick, K. E. (2014). The
+aﬀective foundations of high-reliability organizing. J. Organ. Behav. 35, 592–596.
+doi: 10.1002/job.1922
+Frontiers in Psychology 13 frontiersin.org

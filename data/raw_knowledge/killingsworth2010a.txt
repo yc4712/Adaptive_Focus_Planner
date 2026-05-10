@@ -1,0 +1,165 @@
+A Wandering Mind Is an
+Unhappy Mind
+Matthew A. Killingsworth * and Daniel T. Gilbert
+U
+nlike other animals, human beings spend
+al o to ft i m et h i n k i n ga b o u tw h a ti sn o t
+going on around them, contemplating
+events that happened in the past, might happen
+in the future, or will never happen at all. Indeed,
+“stimulus-independent thought” or “mind wan-
+dering” appears to be the brain ’sd e f a u l tm o d e
+of operation (1–3). Although this ability is a re-
+markable evolutionary achievement that allows
+people to learn, reason, and plan, it may have an
+emotional cost. Many philosophical and religious
+traditions teach that happiness is to be found by
+living in the moment, and practitioners are trained
+to resist mind wandering and “to be here now.”
+These traditions suggest that a wandering mind is
+an unhappy mind. Are they right?
+Laboratory experiments have revealed a great
+deal about the cognitive and neural bases of mind
+wandering (3–7), but little about its emotional
+consequences in everyday life. The most reliable
+method for investigating real-world emotion is ex-
+perience sampling, which involves contacting peo-
+ple as they engage in their everyday activities and
+asking them to report their thoughts, feelings, and
+actions at that moment. Unfortunately, collecting
+real-time reports from large numbers of people as
+they go about their daily lives is so cumbersome
+and expensive that experience sampling has rarely
+been used to investigate the relationship between
+mind wandering and happiness and has always
+been limited to very small samples (8, 9).
+We solved this problem by developing a Web
+application for the iPhone (Apple Incorporated,
+Cupertino, California), which we used to create
+an unusually large database of real-time reports
+of thoughts, feelings, and actions of a broad range
+of people as they went about their daily activ-
+ities. The application contacts participants through
+their iPhones at random moments during their
+waking hours, presents them with questions,
+and records their answers to a database at www.
+trackyourhappiness.org. The database currently
+contains nearly a quarter of a million samples
+from about 5000 people from 83 different coun-
+tries who range in age from 18 to 88 and who
+collectively represent every one of 86 major oc-
+cupational categories.
+To find out how often people’sm i n d sw a n d e r ,
+what topics they wander to, and how those wan-
+derings affect their happiness, we analyzed samples
+from 2250 adults (58.8% male, 73.9% residing in
+the United States, mean age of 34 years) who were
+randomly assigned to answer a happiness question
+(“How are you feeling right now?”)a n s w e r e do na
+continuous sliding scale from very bad (0) to very
+good (100), an activity question (“What are you
+doing right now?”)a n s w e r e db ye n d o r s i n go n eo r
+more of 22 activities adapted from the day recon-
+struction method (10, 11), and a mind-wandering
+question ( “Are you thinking about something
+other than what you’re currently doing?”)a n s w e r e d
+with one of four options: no; yes, something pleas-
+ant; yes, something neutral; or yes, something un-
+pleasant. Our analyses revealed three facts.
+First, people’sm i n d sw a n d e r e df r e q u e n t l y ,r e -
+gardless of what they were doing. Mind wandering
+occurred in 46.9% of the samples and in at least
+30% of the samples taken during every activity
+except making love. The frequency of mind wan-
+dering in our real-world sample was considerably
+higher than is typically seen in laboratory experi-
+ments. Surprisingly, the nature of people’sa c t i v -
+ities had only a modest impact on whether their
+minds wandered and had almost no impact on the
+pleasantness of the topics to which their minds
+wandered (12).
+Second, multilevel regression revealed that peo-
+ple were less happy when their minds were wan-
+dering than when they were not [slope (b)= –8.79,
+P <0 . 0 0 1 ] ,a n dt h i sw a st r u ed u r i n ga l la c t i v i t i e s ,
+including the least enjoyable. Although people’s
+minds were more likely to wander to pleasant topics
+(42.5% of samples) than to unpleasant topics
+(26.5% of samples) or neutral topics (31% of sam-
+ples), people were no happier when thinking about
+pleasant topics than about their current activity (b =
+–0.52, not significant) and were considerably un-
+happier when thinking about neutral topics (b =
+–7.2, P <0 . 0 0 1 )o ru n p l e a s a n tt o p i c s(b = –23.9,
+P <0 . 0 0 1 )t h a na b o u tt h e i rc u r r e n ta c t i v i t y( F i g .1 ,
+bottom). Although negative moods are known
+to cause mind wandering (13), time-lag analyses
+strongly suggested that mind wandering in our
+sample was generally the cause, and not merely
+the consequence, of unhappiness (12).
+Third, what people were thinking was a better
+predictor of their happiness than was what they
+were doing. The nature of people’sa c t i v i t i e se x -
+plained 4.6% of the within-person variance in hap-
+piness and 3.2% of the between-person variance in
+happiness, but mind wandering explained 10.8%
+of within-person variance in happiness and 17.7%
+of between-person variance in happiness. The var-
+iance explained by mind wandering was largely
+independent of the variance explained by the na-
+ture of activities, suggesting that the two were in-
+dependent influences on happiness.
+In conclusion, a human mind is a wandering
+mind, and a wandering mind is an unhappy mind.
+The ability to think about what is not happening
+is a cognitive achievement that comes at an emo-
+tional cost.
+References and Notes
+1. M. E. Raichle et al ., Proc. Natl. Acad. Sci. U.S.A. 98,6 7 6
+(2001).
+2. K. Christoff, A. M. Gordon, J. Smallwood, R. Smith,
+J. W. Schooler, Proc. Natl. Acad. Sci. U.S.A. 106,8 7 1 9
+(2009).
+3. R. L. Buckner, J. R. Andrews-Hanna, D. L. Schacter,
+Ann. N. Y. Acad. Sci. 1124,1( 2 0 0 8 ) .
+4. J. Smallwood, J. W. Schooler, Psychol. Bull.132,9 4 6( 2 0 0 6 ) .
+5. M. F. Mason et al ., Science 315,3 9 3( 2 0 0 7 ) .
+6. J. Smallwood, E. Beach, J. W. Schooler, T. C. Handy,
+J. Cogn. Neurosci. 20,4 5 8( 2 0 0 8 ) .
+7. R. L. Buckner, D. C. Carroll, Trends Cogn. Sci.11,4 9( 2 0 0 7 ) .
+8. J. C. McVay, M. J. Kane, T. R. Kwapil, Psychon. Bull. Rev.
+16,8 5 7( 2 0 0 9 ) .
+9. M. J. Kane et al ., Psychol. Sci. 18,6 1 4( 2 0 0 7 ) .
+10. D. Kahneman, A. B. Krueger, D. A. Schkade, N. Schwarz,
+A. A. Stone, Science 306,1 7 7 6( 2 0 0 4 ) .
+11. A. B. Krueger, D. A. Schkade,J. Public Econ.92,1 8 3 3( 2 0 0 8 ) .
+12. Materials and methods are available as supporting
+material on Science Online.
+13. J. Smallwood, A. Fitzgerald, L. K. Miles, L. H. Phillips,
+Emotion 9,2 7 1( 2 0 0 9 ) .
+14. We thank V. Pitiyanuvath for engineering www.
+trackyourhappiness.org and R. Hackman, A. Jenkins,
+W. Mendes, A. Oswald, and T. Wilson for helpful comments.
+Supporting Online Material
+www.sciencemag.org/cgi/content/full/330/6006/932/DC1
+Materials and Methods
+Table S1
+References
+18 May 2010; accepted 29 September 2010
+10.1126/science.1192439
+BREVIA
+Harvard University, Cambridge, MA 02138, USA.
+*To whom correspondence should be addressed. E-mail:
+mkilling@fas.harvard.edu
+Fig. 1. Mean happiness reported during each ac-
+tivity (top)a n dw h i l em i n dw a n d e r i n gt ou n p l e a s -
+ant topics, neutral topics, pleasant topics or not
+mind wandering (bottom). Dashed line indicates
+mean of happiness across all samples. Bubble area
+indicates the frequency of occurrence. The largest
+bubble ( “not mind wandering ”)c o r r e s p o n d st o
+53.1% of the samples, and the smallest bubble
+(“praying/worshipping/meditating”)c o r r e s p o n d st o
+0.1% of the samples.
+12 NOVEMBER 2010 VOL 330 SCIENCE www.sciencemag.org932
+ on November 20, 2010www.sciencemag.orgDownloaded from

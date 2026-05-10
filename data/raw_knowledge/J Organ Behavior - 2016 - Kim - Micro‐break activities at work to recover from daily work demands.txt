@@ -1,0 +1,756 @@
+Micro-break activities at work to recover from
+daily work demands
+SOOYEOL KIM 1*, YOUNGAH PARK 1 AND QIKUN NIU 2
+1School of Labor and Employment Relations, University of Illinois at Urbana-Champaign (UIUC), Champaign, Illinois,
+U.S.A.
+2Department of Psychology, George Mason University, Fairfax, Virginia, U.S.A.
+Summary Recovery literature has focused predominantly on recovery processes outside the workplace during nonwork
+times. Considering a lack of research on momentary recovery at work, we examined four categories of micro-
+break activities —relaxation, nutrition-intake, social, and cognitive activities —as possible recovery mecha-
+nisms in the workplace. Using effort recovery and conservation of resources theories, we hypothesized that
+micro-break activities attenuate the common stressor –strain relationship between work demands and negative
+affect. For 10 consecutive workdays, 86 South Korean of ﬁce workers (842 data points) reported their speci ﬁc
+daily work demands right after their lunch hour (Time 1) and then reported their engagement in micro-break
+activities during the afternoon and negative affective state at the end of the workday (Time 2). As expected,
+relaxation and social activities reduced the effects of work demands on end-of-workday negative affect. Nutri-
+tion intake of beverages and snacks did not have a signi ﬁcant moderating effect. Post hoc analyses, however,
+revealed that only caffeinated beverages reduced work demands effects on negative affect. Unexpectedly, cog-
+nitive activities aggravated the effects of work demands on negative affect. The ﬁndings indicate not only the
+importance of taking micro-breaks but also which types of break activities are bene ﬁcial for recovery. Impli-
+cations, limitations, and future research directions are discussed. Copyright © 2016 John Wiley & Sons, Ltd.
+Keywords: micro-break activities; negative affect; momentary recovery; work demands
+John drinks a cup of coffee and checks his friends ’ news feeds. Next to John ’s cubicle, Jennifer chats with her col-
+league about a new movie trailer. Ron leans back in his of ﬁce chair for a short nap, while Rachel strolls around the
+ofﬁce. Organizational research has largely ignored these common examples of employees ’ nonwork behaviors be-
+tween work tasks. Should managers consider such nonwork behaviors counterproductive, innocuous, or bene ﬁcial
+to employee outcomes? In fact, nonwork activities during short breaks may help employees momentarily recover
+from work stress (Trougakos & Hideg, 2009). Recovery from work refers to the phenomenon in which employees
+undo negative load reactions (e.g., fatigue) that accrue from continuous work and return to pre-stress functioning
+(Meijman & Mulder, 1998). Then, are those informal, short respite activities bene ﬁcial for momentary recovery
+from work demands?
+Our purpose in this study is to examine respite activities during micro-breaks (hereinafter, micro-break activities)
+that may help employees recuperate while at work. Speci ﬁcally, we used a within-subject diary design to investigate
+whether daily engagement in four types of micro-break activities —relaxation, nutrition-intake, social, and cognitive
+activities—attenuates the most typical stressor –strain link that many employees experience at work on a daily basis:
+work demands and end-of-workday negative affect (Ilies et al., 2007; Ilies, Dimotakis, & De Pater, 2010; Totterdell,
+Wood, & Wall, 2006; Figure 1). In so doing, we seek to make several contributions to the recovery literature.
+First, we extend the recovery literature by examining the largely understudied but common phenomenon of
+micro-break activities on the job. Most recovery studies have focused predominantly on leisure and respite activities
+for post-work recovery (see Demerouti, Bakker, Geurts, & Taris, 2009, for a review). Despite growing evidence that
+*Correspondence to: Sooyeol Kim, School of Labor and Employment Relations, University of Illinois at Urbana-Champaign (UIUC),
+Champaign, Illinois, U.S.A. E-mail: sooyeolkim@gmail.com
+Copyright © 2016 John Wiley & Sons, Ltd.
+Received 14 April 2015
+Revised 11 March 2016, Accepted 30 March 2016
+Journal of Organizational Behavior , J. Organiz. Behav. 38,2 8–44 (2017)
+Published online 2 May 2016 in Wiley Online Library (wileyonlinelibrary.com) DOI: 10.1002/job.2109
+Research Article
+
+post-work recovery is important, little is known about effects of momentary recovery at work on employee strain or
+well-being. Only two studies have examined respite activities during formally scheduled rest and lunch breaks
+(Trougakos, Beal, Green, & Weiss, 2008; Trougakos, Hideg, Cheng, & Beal, 2014). However, aside from of ﬁcially
+scheduled breaks, many employees take informal micro-breaks between task episodes (Fritz, Lam, & Spreitzer,
+2011; Trougakos & Hideg, 2009). Recovery research should consider micro-break activities because they have some
+distinctive features. For example, compared with longer lasting respites during off-job times or formal work breaks,
+micro-break activities are short-lived (Dababneh, Swanson, & Shell, 2001). As such, their recovery effects might be
+ﬂeeting but still effective because they are taken at workers ’ discretion on a need basis (Trougakos & Hideg, 2009).
+Moreover, previous studies were limited to only a small set of break activities (i.e., relaxation and socialization;
+Trougakos et al., 2008; Trougakos et al., 2014), and there is not enough evidence to guide organizations and em-
+ployees for speci ﬁc types of micro-break activities that are helpful for momentary recovery. Accordingly, re-
+searchers call for more study of various micro-break activities and their effects on short-term recovery processes
+(Fritz et al., 2011; Trougakos & Hideg, 2009). In this study, we answer the call to shed more light on this speci ﬁc
+recovery setting in the workplace.
+Second, although two prior studies showed the main effects of at-work respite activities on strain outcomes
+(Trougakos et al., 2008; Trougakos et al., 2014), no study has examined their moderating effects on the link between
+work demands and strain. This is an important omission considering that recovery refers to recuperation from “nega-
+tive load reactions ” of work demands according to the effort-recovery (ER) theory (Meijman & Mulder, 1998). In
+other words, as the purpose of recovery includes repairing negative effects of work stressors, it is imperative to exam-
+ine micro-break activities in the presence of stressors such as work demands; that way, we can better test the theory and
+understand the recovery-providing roles of micro-break activities (Demerouti et al., 2009; cf. Sonnentag, Binnewies,
+& Mojza, 2010). Also, from the perspective of practical implications, moderation test results may convey an important
+message that if employees pursue micro-break activities even when they face high work demands, they may not nec-
+essarily experience high strain at the end of a workday. Taken together, we clarify potential roles that micro-break ac-
+tivities play in employees ’ short-term recovery by testing their moderating effects on the stressor –strain link.
+Third, a cross-sectional study on micro-breaks revealed that some of the respite activities (i.e., listening to music,
+chatting, snacking, or drinking caffeinated beverages) had a positive association with fatigue unexpectedly (Fritz
+et al., 2011). As this ﬁnding is based on bivariate cross-sectional correlations, it is not clear whether fatigue led to
+more engagement in respite activities, or those speci ﬁc activities resulted in more fatigue. Conversely, another study
+on formal work breaks showed that activities for socialization and relaxation were negatively associated with sub-
+sequent negative affect within individuals over three workdays (Trougakos et al., 2008). Those inconsistent ﬁndings
+warrant additional investigations on different types of break activities over extended time period. Accordingly, we
+used a daily diary method to study of ﬁce workers for 10 consecutive workdays and further separated the measure-
+ment occasions of the work stressor (T1: work demands mid-workday) and strain (T2: negative affect at the end of
+Figure 1. Conceptual model
+MICRO-BREAK ACTIVITIES 29
+Copyright © 2016 John Wiley & Sons, Ltd. J. Organiz. Behav. 38,2 8–44 (2017)
+DOI: 10.1002/job
+ 10991379, 2017, 1, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/job.2109 by Columbia University Libraries, Wiley Online Library on [22/04/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+workday). This design allows us to make more ecologically valid assessments of micro-break activities as they affect
+the stressor–strain relationship. Thus, we advance scholarly understandings of micro-break activities for at-work re-
+covery and provide implications for organizations and future researchers who wish to facilitate recovery on the job.
+Theoretical Background and Concept of Micro-Break Activities
+Effort-recovery theory (Meijman & Mulder, 1998) posits that employees expend efforts to address work demands,
+and their continued efforts result in acute load reactions, such as increased blood pressure and negative affect. These
+load reactions are reversible, however, if employees take breaks from work demands. In other words, when em-
+ployees stop working hard and engage in recovery-providing activities, they can return to their baseline functioning.
+However, without suf ﬁcient recovery, the negative load reactions accumulate throughout the workday, resulting in
+strain. Conservation of resources (COR) theory (Hobfoll, 1989) explains that individuals use various resources (e.g.,
+physical energy and cognitive attention) to meet demands in their environment, but when their resources are de-
+pleted and not replenished, they experience stress. Therefore, individuals are motivated to protect and preserve their
+resources. In the context of work, as employees expend resources to complete job tasks, their resources may be
+drained at the end of the workday. Thus, short-term strain may manifest as a result of resource losses unless em-
+ployees take time to restore them. Overall, the ER (Meijman & Mulder, 1998) and COR framework (Hobfoll,
+1989) jointly provide a theoretical foundation for the moderating roles of micro-break activities in attenuating the
+stressor–strain relationship in this study.
+In addition, ER theory assumes that the timing of recovery is critical because prolonged work exposure without
+respites may lead to “slow unwinding ” after work (Meijman & Mulder, 1998). That is, on an intensive workday
+without respite opportunities at work, employees may run into further dif ﬁculties unwinding from the day ’s stress
+as their negative load reactions persist through the evening and hinder after-work recovery processes. In a similar
+vein, high work exhaustion was found to predict low recovery experiences during time off the job (Sonnentag,
+Arbeus, Mahn, & Fritz, 2014). Accordingly, opportune recovery at work may be critical to minimize the adverse
+effects of work demands on strain. Thus, we expect micro-break activities to serve as a timely opportunity for mo-
+mentary recovery from work.
+In this study, micro-break activities refer to short respite activities that are undertaken voluntarily on a need basis
+between series of task episodes (cf. Fritz et al., 2011; Trougakos & Hideg, 2009). Speci ﬁcally, we investigate four
+types of micro-break activities on the basis of prior categories of respite activities at work (Fritz et al., 2011;
+Trougakos et al., 2008; Trougakos et al., 2014): (i) relaxation, (ii) nutrition-intake, (iii) social, and (iv) cognitive ac-
+tivities. Relaxation activities encompass both physical and psychological activities that can relax mind and body,
+such as stretching, taking short walks, listening to music, and gazing out the of ﬁce window. Nutrition-intake activ-
+ities refer to consuming snacks and beverages to ful ﬁll basic physiological thirst and hunger needs. Social activities
+involve socializing with coworkers for nonwork matters or connecting with friends and signi ﬁcant others through
+various interactions: face-to-face conversations, phone calls, texts, or social network services. Cognitive activities
+require some cognitive attention and effort, but they still create mental breaks from work demands, such as reading
+newspapers, making personal plans, or sur ﬁng the Internet.
+Hypotheses Development
+In this study, we operationalize daily strain with negative affect at the end of a workday (e.g., anxiousness and
+fatigue), a common short-term reaction to daily work demands (e.g., Ilies et al., 2010). We view micro-break
+activities as resource-providing activities that may ﬂuctuate day to day, depending on employees ’ level of
+30 S. KIM ET AL.
+Copyright © 2016 John Wiley & Sons, Ltd. J. Organiz. Behav. 38,2 8–44 (2017)
+DOI: 10.1002/job
+ 10991379, 2017, 1, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/job.2109 by Columbia University Libraries, Wiley Online Library on [22/04/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+engagement in the activities. In sum, by integrating basic tenets of ER (Meijman & Mulder, 1998) and COR
+theory (Hobfoll, 1989), we expect micro-break activities to offset the adverse effects of work demands on
+end-of-workday negative affect by providing respite moments in which employees cease working and replenish
+their lost resources. In the next sections, we hypothesize the stress-buffering role of each micro-break activity in
+more detail.
+Relaxation micro-break activities
+Employees choose their own micro-break activities for relaxation purposes, such as taking short naps, strolling
+around the ofﬁce, stretching, listening to music, and daydreaming. Because the activities require little or no physical
+or psychological effort, they relax employees, physically and mentally, rather than depleting their resources
+(Trougakos & Hideg, 2009). For example, stretching during short breaks has been found to increase positive emo-
+tions and decrease fatigue among computer workers (Henning, Jacques, Kissel, Sullivan, & Alteras-Webb, 1997). In
+another study, cheerleading instructors reported higher positive emotions as a result of napping and relaxation, as
+opposed to doing work-related chores during formal rest breaks (Trougakos et al., 2008). Moreover, activities such
+as daydreaming (Game, 2007) and meditating (Fredrickson, Cohn, Coffey, Pek, & Finkel, 2008; Jin, 1992) help re-
+store psychological resources by relieving negative emotions. In short, relaxation activities may help employees mo-
+mentarily recover from work by restoring depleted psychological and physical resources, thereby reducing the cost
+of work demands on negative affect at work.
+Hypothesis 1 : Day-speci ﬁc relaxation micro-break activities will moderate the day-speci ﬁc relationship between
+work demands and end-of-workday negative affect. Speci ﬁcally, on days when employees engage in high rather
+than low levels of relaxation activities, work demands will have a weaker positive relationship with negative
+affect.
+Nutrition-intake micro-break activities
+Humans must have essential nutrients such as water, minerals, and glucose if they are to maintain their opti-
+mal levels of energy for effective daily functioning. In the context of work, nutrients allow employees to
+maintain their energy and regulate their behaviors and emotions to conduct their tasks (Fritz et al., 2011;
+cf. Muraven & Baumeister, 2000). For example, glucose levels were found to be positively related to self-
+regulatory behaviors; those who maintained their gluco se levels were better able to suppress their negative
+emotions and more willing to help others (Gailliot et al., 2007). A follow-up study found that individuals
+who consumed beverages containing about 140 calorie s with 35-g sugar were more likely to suppress stereo-
+types than individuals who consumed zero-calorie arti ﬁcially sweetened beverages (Gailliot, Peruche, Plant, &
+Baumeister, 2009). These ﬁndings suggest that consuming actual nutrition through eating and drinking may be
+important to maintain self-regulatory resources fo r work tasks. Although most employees have regular lunch
+breaks, they often require intermittent nutrient int akes between task episodes to remain energetic throughout
+the rest of the workday and to counter additional physiological discomfort, such as hunger and thirst
+(Trougakos & Hideg, 2009). Accordingly, nutrition intake through snacks and beverages is expected to re-
+charge drained energy, minimize further exhaustion, and prevent work demands from causing evident negative
+affects at the end of a workday.
+Hypothesis 2: Day-speciﬁc nutrition-intake micro-break activities will moderate the day-speci ﬁc relationship be-
+tween work demands and end-of-workday negative affect. Speci ﬁcally, on days when employees engage in high
+rather than low levels of nutrition-intake activities, work demands will have a weaker positive relationship with
+negative affect.
+MICRO-BREAK ACTIVITIES 31
+Copyright © 2016 John Wiley & Sons, Ltd. J. Organiz. Behav. 38,2 8–44 (2017)
+DOI: 10.1002/job
+ 10991379, 2017, 1, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/job.2109 by Columbia University Libraries, Wiley Online Library on [22/04/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+Social micro-break activities
+In this study, social micro-break activities refer to relatively short online or of ﬂine interactions with coworkers and
+others outside work while on the job, for example, short chats with coworkers about nonwork-related topics and
+phone or social network services connections with friends and family members. In general, social activities are pre-
+sumed to generate resources such as social support and positive affect that may reduce the negative effects of work
+demands on strain (Bakker, Demerouti, & Schaufeli, 2003). More speci ﬁcally, research on outside-work recovery
+has shown that social activities are positively related to employees ’ well-being (Sonnentag, 2001) and negatively
+related to needs for recovery (Sonnentag & Zijlstra, 2006).
+Social interactions at work, however, may not always bene ﬁt recovery. For example, unwelcome conversations
+that last too long may interrupt individuals ’ work and create more stress (cf. Jett & George, 2003). As another ex-
+ample, social activities during lunch breaks were found to increase fatigue, especially on days when employees had
+little autonomy over the lunch activities (Trougakos et al., 2014). That is, employees ’ engagement in social activities
+that are not chosen by their decision may indicate an extension of work-related activities (e.g., having lunch with
+superiors or clients). Employees are then more likely to drain their resources given that work-related socialization
+requires emotional and behavioral regulation (Trougakos et al., 2014).
+Considering the aforementioned reasoning, we speci ﬁcally examine social activities that are voluntary and unre-
+lated to work in this study and expect them to provide momentary recovery. For example, casual conversations about
+common interests may provide refreshing “time out” from prolonged work exposure before continuing work. Or em-
+ployees may feel positive emotions by sharing jokes with coworkers. In addition, calling signi ﬁcant others may sat-
+isfy relational needs and boost employees ’ sense of relationship security, thereby increasing positive emotions of
+joy, interest, and contentment. In essence, social activities during breaks can enhance emotional resources for deal-
+ing with subsequent work demands (Trougakos & Hideg, 2009). Similarly, social interactions promote well-being
+by buffering against the effect of stressors (Lazarus & Folkman, 1984). Thus, we hypothesize the following.
+Hypothesis 3 : Day-speci ﬁc social micro-break activities will moderate the day-speci ﬁc relationship between
+work demands and end-of-workday negative affect. Speci ﬁcally, on days when employees engage in high
+rather than low levels of social activities, work demands will have a weaker positive relationship with nega-
+tive affect.
+Cognitive micro-break activities
+Cognitive micro-break activities comprise employees ’ preferred activities that may require some level of cognitive
+attention, such as reading short magazine articles, making personal plans, or sur ﬁng the Internet. We expect such
+cognitive activities to provide momentary recovery through two possible mechanisms. First, cognitive activities
+may help employees mentally detach from work for a short duration, so that work demands do not overload their
+cognition. The post-work recovery literature has shown that psychological detachment from work is a critical re-
+covery experience decreasing negative activation (see Sonnentag & Fritz, 2015, for a review). Psychological de-
+tachment is known to occur when employees are off the job and stop thinking about job-related tasks and issues
+(Sonnentag & Bayer, 2005), but we further argue that short-term detachment can occur through cognitive micro-
+break activities at work. For example, reading a newspaper or watching a short-video clip can help employees
+redirect their cognitive attention and momentarily turn off from work demands. In other words, cognitive
+micro-break activities may provide a moment of relief from prolonged mental activation of addressing work
+demands.
+Another possible mechanism may be that employees ’ chosen cognitive activities may help them feel personal sat-
+isfaction and create meaningful experiences, given that individual preference and interest may determine the choice
+32 S. KIM ET AL.
+Copyright © 2016 John Wiley & Sons, Ltd. J. Organiz. Behav. 38,2 8–44 (2017)
+DOI: 10.1002/job
+ 10991379, 2017, 1, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/job.2109 by Columbia University Libraries, Wiley Online Library on [22/04/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+of cognitive micro-break activities (Trougakos & Hideg, 2009). For example, planning for an upcoming weekend
+event may provide feelings of satisfaction and positive anticipation, or brie ﬂy reading news articles may provide
+a learning experience. In summary, cognitive micro-break activities may create mental breaks from work demands
+as well as provide personally meaningful resources and experiences; thereby, work demands will have less adverse
+effects on negative affect at the end of a workday.
+Hypothesis 4 : Day-speci ﬁc cognitive micro-break activities will moderate the day-speci ﬁc relationship between
+work demands and end-of-workday negative affect. Speci ﬁcally, on days when employees engage in high rather
+than low levels of cognitive activities, work demands will have a weaker positive relationship with negative
+affect.
+Method
+Participants and procedure
+The principal investigator posted a recruitment message at several community websites in South Korea with prior
+permission from the websites ’ hosts. The message contained information about the study procedure, eligibility for
+participation (full-time of ﬁce workers with regular work and lunch hour schedules), and monetary reward for full
+participation (a mobile gift card worth approximately $20). Interested participants contacted the researcher to receive
+the initial survey link, which assessed demographic and job information. A total of 108 individuals completed the
+initial survey.
+About a week after the initial survey, 86 of the 108 individuals continued to participate in two short daily surveys
+online for two consecutive work weeks (10 workdays), yielding a response rate of 79 percent. There were no signif-
+icant differences between the ﬁnal sample and those who only answered the initial survey regarding age, job tenure,
+and weekly work hours. Participants created and used four-digit ID numbers throughout the study, so their responses
+could be matched across measurement occasions. On each workday right after the lunch hour, participants reported
+their work demands (T1). At the end of each workday before going home (T2), participants reported their engage-
+ment in micro-break activities throughout the afternoon and their current negative affective states. On average, they
+completed the post-lunch survey (T1) at 1:11 p.m. (standard deviation ( SD) = 0.22), and the end-of-workday survey
+(T2) at 6:48 p.m. (SD = 1.12). Please note that the typical working hours for of ﬁce workers in Korea is from 9 a.m. to
+6 p.m. Across daily responses, the shortest time lapse between T1 and T2 surveys was 5 hours and 2 minutes,
+whereas the longest time lapse was 7 hours and 5 minutes. We obtained a total of 842 day-level data points out of
+a possible 860 for 10 workdays, yielding a response rate of 98 percent (842 out of 860). On average, participants
+were 34.08 years old ( SD = 5.58), had an organizational tenure of 3.42 years ( SD = 3.01), and worked 41.75 hours
+per week ( SD = 8.42). Most were male (64 percent) and had bachelor ’s degrees (73 percent). The ﬁnal sample repre-
+sented a wide variety of industries and jobs, including service (23 percent), design and fashion (22 percent),
+manufacturing (17 percent), public service (13 percent), education (9 percent), ﬁnance/publishing/advertisement
+(9 percent), and others (6 percent).
+Measure
+A translation–back translation procedure with three independent bilingual translators ensured that the English-based
+measures were accurately translated into Korean (Brislin, 1970). All scales were slightly adapted to suit the daily
+assessment context except for the measure of micro-break activities.
+MICRO-BREAK ACTIVITIES 33
+Copyright © 2016 John Wiley & Sons, Ltd. J. Organiz. Behav. 38,2 8–44 (2017)
+DOI: 10.1002/job
+ 10991379, 2017, 1, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/job.2109 by Columbia University Libraries, Wiley Online Library on [22/04/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+Work demands (T1)
+We used the ﬁve-item Quantitative Workload Inventory (Spector & Jex, 1998) to measure daily work demands. Par-
+ticipants answered the items right after lunchtime (T1) on a 5-point Likert-type scale (1 = strongly disagree to
+5= strongly agree). Sample items included “Today I have to work very hard ” and “Today, my job leaves me little
+time to get things done. ” The average Cronbach ’s α across observations was .92.
+Micro-break activities on the job (T2)
+We conducted a small pilot study to adapt and expand the existing micro-break activities in the literature for this
+study. We ﬁrst created a list of activities and their categories by brainstorming and conducting literature reviews
+(e.g., Fritz et al., 2011; ten Brummelhuis & Bakker, 2012; Trougakos & Hideg, 2009; Trougakos et al., 2008;
+Trougakos et al., 2014). Then, we sent the list to professors and graduate students in a psychology program in the
+United States ( n =34) and received their input regarding any common activities missing and appropriateness of
+the categories to revise our list. Next, we conducted phone interviews with two separate groups of of ﬁce workers
+in Korea ( n = 12; n = 11) to check whether they actually engaged in those activities at work for micro-breaks and
+whether the types and activities are suf ﬁciently inclusive. Through this piloting, we ﬁnalized nine items (i.e., activ-
+ities) with four categorizations (i.e., relaxation, social, nutrition intake, and cognitive) for our daily data collection.
+Table 1 displays the prototypical activities and their category. At the end of each workday, participants were
+instructed to think about short, nonwork respite activities they pursued voluntarily during the afternoon. Participants
+rated how often they engaged in the nine micro-break activities during that afternoon on a 5-point scale (1 = never to
+5= very frequently). We then calculated an average score within each of the four categories, which generated four
+indicators of micro-breaks (i.e., relaxation, nutrition intake, social, and cognitive activities).
+Negative affect at work (T2)
+To measure end-of-work negative affective states, we used 10 negative affective descriptors from the Job-related Af-
+fective Well-being Scale (Van Katwyk, Fox, Spector, & Kelloway, 2000). Participants indicated how extensively
+they currently felt negative emotions at the end of their workday before going home, on a 5-point scale (1 = very
+slightly to 5 = extremely). Sample affective descriptors are “fatigued” and “anxious.” The average Cronbach ’s α
+across observations was .89.
+Table 1. Overview of prototypical micro-break activities.
+Category Examples
+Relaxation
+activities
+ Stretching, walking around the of ﬁce, relaxing brie ﬂy
+ Daydreaming, gazing out the of ﬁce windows,
+taking quick naps, any other psychological relaxation
+Nutrition-intake
+activities
+ Drinking coffee, black tea, green tea, or other caffeinated beverages
+ Snacking or drinking
+noncaffeinated beverages (e.g., juice)
+Social activities  Texting, using instant messenger, or phoning friends or family members
+ Chatting with coworkers on
+nonwork-related topics
+ Checking personal SNS (e.g., Facebook,
+Twitter, and personal blogs)
+Cognitive activities  Reading nonwork-related books, newspapers, and magazines
+ Surﬁng the web for nonwork purposes
+(e.g., online shopping, banking, checking personal emails, and watching short news or video clips), or
+learning activities
+Note: SNS, social network services.
+34 S. KIM ET AL.
+Copyright © 2016 John Wiley & Sons, Ltd. J. Organiz. Behav. 38,2 8–44 (2017)
+DOI: 10.1002/job
+ 10991379, 2017, 1, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/job.2109 by Columbia University Libraries, Wiley Online Library on [22/04/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+Analytic approach
+Because the daily responses are nested within individuals, we used a multilevel modeling approach to test the hy-
+pothesized model in Figure 1 with M PLUS 6.11 software (Muthén & Muthén, 2007). Day-level variables (i.e., work
+demands, four categories of micro-break activities) were centered to each individual ’s respective mean scores to re-
+move possible between-person effects as Ilies, Schwind, and Heller (2007) recommend.
+Results
+Preliminary analysis
+Table 2 presents means, SDs, and intercorrelations of the study variables. As expected, at the within-person level,
+daily work demands were positively correlated with end-of-workday negative affect ( r = .25, p < .001). At the
+within-person level, all types of micro-break activities were negatively correlated with end-of-workday negative af-
+fect (rs= /C0.31 to /C0.64, all at p < .01), except cognitive micro-break activities ( r = /C0.06, ns). In addition, we exam-
+ined whether there was a suf ﬁcient within-person variance in the dependent variable by testing the null model
+(intercept-only model). The results showed that within-person ﬂuctuations explained a signi ﬁcant amount of the var-
+iance in negative affect (73 percent). Therefore, it was appropriate to use a multilevel approach to test the current
+hypotheses.
+Hypothesis testing
+Table 3 shows unstandardized coef ﬁcients for the model. We used Snijders and Bosker ’s (1999) formulas to calcu-
+late pseudo-R2 for the effect sizes in predicting the strain outcome. Predictors in the current model accounted for
+about 45 percent of the total variance in negative affect, suggesting that the model explained a sizable portion of var-
+iations in the outcome variable. Daily work demands were positively related to end-of-workday negative affect
+Table 2. Means, standard deviations, and intercorrelations among study variables.
+Variable M
+Within-
+person SDa
+Between-
+person SDb 1234 5 6
+1. Daily work
+demands
+2.98 0.97 0.59 – /C0.29** /C0.27* /C0.31** /C0.11 .32**
+2. Relaxation
+activity
+2.88 0.74 0.46 /C0.18*** – .31** .54*** .02 /C0.74***
+3. Nutrition-intake
+activity
+2.67 0.94 0.42 /C0.17*** .32*** – .29** .23* /C0.24*
+4. Social activity 2.74 0.83 0.43 /C0.15*** .52*** .31*** – /C0.16 /C0.68***
+5. Cognitive activity 2.59 0.83 0.46 /C0.12*** .08* .15*** /C0.01 – .05
+6. Negative affect
+at work
+2.98 0.64 0.42 .25*** /C0.64*** /C0.31*** /C0.61** /C0.06 –
+Note: All variables are within-person variables. Correlations below the diagonal represent within-person correlations ( n = 842). Correlations above
+the diagonal represent between-person correlations ( n = 86). To calculate between-person correlations, we averaged within-person scores across
+days.
+aStandard deviations at the day level.
+bStandard deviations at the person level.
+*p < .05; **p < .01; ***p < .001.
+MICRO-BREAK ACTIVITIES 35
+Copyright © 2016 John Wiley & Sons, Ltd. J. Organiz. Behav. 38,2 8–44 (2017)
+DOI: 10.1002/job
+ 10991379, 2017, 1, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/job.2109 by Columbia University Libraries, Wiley Online Library on [22/04/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+(γ= 0.19, standard error ( SE) = 0.06, p < .01). Table 3 also presents the results for the moderation effects of micro-
+break activities on the within-person relationship between work demands and negative affect (H1 –H4). The moder-
+ation effects of relaxation ( γ= /C00.05, SE = 0.02, p < .05) and social micro-break activities ( γ= /C00.04, SE = 0.02,
+p < .05) were all signi ﬁcant in the expected directions (H1 and H3). However, the moderation effect of nutrition-
+intake micro-break activities was not signi ﬁcant, failing to support Hypothesis 2 ( γ= 0.02, SE = 0.02, ns). For cog-
+nitive micro-break activities (H4), the results revealed a signi ﬁcant moderation effect, but not in the expected direc-
+tion ( γ= 0.04, SE = 0.02, p < .05).
+Simple slope tests in multilevel modeling were further conducted to con ﬁrm the nature of the interaction effects
+(Preacher, Curran, & Bauer, 2006). As Figure 2 shows, work demands and negative affect had a signi ﬁcant positive
+relationship for days when individuals had low levels of relaxation micro-break activities ( γ= 0.11, SE = 0.05,
+t = 2.30, p < .05), whereas the relationship was not signi ﬁcant for days when they had high levels of relaxation
+micro-break activities ( γ= 0.05, SE = 0.05, t = 0.96, ns), thus supporting Hypothesis 1. In addition, Hypothesis 3
+(Figure 3) was supported in that daily work demands and negative affect had a signi ﬁcant positive relationship
+Table 3. Main effects and moderating effects of micro-break activities on negative affect at work.
+Negative affect at work (Time 2)
+Coefﬁcient SE t
+Intercept (γ00) 3.26 0.17 19.78***
+Work demands ( γ10)—Time 1 .19 0.06 3.09**
+Relaxation activity ( γ20)—Time 2 /C0.13 0.08 /C01.75
+Nutrition-intake activity ( γ30)—Time 2 /C0.10 0.05 /C02.11*
+Social activity ( γ40)—Time 2 /C0.15 0.06 /C02.42*
+Cognitive activity ( γ50)—Time 2 /C0.17 0.06 /C03.03**
+Work demands × Relaxation activity ( γ60) /C0.05 0.02 /C02.26*
+Work demands × Nutrition-intake activity ( γ70) .02 0.02 1.19
+Work demands × Social activity ( γ80) /C0.04 0.02 /C02.02*
+Work demands × Cognitive activity ( γ90) .04 0.02 2.31*
+Level 1 residual variance .16
+Level 2 residual variance .08
+*p < .05; **p < .01; ***p < .001.
+Figure 2. Interaction between work demands and relaxation micro-break activities in predicting negative affect at work
+36 S. KIM ET AL.
+Copyright © 2016 John Wiley & Sons, Ltd. J. Organiz. Behav. 38,2 8–44 (2017)
+DOI: 10.1002/job
+ 10991379, 2017, 1, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/job.2109 by Columbia University Libraries, Wiley Online Library on [22/04/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+for days when individuals had low levels of social micro-break activities ( γ= 0.11, SE = 0.05, t = 2.43, p < .05),
+whereas the relationship was not signi ﬁcant for days when individuals had high levels of social micro-break activ-
+ities ( γ= 0.06, SE = 0.05, t = 1.19, ns). With respect to cognitive micro-break activities, simple slope tests showed
+(Figure 4) that on days when individuals had high levels of cognitive micro-break activities, work demands and neg-
+ative affect had a stronger relationship ( γ= 0.33, SE = 0.05, t = 6.94, p < .001) compared with days when they had
+low levels of cognitive micro-break activities ( γ= 0.27, SE = 0.05, t = 5.81, p < .001). This interaction pattern di-
+verged from our expectations; therefore, Hypothesis 4 was not supported.
+Supplementary analysis
+Because Hypothesis 2 —the moderation effect of nutrition intake —was not supported, we conducted exploratory
+analyses. We speculated that caffeinated and noncaffeinated drinks may have had different effects. For example, caf-
+feine has been found to buffer the adverse effects of sleep deprivation on resource depletion (e.g., my mental energy
+runs low; Welsh, Eillis, Christian, & Mai, 2014). Therefore, we further divided nutrition-intake activities into two
+categories: (i) consumption of caffeinated drinks and (ii) consumption of snacks and noncaffeinated drinks. We
+Figure 3. Interaction between work demands and social micro-break activities in predicting negative affect at work
+Figure 4. Interaction between work demands and cognitive micro-break activities in predicting negative affect at work
+MICRO-BREAK ACTIVITIES 37
+Copyright © 2016 John Wiley & Sons, Ltd. J. Organiz. Behav. 38,2 8–44 (2017)
+DOI: 10.1002/job
+ 10991379, 2017, 1, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/job.2109 by Columbia University Libraries, Wiley Online Library on [22/04/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+conducted moderation tests with these two moderators. Interestingly, caffeine-intake activities signi ﬁcantly moder-
+ated the relationship between daily work demands and negative affect ( γ= /C00.07, SE = 0.03, t = /C02.54, p < .05).
+Simple slope tests also showed (Figure 5) that on days when individuals had more caffeinated beverages, work de-
+mands and negative affect had a weaker relationship ( γ= 0.09, SE = 0.05, t = 2.01, p < .05), compared with days of
+less caffeinated beverage intake ( γ= 0.12, SE = 0.05, t = 2.55, p < .05). However, intake of snacks and caffeine-free
+drinks did not show the moderation effect ( γ= 0.01, SE = 0.03, t = 0.95, ns).
+In addition, to reduce concerns for possible temporal effects in our results, we restructured the data
+(n = 862 → n = 670) to account for time-lagged effects of previous day ’s negative affect (Day t) on the next day ’s
+negative affect (Day t + 1). Using this restructured data, we ran the multilevel modeling with the same explanatory
+variables (Day t + 1) and a control variable of negative affect (Day t) to predict negative affect on Day t + 1. The re-
+sults showed that negative affect on Day t signiﬁcantly predicted the next days ’ negative affect on Day t +1( γ= 0.06,
+SE = 0.03, t = 2.06, p < .05). More important, in comparison with the previous results, the signi ﬁcance and patterns
+of the moderation effects of micro-break activities remained the same: γ= /C00.07, SE = 0.02, t = /C02.16, p < .05 for
+relaxation; γ= 0.02, SE = 0.02, t = 1.19, ns for nutrition intake; γ= /C00.05, SE = 0.02, t = /C02.60, p < .05 for social;
+γ= 0.04, SE = 0.02, t = 2.20, p < .05 for cognitive micro-break activities. An additional exploration of the effects
+of having caffeine versus snack and caffeine-free drinks also replicated the same patterns that were observed in
+the aforementioned exploratory analysis. In sum, theses supplementary analyses indicated that our results are robust
+even after taking account for the temporal effect of negative affect.
+Discussion
+Although employees commonly take micro-breaks at work (Fritz et al., 2011), most recovery research has focused
+on outside-workplace recovery and has rarely investigated within-workplace micro-break activities (Trougakos &
+Hideg, 2009). Here, we examined micro-break activities as moderators that mitigate the link between work demands
+and end-of-workday negative affect. As a result, we found several important, novel ﬁndings that provided theoretical
+and practical implications.
+First, ER theory considers recovery processes in the context of work demands (Meijman & Mulder, 1998), but no
+prior studies tested the interaction between micro-break activities and work demands to be more tuned to the theory.
+By modeling this interaction effect, we demonstrated that on days when employees engage in chosen relaxation and
+social activities during micro-breaks, they are more likely to recover momentarily, thereby offsetting the adverse
+Figure 5. Interaction between work demands and caffeinated beverage intake activities in predicting negative affect at work
+38 S. KIM ET AL.
+Copyright © 2016 John Wiley & Sons, Ltd. J. Organiz. Behav. 38,2 8–44 (2017)
+DOI: 10.1002/job
+ 10991379, 2017, 1, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/job.2109 by Columbia University Libraries, Wiley Online Library on [22/04/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+effects of work demands on negative affect at the end of the workday. This ﬁnding supports the combined notion of
+ER (Meijman & Mulder, 1998) and COR (Hobfoll, 1989) theory that ceasing work effort temporarily and taking
+momentary breaks to replenish resources can help individuals recover from negative load reactions of doing work
+demands. In particular, the present interaction patterns between work demands and micro-breaks show that relaxa-
+tion and social activities have more pronounced bene ﬁcial effects on highly demanding workdays, suggesting that
+employees can bene ﬁt more from taking momentary breaks, although they perceive their work leaves them with lit-
+tle time to get things done for the workday.
+Second, although nutrition-intake micro-break activities failed to show the hypothesized moderation effect, our
+exploratory analysis revealed that caffeine intake weakened the link between work demands and negative affect,
+whereas having caffeine-free drinks and snacks did not. This post hoc ﬁnding is congruent with recent ﬁndings in
+Welsh et al. (2014) that caffeine consumption buffers effects of sleep deprivation on energy depletion. Their ﬁndings
+suggest that caffeine plays a role in reducing feelings of being drained and low energy, as well as in compensating
+for resource depletion due to sleep deprivation. Similarly, the psychopharmacology literature suggests that moderate
+caffeine intake improves alertness and reduces fatigue (see Smith, 2002, for a review). Thus, having a cup of coffee
+or tea can temporarily boost employees ’ recovery from work demands. To explain why snacks and caffeine-free
+beverages had nonsigniﬁcant effects, we point to previous social psychology studies suggesting that snacking behav-
+iors tend to be purposeless, habitual, and devoid of substantial consequences. For example, Verplanken (2006)
+found that individuals ’ snacking was positively associated with their previous snacking behavior in terms of its oc-
+currence and frequency, suggesting that snacking may be mostly habitual. In addition, Aarts and Dijksterhuis (2000)
+argued that individuals ’ habitual behaviors might not include any purpose, predict, nor lead to any certain outcomes
+because the behaviors are automatic responses or routines in one ’s life. Taken together, we speculate that our par-
+ticipants’ snacking and having noncaffeinated drinks may have originated from their habits. In that sense, snacks
+and caffeine-free drinks may have failed to facilitate momentary recovery.
+Third, contrary to expectations, cognitive micro-break activities aggravated the effects of work demands on end-
+of-workday negative affect. Although we measured employees ’ voluntary cognitive activities that may undo the load
+effects by creating a mental “time out” from work, the activities appeared to deplete employee resources above and
+beyond work demands. In other words, the cognitive activities may have used the same personal resources em-
+ployees draw on to do their work. A secretary, for instance, may use the same attentional resources to engage in cog-
+nitive micro-break activities (e.g., reading) as she or he would use in her or his job task such as proofreading
+important documents. In fact, all behaviors requiring effort may use the same personal resources (Baumeister,
+Bratslavsky, Muraven, & Tice, 1998). As such, mere mental distraction may have failed to help our study partici-
+pants recover. Additionally, our respondents may have considered cognitive activities, such as reading news articles
+or online shopping, as part of their daily routine or duties rather than as pleasurable activities. Relatedly, a study on
+outside-work recovery suggested that pursuing “pleasurable” off-job activities ensures recovery outcomes (van
+Hooff, Geurts, Beckers, & Kompier, 2011). Alternatively, role transition theory (Ashforth, Kreiner, & Fugate,
+2000) and research on ﬂow experiences (Nakamura & Csikszentmihalyi, 2002) might jointly suggest that once in-
+dividuals are so immersed into cognitive micro-break activities, they may encounter dif ﬁculty transiting from their
+nonwork to work roles, which might have aggravated their stress experience.
+Strengths, limitations, and future research
+Both strengths and limitations of this study should be recognized for future research directions. By investigating
+micro-break activities, we shed light on the unique context of recovery in the workplace and extend prior recov-
+ery literature that has mainly examined recovery settings outside work. Nevertheless, as this is the ﬁrst study to
+test micro-break activities as a stress buffer, we focused only on the most typical stressor –strain link: work
+demands and negative affect. Although negative affect is a common strain outcome of heavy work demands (Ilies
+et al., 2010), this may not be enough to tap into other strain symptoms employees experience. For example,
+MICRO-BREAK ACTIVITIES 39
+Copyright © 2016 John Wiley & Sons, Ltd. J. Organiz. Behav. 38,2 8–44 (2017)
+DOI: 10.1002/job
+ 10991379, 2017, 1, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/job.2109 by Columbia University Libraries, Wiley Online Library on [22/04/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+employees may have back or eye strain after working continuously in front of a computer screen, so micro-breaks
+to stretch and walk around the of ﬁce may be helpful between task episodes. Therefore, future studies should
+consider other strain indicators, such as physical symptoms (e.g., Spector & Jex, 1998) and blood pressure
+(e.g., Shockley & Allen, 2013). Relatedly, future research may fruitfully extend this study by examining whether
+momentary recovery via micro-break activities can also facilitate important work-related outcomes, such as work
+engagement and job performance behaviors (cf. Binnewies, Sonnentag, & Mojza, 2009). Investigating job
+performance-related outcomes may also revise the thinking of supervisors and managers who disdain micro-break
+activities as counterproductive.
+Given that previous studies examined only a couple of recovery-providing activities at work (i.e., relaxation and
+socialization), our study examined more inclusive categories of activities that were expanded and re ﬁned from prior
+studies (Fritz et al., 2011; Trougakos et al., 2008; Trougakos et al., 2014). However, we did not connect these ac-
+tivities with speci ﬁc types of resources by directly measuring possible resource gains. Hunter and Wu (2015) have
+recently attempted to measure resource levels in relation to work breaks, but their resource measure did not tease
+apart different types of resources either. Thus, combining our ﬁndings and those of Hunter and Wu, future studies
+may consider linking micro-break activities to speci ﬁc resource gains to investigate other important work outcomes.
+In addition, we would like to point to a wide range of within-person correlations among the four types of micro-
+break activities ( rs= /C0.01 to.52 in Table 2), which suggests that some activities concurrently occurred more or less
+than others. Future research with event-contingent recording method can better assess and explore these co-
+occurring patterns and their context, frequency, and durations in more details. This method requires participants
+to report every time an event meeting a preestablished de ﬁnition has occurred, whereas our study used interval-
+contingent recording (Wheeler & Reis, 1991).
+Our ecologically valid design of surveying participants daily for 10 consecutive workdays properly assessed the
+roles of micro-break activities for an extended period. Furthermore, we separated measurement occasions of the pre-
+dictor (work demands in T1) and criterion variable (negative affective states in T2). Hence, we provided stronger
+evidence that relaxation, socialization, and caffeine-intake operate as a stress buffer against work demands, as well
+as that the stress-buffering effects remained robust even after accounting for the temporal effects of previous day ’s
+negative affect. However, we cannot make ﬁrm causal inferences because we had no experimental manipulation of
+work demands and micro-break activities. According to Cook and Campbell (1979), quasi-experiment designs can
+provide a stronger internal validity than survey designs because of random assignments across intervention and con-
+trol groups. Thus, future studies may use quasi-experimental designs to allow manipulation of micro-break activity
+levels and types. For instance, personal devices (e.g., computers and smartphone) may signal varying or ﬁxed time
+for speci ﬁc micro-break activities (e.g., relaxation activity for 5 minutes) in an experimental group while a control
+group receives no prompt for micro-breaks.
+In this study, contrary to the hypothesis, cognitive micro-break activities worsened the stressor –strain link. Mo-
+mentary recovery requires either ceasing a resource-depleting task or engaging in an enjoyable activity (Trougakos
+& Hideg, 2009). Also, individual difference factors (e.g., need for cognition) might cause certain cognitive micro-
+break activities to energize and please some employees but not others. For example, some may enjoy reading during
+breaks but others may not. In that sense, future research may want to examine cognitive activities in more detail by
+differentiating entertainment purposes versus personal duties and chores, or may directly measure whether individ-
+uals ﬁnd chosen cognitive activities satisfying or pleasurable (cf. Cho, 2014). Then, we may be better able to gain
+more insights as to the exact mechanisms through which each category of micro-break activities lead to momentary
+recovery.
+Although our participants represented a variety of jobs, we recruited only white-collar workers in Korea, which
+may limit the generalizability of our ﬁndings to other working populations in different cultures and job contexts.
+For example, ofﬁce workers may be more able to choose freely when and where to take micro-breaks given that they
+enjoy higher job autonomy over work schedules and tasks compared with blue-collar or service workers. However,
+abilities to take micro-breaks may be very limited for those working in highly structured schedules and settings with
+low job autonomy, such as production- or service-line workers and sales/retail workers. Also, the concept of micro-
+40 S. KIM ET AL.
+Copyright © 2016 John Wiley & Sons, Ltd. J. Organiz. Behav. 38,2 8–44 (2017)
+DOI: 10.1002/job
+ 10991379, 2017, 1, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/job.2109 by Columbia University Libraries, Wiley Online Library on [22/04/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+break activities may not be even applicable to other job contexts, such as ﬁreﬁghters during crisis situations. So far,
+researchers have examined work break activities only among cheerleading instructors, administrative employees in
+universities, and IT employees (Fritz et al., 2011; Hunter & Wu, 2015; Trougakos et al., 2008; Trougakos et al.,
+2014). Accordingly, we call for more future research to examine if previous ﬁndings including ours can be replicated
+across and within various occupational and job contexts in order to build sophisticated contextual knowledge of
+micro-breaks and other forms of breaks at work.
+Last, the relative importance of speci ﬁc types and timing of micro-breaks may vary across different contexts. For
+example, physical laborers such as construction workers may need more physical resources, so micro-breaks for nu-
+trition intake and physical relaxation may be more important to their recovery (Kumar, Lechelt, Narayan, &
+Chouinard, 2000; Linda, Roland, & Mats, 2001). In addition, Hunter and Wu (2015) have suggested that short
+breaks taken earlier in the workday seem to be more bene ﬁcial for post-break resource levels compared with breaks
+later in the workday, whereas our ﬁndings showed that frequent micro-breaks in the afternoon compensate for the
+adverse effects of work demands on end-of-work strain. In that sense, future research should examine more in detail
+to what extent and in what circumstances the timing and types of micro-break activities matter.
+Practical Implications
+Our ﬁndings have practical implications for organizational and managerial practices. First, micro-break activities oc-
+cur during working hours, so some managers may consider them counterproductive (cf. Sackett, 2002; Sackett &
+DeVore, 2001); this perspective was, however, disproved by our ﬁndings on the bene ﬁcial effects of relaxation
+and social micro-break activities at work. Thus, we strongly recommend that organizations should change the neg-
+ative view (if exists) by educating their managers/supervisors about the restorative bene ﬁts of micro-break activities
+(i.e., relaxation and social activities) so that they allow and encourage employees to take short breaks as needed dur-
+ing their work hours. In addition to the training approach, organizations should consider to provide micro-break op-
+portunities as part of their corporate wellness policies or programs. For example, organizations may provide well-
+furnished break rooms where employees can enjoy better relaxation (e.g., Krajewski, Wieland, & Sauerland,
+2010). Another possible intervention is job (re)design approach to increase employees ’ autonomy over engaging
+in micro-break activities that can satisfy individualized recovery needs given that autonomy plays a key role in de-
+termining positive effects of respite activities at work (Trougakos et al., 2014).
+On the other hand, organizations and employees should acknowledge a caveat that work breaks could uninten-
+tionally interrupt one ’s work (cf. Jett & George, 2003). For example, employees might end up experiencing more
+stress if their coworker drags up a conversation too long and creates a backlog for the employees ’ work. In addition,
+our ﬁnding on the short-term bene ﬁts of caffeine consumption suggests that organizations may consider stocking
+ofﬁce pantries with readily available caffeinated beverages for their employees ’ refreshment. Organizations should,
+however, caution employees that excessive caffeine intake in the late afternoon may disrupt sleep, another important
+recovery mechanism (Smith, 2002). Last, organizations may advise employees to limit the time they spend on cog-
+nitive micro-break activities as our ﬁndings suggest that cognitive micro-break activities may further drain em-
+ployees especially under the condition of high work demands.
+Conclusion
+It is quite surprising that very little research has examined employees ’ micro-break activities when in fact many of
+them need to take short respites to remain less strained in a given workday. In this study, we enhance scholarly un-
+derstandings of micro-break activities that of ﬁce workers can commonly pursue to recover from daily work demands
+and show how speci ﬁc activities aid employees ’ momentary recovery (i.e., relaxation, socialization, and caffeine
+MICRO-BREAK ACTIVITIES 41
+Copyright © 2016 John Wiley & Sons, Ltd. J. Organiz. Behav. 38,2 8–44 (2017)
+DOI: 10.1002/job
+ 10991379, 2017, 1, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/job.2109 by Columbia University Libraries, Wiley Online Library on [22/04/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+intake). Some of the break activities may be frowned upon in some organizations, but our ﬁndings disprove the neg-
+ative view of taking respite activities at work. Considering that there could be more idiosyncratic activities for
+micro-breaks depending on individuals ’ preferences, interests, and strategies, we hope that the discussion of our
+ﬁndings facilitates more future research on employees ’ short-term recovery and their important outcomes.
+Author biographies
+Sooyeol Kim is a doctoral student in the School of Labor and Employment Relations at the University of Illinois at
+Urbana-Champaign. He received his MA from George Mason University. His research interests include occupa-
+tional stress and well-being, recovery process, and workplace discrimination and diversity issues.
+Y oungAh Parkis an Assistant Professor in the School of Labor and Employment Relations at the University of Il-
+linois at Urbana-Champaign. Her primary research interests include work stress and well-being, with an emphasis on
+work–nonwork life and mechanisms of recovery in the work and nonwork domain.
+Qikun Niu is a doctoral student in the Department of Psychology at George Mason University. His research inter-
+ests include occupational health psychology, team cohesion, survey methodology, and computation modeling.
+References
+Aarts, H., & Dijksterhuis, A. (2000). Habits as knowledge structures: Automaticity in goal-directed behavior. Journal of Person-
+ality and Social Psychology , 78,5 3–63. doi:10.1037/0022-3514.78.1.53.
+Ashforth, B. E., Kreiner, G. E., & Fugate, M. (2000). All in a day ’s work: Boundaries and micro role transition. Academy of Man-
+agement Review , 25, 472–491. doi:10.5465/AMR.2000.3363315.
+Bakker, A., Demerouti, E., & Schaufeli, W. (2003). Dual processes at work in a call centre: An application of the job demands –
+resources model. European Journal of Work and Organizational Psychology , 12, 393–417. doi:10.1080/13594320344000165.
+Baumeister, R. F., Bratslavsky, E., Muraven, M., & Tice, D. M. (1998). Ego depletion: Is the active self a limited resource? Jour-
+nal of Personality and Social Psychology , 74, 1252 –1265. doi:10.1037/0022-3514.74.5.1252.
+Binnewies, C., Sonnentag, S., & Mojza, E. J. (2009). Daily performance at work: Feeling recovered in the morning as a predictor
+of day-level job performance. Journal of Organizational Behavior , 30,6 7–93. doi:10.1002/job.541.
+Brislin, R. (1970). Back-translation for cross-cultural research. Journal of Cross-Cultural Psychology , 1, 186–216. doi:10.1177/
+135910457000100301.
+Cho, E. (2014). It pays to be sel ﬁsh: Off-job activities related to partners ’ well-being through daily recovery. In Y. Park (Ed.)
+(Chair), Current research development in dual-earner couples ’ stress and well-being . New York, NY: Symposium presented
+at the 2 nd biannual meeting of the Work –Family Researchers Network.
+Cook, T. D., Campbell, D. T., & Day, A. (1979). Quasi-experimentation: Design & analysis issues for ﬁeld settings (Vol. 351).
+Boston: Houghton Mif ﬂin.
+Dababneh, A. J., Swanson, N., & Shell, R. L. (2001). Impact of added rest breaks on the productivity and well-being of workers.
+Ergonomics, 44, 164–174. doi:10.1080/00140130121538.
+Demerouti, E., Bakker, A. B., Geurts, S. A. E., & Taris, T. W. (2009). Daily recovery from work-related effort during nonwork
+time. In S. Sonnentag, P. L. Perrewé, & D. C. Ganster (Eds.), Current perspectives on job stress recovery: Research in occu-
+pational stress and well-being (pp. 85–123). Bingley, UK: JAI Press. doi:10.1108/S1479-3555(2009)0000007006
+Fredrickson, B. L., Cohn, M. A., Coffey, K. A., Pek, J., & Finkel, S. M. (2008). Open hearts build lives: Positive emotions, in-
+duced through loving–kindness meditation, build consequential personal resources. Journal of Personality and Social Psychol-
+ogy, 95, 1045 –1062. doi:10.1037/a0013262.
+Fritz, C., Lam, C. F., & Spreitzer, G. M. (2011). It ’s the little things that matter: An examination of knowledge workers ’ energy
+management. Academy of Management Perspectives , 25,2 8–39.
+Gailliot, M. T., Baumeister, R. F., DeWall, C. N., Maner, J. K., Plant, E. A., Tice, D. M., et al. (2007). Self-control relies on glu-
+cose as a limited energy source: Willpower is more than a metaphor. Journal of Personality and Social Psychology , 92, 325–
+336. doi:10.1037/00223514.92.2.325.
+Gailliot, M. T., Peruche, M. B., Plant, A. E., & Baumeister, R. F. (2009). Stereotypes and prejudice in the blood: Sucrose drinks
+reduce prejudice and stereotyping. Journal of Experimental Social Psychology , 45, 288–290. doi:10.1016/j.jesp.2008.09.003.
+42 S. KIM ET AL.
+Copyright © 2016 John Wiley & Sons, Ltd. J. Organiz. Behav. 38,2 8–44 (2017)
+DOI: 10.1002/job
+ 10991379, 2017, 1, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/job.2109 by Columbia University Libraries, Wiley Online Library on [22/04/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+Game, A. M. (2007). Workplace boredom coping: Health, safety, and HR implications. Personnel Review, 36, 701 –721.
+Henning, R. A., Jacques, P., Kissel, G. V., Sullivan, A. B., & Alteras-Webb, S. M. (1997). Frequent short rest breaks from com-
+puter work: Effects on productivity and well-being at two ﬁeld sites. Ergonomics, 40,7 8–91. doi:10.1080/001401397188396.
+Hobfoll, S. E. (1989). Conservation of resources: A new attempt at conceptualizing stress. American Psychologist, 44, 513–524.
+doi:10.1037/0003-066X.44.3.513.
+Hunter, E. M., & Wu, C. (2015). Give me a better break: Choosing workday break activities to maximize resource recovery. Jour-
+nal of Applied Psychology Advance online publication. doi:10.1037/apl0000045.
+Ilies, R., Dimotakis, N., & De Pater, I. E. (2010). Psychological and physiological reactions to high workloads: Implications for
+well-being. Personnel Psychology , 63, 407–436. doi:10.1111/j.1744-6570.2010.01175.x.
+Ilies, R., Schwind, K. M., & Heller, D. (2007). Employee well-being: A multilevel model linking work and nonwork domains.
+European Journal of Work and Organizational Psychology , 16, 326 –341. doi:10.1080/13594320701363712.
+Ilies, R., Schwind, K. M., Wagner, D. T., Johnson, M. D., DeRue, D. S., & Ilgen, D. R. (2007). When can employees have a
+family life? The effects of daily workload and affect on work –family conﬂict and social behaviors at home. Journal of Applied
+Psychology, 92, 1368–1379. doi:10.1037/0021-9010.92.5.1368.
+Jett, Q. R., & George, J. M. (2003). Work interrupted: A closer look at the role of interruptions in organizational life. Academy of
+Management Review, 28, 494 –507. doi:10.5465/AMR.2003.10196791.
+Jin, P. (1992). Ef ﬁcacy of tai chi, brisk walking, meditation, and reading in reducing mental and emotional stress. Journal of Psy-
+chosomatic Research, 36, 361–370. doi:10.1016/0022-3999(92)90072-A.
+Krajewski, J., Wieland, R., & Sauerland, M. (2010). Regulating strain states by using the recovery potential of lunch breaks.
+Journal of Occupational Health Psychology , 15, 131 –139. doi:10.1037/a0018830.
+Lazarus, R., & Folkman, S. (1984). Stress, appraisal, and coping . New York: Springer.
+Linda, R., Roland, O., & Mats, E. (2001). Endurance, pain and resumption in fully ﬂexed postures. Applied Ergonomics, 32, 501–
+508. doi:10.1016/S0003-6870(01)00016-3.
+Kumar, S., Lechelt, E. C., Narayan, Y., & Chouinard, K. (2000). Metabolic cost and subjective assessment of palletizing and sub-
+sequent recovery. Ergonomics, 43, 677–690. doi:10.1080/001401300404661.
+Meijman, T. F., & Mulder, G. (1998). Psychological aspects of workload. In: P. J. D. Drenth, H. Thierry & C. J. de Wolff (Eds.),
+Handbook of work and organizational psychology: Work psychology (pp. 5–33). Hove, England: Psychology Press.
+Muraven, M., & Baumeister, R. F. (2000). Self-regulation and depletion of limited resources: Does self-control resemble a mus-
+cle? Psychological Bulletin , 126, 247–259. doi:10.1037/0033-2909.126.2.247.
+Muthén, L. K., & Muthén, B. O. (2007). MPLUS user’s guide (5th ed.,, ). Los Angeles, CA: Muthén & Muthén.
+Nakamura, J., & Csikszentmihalyi, M. (2002). The concept of ﬂow. In C. R. Snyder & S. J. Lopez (Eds.), Handbook of positive
+psychology (pp. 89–105). New York: Oxford University Press.
+Preacher, K. J., Curran, P. J., & Bauer, D. J. (2006). Computational tools for probing interactions in multiple linear regression,
+multilevel modeling, and latent curve analysis. Journal of Educational and Behavioral Statistics , 31, 437 –448. doi:10.3102/
+10769986031004437.
+Sackett, P. R. (2002). The structure of counterproductive work behaviors: Dimensionality and relationships with facets of job per-
+formance. International Journal of Selection and Assessment , 10,5 –11. doi:10.1111/1468-2389.00189.
+Sackett, P. R., & DeVore, C. J. (2001). Counterproductive behaviors at work. In N. Anderson, D. Ones, H. Sinangil,
+& C. Viswesvaran (Eds.), Handbook of industrial, work, and organizational psychology (pp. 145 –164). London:
+Sage.
+Shockley, K. M., & Allen, T. D. (2013). Episodic work –family conﬂict, cardiovascular indicators, and social support: An expe-
+rience sampling approach. Journal of Occupational Health Psychology , 18, 262–275. doi:10.1037/a0033137.
+Smith, A. (2002). Effects of caffeine on human behavior. Food and Chemical Toxicology , 40, 1243 –1255. doi:10.1016/S0278-
+6915(02)00096-0.
+Snijders, T. A. B., & Bosker, R. J. (1999). Multilevel analysis: An introduction to basic and advanced multilevel modeling . Thou-
+sand Oaks, CA: Sage.
+Sonnentag, S. (2001). Work, recovery activities, and individual well-being: A diary study. Journal of Occupational Health Psy-
+chology, 6, 196–210. doi:10.1037/1076-8998.6.3.196.
+Sonnentag, S., Arbeus, H., Mahn, C., & Fritz, C. (2014). Exhaustion and lack of psychological detachment from work during off-
+job time: Moderator effects of time pressure and leisure experiences. Journal of Occupational Health Psychology , 19, 206 –
+216. doi:10.1037/a0035760.
+Sonnentag, S., & Bayer, U. V. (2005). Switching off mentally: Predictors and consequences of psychological detachment from
+work during off-job time. Journal of Occupational Health Psychology , 10, 393–414. doi:10.1037/1076-8998.10.4.393.
+Sonnentag, S., Binnewies, C., & Mojza, E. J. (2010). Staying well and engaged when demands are high: The role of psycholog-
+ical detachment. Journal of Applied Psychology , 95, 965–976. doi:10.1037/a0020032.
+Sonnentag, S., & Fritz, C. (2015). Recovery from job stress: The stressor-detachment model as an integrative framework. Journal
+of Organizational Behavior , 36, S72–S103. doi:10.1002/job.1924.
+MICRO-BREAK ACTIVITIES 43
+Copyright © 2016 John Wiley & Sons, Ltd. J. Organiz. Behav. 38,2 8–44 (2017)
+DOI: 10.1002/job
+ 10991379, 2017, 1, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/job.2109 by Columbia University Libraries, Wiley Online Library on [22/04/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+Sonnentag, S., & Zijlstra, F. R. H. (2006). Job characteristics and off-job activities as predictors of need for recovery, well-being,
+and fatigue. Journal of Applied Psychology , 91, 330–350. doi:10.1037/0021-9010.91.2.330.
+Spector, P. E., & Jex, S. M. (1998). Development of four self-report measures of job stressors and strain: Interpersonal con ﬂict at
+work scale, organizational constraints scale, quantitative workload Inventory, and physical symptoms inventory. Journal of
+Occupational Health Psychology , 3, 356–367. doi:10.1037/1076-8998.3.4.356.
+ten Brummelhuis, L. L., & Bakker, A. B. (2012). Staying engaged during the week: The effect of off-job activities on next day
+work engagement. Journal of Occupational Health Psychology , 17, 445–455. doi:10.1037/a0029213.
+Totterdell, P., Wood, S., & Wall, T. (2006). An intra-individual test of the demands-control model: A weekly diary study of psy-
+chological strain in portfolio workers. Journal of Occupational and Organizational Psychology , 79,6 3 –84. doi:10.1348/
+096317905X52616.
+Trougakos, J. P., Beal, D. J., Green, S. G., & Weiss, H. M. (2008). Making the break count: An episodic examination of recovery
+activities, emotional experiences, and positive affective displays. Academy of Management Journal, 51, 131–146. doi:10.5465/
+AMJ.2008.30764063.
+Trougakos, J. P., & Hideg, I. (2009). Momentary work recovery: The role of within-day work breaks. Current Perspectives on
+Job-Stress Recovery,3 7–84. doi:10.1108/S1479-3555(2009)0000007005.
+Trougakos, J. P., Hideg, I., Cheng, B., & Beal, D. (2014). Lunch breaks unpacked: The role of autonomy as a moderator of re-
+covery during lunch. Academy of Management Journal , 57, 405 –421. doi:10.5465/amj.2011.1072.
+van Hooff, M., Geurts, S., Beckers, D., & Kompier, M. (2011). Daily recovery from work: The role of activities, effort and plea-
+sure. Work & Stress, 25,5 5–74. doi:10.1080/02678373.2011.570941.
+Van Katwyk, P. T., Fox, S., Spector, P. E., & Kelloway, E. K. (2000). Using the job-related affective well-being scale (JAWS) to
+investigate affective responses to work stressors. Journal of Occupational Health Psychology , 5, 219–230. doi:10.1037/1076-
+8998.5.2.219.
+Verplanken, B. (2006). Beyond frequency: Habits as mental construct. British Journal of Social Psychology , 45, 639 –656.
+doi:10.1348/014466605X49122.
+Welsh, D., Eillis, A. P. J., Christian, M. S., & Mai, K. M. (2014). Building a self-regulatory model of sleep deprivation and de-
+ception: The role of caffeine and social in ﬂuence. Journal of Applied Psychology , 99, 1268 –1277. doi:10.1037/a0036202.
+Wheeler, L., & Reis, H. T. (1991). Self-recording of everyday life events: Origins, types, and uses. Journal of Personality , 59,
+339–354. doi:10.1111/j.1467-6494.1991.tb00252.
+44 S. KIM ET AL.
+Copyright © 2016 John Wiley & Sons, Ltd. J. Organiz. Behav. 38,2 8–44 (2017)
+DOI: 10.1002/job
+ 10991379, 2017, 1, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/job.2109 by Columbia University Libraries, Wiley Online Library on [22/04/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License

@@ -1,0 +1,870 @@
+Rest is best: The role of rest and task interruptions on vigilance
+William S. Helton ⇑, Paul N. Russell
+University of Canterbury, New Zealand
+article info
+Article history:
+Received 19 June 2013
+Revised 1 October 2014
+Accepted 2 October 2014
+Available online 6 November 2014
+Keywords:
+Attention
+Spatial working memory
+Sustained attention
+Verbal working memory
+Vigilance
+Working memory
+abstract
+We examined the impact task interruptions have on visuospatial vigilance in two experi-
+ments. In the ﬁrst experiment participants were randomly assigned to one of three inter-
+ruptions: participants were given a complete rest (rest), participants completed an
+alphanumeric vigilance task (letter), or participants performed the primary vigilance task
+(continuous). In the second experiment participants were randomly assigned to one of
+the conditions from the ﬁrst experiment or to two further conditions, in which participants
+(spatial memory) performed a spatial match to sample task, or participants (verbal mem-
+ory) performed a letter match to sample task. Vigilance performance post-interruption was
+best for rest, worst for continuous, and varied for the other interruption tasks. Overall, the
+results suggest the vigilance decrement is due to the repeated use of particular executive
+resources, but there may, in addition be domain speciﬁc interference when the primary
+task and activities during a break make use of the same resources.
+/C2112014 Elsevier B.V. All rights reserved.
+1. Introduction
+People and other animals often have to process stimuli
+over time while attempting to detect predetermined sig-
+nals. Psychologists refer to this process as vigilance, sus-
+tained attention or vigilant attention ( Langner and
+Eickhoff, 2012). People are, however, often unable to main-
+tain their level of signal detection performance over time.
+This performance decline is labelled the vigilance decre-
+ment and is assessed by an increase in response time, a
+decrease in signal detections or both over time. There has
+been on-going debate amongst psychologists regarding
+the cause of the vigilance decrement since the original
+ﬁnding of the phenomena by Mackworth (1948) . Essen-
+tially the debate is over whether the decrement is directly
+due to the task’s monotony or under-load, which induces a
+state of cognitive task disengagement, or instead due to the
+task’s requirement for continual processing which results
+in fatigue and cognitive resource depletion ( Hancock and
+Warm, 1989). The later, resource depletion theory, is argu-
+ably the predominate view held by the majority of active
+vigilance researchers, but the alternative under-load the-
+ory continues to have adherents who periodically develop
+slightly different variants of the under lying theory ( Ariga
+and Lieras, 2011 ).
+Indeed, resource theory applied to sustained attention or
+vigilance tasks is often criticized ( Navon, 1984 ). Much of
+this criticism may actually result from resource theorists
+not being clear about the information processing resources
+utilized during vigilance tasks or providing strict enough
+tests of resource theory. Recently, for example, resource
+theories of vigilance have been fused with ego depletion
+ﬁndings discovered by social psychologists by critics of
+resource theory ( Kurzban, Duckworth, Kable, and Myers,
+2013) and researchers hoping to ﬁnd some sort of compro-
+mise between the prevailing under-load (boredom or
+monotony theory) and over-load (resource theory) models
+of vigilance (Langner and Eickhoff, 2012). The decline in vig-
+ilance performance over time, or the vigilance decrement,
+http://dx.doi.org/10.1016/j.cognition.2014.10.001
+0010-0277//C2112014 Elsevier B.V. All rights reserved.
+⇑ Corresponding author at: Department of Psychology, University of
+Canterbury, Private Bag 4800, Christchurch, New Zealand. Tel.: +64 3 364
+2998; fax: +64 3 3642181.
+E-mail address: Deak.Helton@canterbury.ac.nz (W.S. Helton).
+Cognition 134 (2015) 165–173
+Contents lists available at ScienceDirect
+Cognition
+journal homepage: www.else vier.com/locate/COGNIT
+
+is according to the resource theory perspective due to
+reductions in speciﬁc executive processing resources
+(Davies and Parasuraman, 1982; Helton and Russell, 2012;
+Helton and Warm, 2008; Warm, Parasuraman, and
+Matthews, 2008). The decline is not due to a general deple-
+tion of some non-speciﬁed ego power or will power
+required to sustain effort on an otherwise monotonous task.
+Although willpower depletion may or may not occur; it is
+not the explanation for the vigilance decrement purported
+by resource theorists. Resource theorists, moreover, posit
+a strong relationship between sustained attention and
+working memory processes. Vigilance tasks placing greater
+memory demands on participants are more likely to result
+in declining performance (Parasuraman, 1979). Many theo-
+ries of working memory similarly indicate an attention
+component in working memory processes ( Chen and
+Cowan, 2009; Cowan, 1995; Kane and Engle, 2002 ).
+Researchers have noted a coupling between vigilance
+performance and cerebral blood ﬂow (CBF) in the anterior
+cingulate cortex (ACC) and prefrontal cortex ( Fan,
+McCandliss, Fossella, Flombaum, and Posner, 2005;
+Lawrence, Ross, Hoffman, Garavan, and Stein, 2003; Lim
+et al., 2010 ). The vigilance decrement is matched by
+declines in CBF with time-on-task ( Hitchcock et al., 2003;
+Shaw et al., 2009 ). Brain imaging studies of working mem-
+ory also note activation in the prefrontal cortex and ACC
+(D’Esposito et al., 1995; Gevins, Smith, McEvoy, and Yu,
+1997; Smith and Jonides, 1995 ). Overlap in neural process-
+ing resources between working memory and sustained
+attention is plausible.
+Wickens (1976, 2008) advocated a multiple resource
+theory (MRT) account of task performance with different
+pools of task speciﬁc mental resources. Caggiano and
+Parasuraman (2004) investigated MRT by pairing a visuo-
+spatial or a verbal working memory task with a visuospa-
+tial vigilance task. There was a signiﬁcant vigilance
+decrement when the vigilance task was paired with a vis-
+uospatial working memory task, but not when paired with
+a verbal working memory task suggesting domain speciﬁc
+sharing of resources between working memory tasks and
+vigilance. Helton and Russell (2011, 2013) explored this
+topic by examining the impact of concurrent verbal and
+visuospatial working memory demands on alphanumeric
+(verbal) and visuospatial vigilance. In their studies, the vig-
+ilance decrement was exacerbated by concurrent working
+memory load, regardless of memory load domain, thus
+indicative of domain general effects. Like Caggiano and
+Parasuraman, they did, however, ﬁnd additional domain
+speciﬁc interference between the pairing of a visuospatial
+vigilance task and a secondary spatial memory task, even
+when the memory load was not concurrent ( Helton and
+Russell, 2013 ).
+The interrelationship between working memory and
+sustained attention processes does provide the opportu-
+nity to test the resource theory account of the vigilance
+decrement. From the resource theory perspective, vigilance
+performance recovers when the speciﬁc information pro-
+cessing resources that are depleted are allowed to recover.
+Rest breaks have been found to improve vigilance perfor-
+mance ( Bergum and Lehr, 1962; Ross, Russell, and
+Helton, 2014 ), but not always. Sometimes the rest break
+does not enable full rest because the participant is una-
+ware of how long or when the break will end (see Lim,
+Catherine-Quevenco, and Kwok, 2013 ). Essentially, with-
+out informing the participant, the break may itself become
+a vigilance task (essentially a long inter-stimulus interval).
+A real rest, with information regarding task resumption,
+should result in performance recovery.
+In addition, resource theory implies that the ability of
+an interruption task to afford performance recovery is con-
+tingent on how much the interrupting task actually over-
+laps with the speciﬁc processing resources of the primary
+vigilance task. In the present study, we conducted two
+experiments where we compared visuospatial vigilance
+performance after different interruption conditions. The
+primary focus of the experiments was to compare the
+impact of rest breaks and continuous task performance
+(no-interruption) with other interruptions varying in
+resource demands. If resource theory is correct, perfor-
+mance following the interruption should be best for rest,
+worst for continuous, and differentiated for the other inter-
+ruption groups.
+2. Experiment 1
+In experiment 1, participants performed a demanding
+visuospatial vigilance task which has been found to pro-
+duce a vigilance decrement in short durations, less than
+5 min ( Helton and Russell, 2013 ). Resource theorists have
+suggested that long durations are not necessary to illicit
+the vigilance decrement. If the task demand is intense
+enough, the vigilance decrement can occur extremely rap-
+idly. Many proponents of current under-load theories also
+suggest sustained attention can be assessed in short dura-
+tions ( Robertson, Manly, Andrade, Baddeley, and Yiend,
+1997). During the visuospatial vigilance task participants
+experienced one of three interruption conditions: partici-
+pants were given a complete rest with timing information,
+participants performed the primary visuospatial vigilance
+task continuously, or participants completed an alphanu-
+meric vigilance task also known to produce a decrement
+in short durations ( Temple et al., 2000 ). All participants
+then resumed the visuospatial vigilance task. Our primary
+goal was to see whether a task-switch to another task
+requiring sustained attention would enable some recovery.
+If resource theory is correct, performance following the
+interruption should be best for rest, worst for continuous
+and in-between rest and continuous for a task placing sim-
+ilar, but not exactly the same processing demands on the
+participants as the primary vigilance task.
+3. Methods
+3.1. Participants
+Two hundred and sixty-six (183 female) students rang-
+ing in age between 17 and 60 years old ( M = 19.9 years;
+SD = 4.9) served as participants. The study was carried
+out along principles laid down in the Helsinki Declaration
+and was approved by the University Human Ethics
+Committee.
+166 W.S. Helton, P.N. Russell / Cognition 134 (2015) 165–173
+
+3.2. Experimental design
+The present experiment was a 3 interruption task (rest,
+continuous, letter detection vigil) /C2 2 block (pre-interrup-
+tion vs. post-interruption) experimental design. The inter-
+ruption task was varied between-subjects and block was a
+within-subjects factor.
+3.3. Procedure
+Stimulus presentations and all stimulus and response
+timing were controlled using E-Prime 2 Professional
+(Schneider, Eschman, and Zuccolotto, 2002 ) running on
+3.40 GHz Intel i7 2600 PC computers. Stimuli were dis-
+played on 29.5 /C2 47.2 cm Phillips 225B2 LCD monitors
+with resolution 1680 /C2 1050 pixels refreshed at 60 Hz.
+Screens were positioned at eye height approximately
+50 cm from participants whose heads were not restrained.
+Participants were run in groups of up to 36 at a time with
+each participant seated at an individual cubicle worksta-
+tion within a larger computer laboratory.
+In our experiment all participants completed multiple
+blocks of spatial vigilance trials, each block lasting 52.8 s.
+These blocks were the same for everyone. Participants
+monitored the repetitive display of a small black oval
+shape (1.75 /C2 1.05 mm) displayed for 200 ms at the rate
+of one every 1200 ms on a gray background (E-Prime col-
+our gray). Participants were instructed to press the space-
+bar whenever an oval appeared at a target far location
+25 mm to the left or right of a central ﬁxation ‘‘ + ’’ (E-
+Prime silver Arial 16 font) and to make no response to neu-
+tral near ovals placed 20 mm from ﬁxation. Responses
+made within 1200 ms of the onset of an oval at a target
+location were classiﬁed as hits; responses made within
+1200 ms to ovals at neutral locations were classiﬁed as
+false alarms. Each of these blocks comprised 44 location
+detection trials of which 8 targets were presented at the
+far location and 36 neutral stimuli were presented at the
+near location. These were balanced for which side of the
+center of the screen the dots were presented and a differ-
+ent random order was used for each participant.
+Between the ﬁrst two blocks of the visuospatial vigi-
+lance task and a subsequent block of the visuospatial task
+there was an interruption during which one of three kinds
+of activity took place (see Table 1 ). Participants were ran-
+domly assigned to these three groups. One group of partic-
+ipants (Rest) was given a complete rest during the
+interruption. A message appeared on the screen for 3.7 s
+every 19.7 s informing them of the duration of rest that
+remained before they resumed the second block of the vig-
+ilance task. The total interruption was approximately
+1.76 min. The second group (letter detection) completed
+a slightly different vigilance task during the interruption.
+These participants had to press the space bar whenever
+they detected a rarely occurring ‘‘O’’ among more common
+‘‘D’’ and backwards ‘‘D’’ stimuli (see Temple et al., 2000 ).
+The total interruption was approximately 1.76 min. For
+the third group (Continuous) the interruption was identical
+to the preceding and following blocks of the vigilance task
+(they did the vigilance task for the interrupting period).
+Prior to the experimental trials all participants ﬁrst com-
+pleted instruction and practice trials for the location detec-
+tion and letter detection tasks although only the letter
+detection group actually completed any letter detection tri-
+als during the interruption period. All participants were
+then informed that they would complete location detection
+trials but that these may be interrupted by the task they had
+just practiced, interrupted by a rest, or that they would con-
+tinue the location detection task without interruption.
+4. Results
+Our primary comparison was between performance on
+the ﬁrst two pre-interruption blocks (averaging block 1
+and 2) and the post-interruption block. This ensured the
+comparisons across the conditions were made at equiva-
+lent time points during the experiment.
+4.1. Target detection sensitivity
+For the pre-interruption and post-interruption blocks
+percent hits (correct detections) and percent false alarms
+were recorded for each participant. We calculated A0, a sig-
+nal detection metric of perceptual sensitivity, from the par-
+ticipant’s hit and false alarm rates (see Macmillan and
+Creelman, 2005 ). A0 is an indicator of how well the partic-
+ipant could discriminate the target from neutral stimuli
+independently of their tendency to simply respond or not
+(their bias). The means and standard deviations of A0 are
+presented in Table 2 . We employed a 3 (interruption con-
+dition) /C2 2 (block: pre-interruption vs. post-interruption)
+mixed analysis of variance. A0 declined signiﬁcantly from
+pre-interruption ( M = .911) to post-interruption
+(M = .900), F(1, 263) = 5.49, p = .020, g2
+p ¼ :02. In addition
+there was a signiﬁcant block by condition interaction,
+F(2, 263) = 7.88, p < .001, g2
+p ¼ :06. The main effect for
+interruption group was not statistically signiﬁcant, F(2,
+263) = 2.50, p = .084, g2
+p ¼ :02. To further explore the inter-
+action, we performed a one way ANOVA for the pre-inter-
+ruption block. This established that interruption groups did
+not differ in pre-interruption sensitivity, F(2, 263) = 0.18,
+p = 0.881, g2
+p :00. We then performed separate paired t-tests
+comparing the pre-interruption and post-interruption per-
+formance for each interruption group. The results of these
+t-tests and the effect sizes (unstandardized post-pre mean
+differences) with 95% conﬁdence intervals are displayed in
+Table 2 (see Cumming, 2014). There were signiﬁcant decre-
+ments in A0 only for the Continuous, and letter detection
+conditions. The rest condition signiﬁcantly improved.
+4.2. Response time
+For the pre-interruption and post-interruption blocks
+mean correct response times (ms) were recorded for each
+participant. The means and standard deviations of
+response time are presented in Table 2 . We employed a 3
+(interruption condition) by 2 (block: pre-interruption vs.
+post-interruption) mixed analysis of variance. Response
+time signiﬁcantly increased from pre-interruption
+(M = 498 ms) to post-interruption ( M = 538 ms), F(1,
+W.S. Helton, P.N. Russell / Cognition 134 (2015) 165–173 167
+
+263) = 105.71, p < 0.001, g2
+p ¼ :29. There was a signiﬁcant
+block by condition interaction, F(2, 263) = 15.91, p < .001,
+g2
+p ¼ 11. The main effect for interruption condition was
+statistically insigniﬁcant, F(2, 263) = 2.00, p = .14,
+g2
+p ¼ :02. To further explore this interaction, we performed
+a one way ANOVA for the pre-interruption block to deter-
+mine if there were initial condition differences. There was
+no signiﬁcant difference between the groups before the
+interruption, F(2, 263) = 1.52, p = .22, g2
+p ¼ :01. We then
+performed separate paired t-tests comparing the pre-inter-
+ruption and post- interruption performance for each group.
+The results of these t-tests and effect sizes (unstandardized
+post-pre mean differences) with 95% conﬁdence intervals
+are displayed in Table 2 . There were signiﬁcant changes
+for all conditions; however, the magnitude of the differ-
+ence was smaller for the rest ( Mdifference = 18.1 ms), in
+between for letter ( Mdifference = 32.9 ms) and much higher
+in the continuous condition ( Mdifference = 70.1 ms).
+5. Discussion
+In experiment 1, a complete rest was signiﬁcantly bet-
+ter than continuous task demands or a switch to an alpha
+numeric (letter) vigilance task in regards to the vigilance
+decrement. Indeed, perceptual sensitivity ( A
+0) after the
+complete rest was signiﬁcantly elevated in comparison to
+prior to the rest. In the other two groups, A0 numerically
+declined relative to pre-interruptions levels. In regards to
+response time, the post-interruption increase in response
+time after the complete rest ( M = 18.1 ms) was reduced
+in comparison to the letter detection ( Mdifference = 32.9 ms)
+and continuous ( M = 70.1 ms) conditions. The pattern of
+these ﬁndings is in line with expectations from a resource
+theory account of the decrement.
+6. Experiment 2
+The ﬁndings from experiment 1 while supportive of the
+role rest breaks have on vigilance performance provided
+limited information regarding the impact of interruption
+tasks with differing resource demands on the vigilance
+decrement. Therefore in experiment 2 we expanded the
+number of conditions to ﬁve interruptions: participants
+were given a complete rest with timing information, par-
+ticipants performed the primary visuospatial vigilance task
+continuously, participants completed the alphanumeric
+vigilance task, participants performed a spatial match to
+sample task, or participants performed a letter match to
+sample task. If resource theory is correct, performance
+following the interruption should be best for rest, worst
+Table 1
+The experimental design for experiments 1 and 2.
+Group Practice 1 Practice 2 Pre-interrupt Interruption Post-interrupt
+Block 1 Block 2
+Experiment 1
+Rest Location detection Letter detection Location detection Location detection Time countdown Location detection
+Continuous Location detection Letter detection Location detection Location detection Location detection Location detection
+Letter detection Location detection Letter detection Location detection Location detection Letter detection Location detection
+Experiment 2
+Rest Location detection Letter detection Location detection Location detection Time countdown Location detection
+Continuous Location detection Letter detection Location detection Location detection Location detection Location detection
+Letter detection Location detection Letter detection Location detection Location detection Letter detection Location detection
+Verbal memory Location detection Verbal memory Location detection Location detection Verbal memory Location detection
+Spatial memory Location detection Spatial memory Location detection Location detection Spatial memory Location detection
+Note: In experiment 1 the blocks are .88 min whereas in experiment 2 the blocks are 1.76 min. The interruptions in both experiments were 1.76 min.
+Table 2
+Statistical results pre versus post interruption for the three conditions.
+Condition N Pre- Post- tp M difference 95% Conﬁdence interval
+Lower Upper
+A0
+Rest 90 0.915 0.931 2.08 .040 0.016 0.001 0.031
+0.093 0.072
+Letter detection 84 0.910 0.886 2.76 .007 /C0 0.024 /C0 0.042 /C0 0.007
+0.116 0.112
+Continuous 92 0.908 0.883 2.90 .005 /C0 0.025 /C0 0.042 /C0 0.008
+0.083 0.083
+Response time (ms)
+Rest 90 499.2 517.4 3.15 .002 18.1 6.7 29.6
+50.3 66.5
+Letter detection 84 504.9 537.8 4.04 .000 32.9 16.7 49.1
+71.1 74.5
+Continuous 92 489.5 559.7 10.85 .000 70.1 57.3 83.0
+55.5 63.0
+Standard deviations are in italics.
+168 W.S. Helton, P.N. Russell / Cognition 134 (2015) 165–173
+
+for continuous, and differentiated for the other interrup-
+tion groups. Since the verbal match to sample is most distal
+in processing terms, requiring neither spatial working
+memory nor the particular resources required to sustain
+attention on the vigilance task, this interruption condition
+should show the least impact on the vigilance decrement
+but not provide the recuperative beneﬁts of rest. This pat-
+tern of results would arguably not be expected from an
+alternative under-load perspective. There is no reason to
+expect a priori that a complete rest with a numerical
+countdown or a verbal match to sample task are objec-
+tively less monotonous than a spatial match to sample or
+alternative alpha-numeric signal detection task. Neverthe-
+less, the primary goal of the present work was to explore a
+resource theory account and to suggest a method which
+may help resolve the nature of the resources utilized dur-
+ing a sustained attention task. Given the nature of the
+interruption tasks, a prediction of relative order based on
+resource theory is rest is best, verbal memory is next
+(requiring neither spatial working memory nor sustained
+attention), then spatial memory or letter detection (shar-
+ing one primary demand attribute with the visuospatial
+vigilance task) and ﬁnally, continuous performance is
+worst (total resource demand overlap). If ﬁve conditions
+are numerically ordered based on their impacts on the vig-
+ilance decrement, there are 5! possible orders
+(5 * 4 * 3 * 2 * 1 = 120 possible orders). Resource theory
+predicts 2 of the possible 120 orders.
+7. Methods
+7.1. Participants
+Five hundred and twenty-one (356 female) students
+ranging in age between 17 and 50 years ( M = 19.6 years;
+SD = 4.7) served as participants. The study was carried out
+along principles laid down in the Helsinki Declaration and
+was approved by the University Human Ethics Committee.
+7.2. Experimental design
+The present experiment was a 5 interruption task (rest,
+continuous, letter detection vigil, verbal memory, spatial
+memory) /C2 2 block (pre-interruption vs. post-interruption)
+experimental design. The interruption task was varied
+between-subjects and block was a within-subjects factor.
+7.3. Procedure
+As in the case of experiment 1, stimulus presentations
+and all stimulus and response timing were controlled using
+E-Prime 2 Professional ( Schneider, Eschman, and
+Zuccolotto, 2002 ) running on 3.40 GHz Intel i7 2600 PC
+computers. Stimuli were displayed on 29.5 /C2 47.2 cm Phil-
+lips 225B2 LCD monitors with resolution 1680 /C2 1050 pix-
+els refreshed at 60 Hz. Screens were positioned at eye
+height approximately 50 cm from participants whose heads
+were not restrained. Participants were run in groups of up to
+36 at a time with each participant seated at an individual
+cubicle workstation within a larger computer laboratory.
+The primary visuospatial vigilance task was the same as
+experiment 1. In our experiment 2, however, the blocks
+were doubled in total length. Thus all participants com-
+pleted multiple blocks of trials, each block lasting
+1.76 min. Between the ﬁrst two blocks of the visuospatial
+vigilance task and a subsequent block of the visuospatial
+task there was an interruption during which one of ﬁve
+kinds of activity took place (see Table 1). Participants were
+randomly assigned to these ﬁve groups with the probabil-
+ity of assignment being p = .24 for rest, and p = .19 for the
+other conditions (rest was the focal interruption group).
+The rest, letter detection, and continuous interruptions
+were the same as experiment 1. The two additional condi-
+tion groups completed memory tasks during the interrup-
+tion. A verbal memory group (verbal memory) viewed 4
+upper case letters for 400 ms, and then 1400 ms later were
+shown a single lower case letter ( Smith, Jonides, and
+Koeppe 1996 ). The letter stimuli utilized were A, B, E, F,
+G, H, J, M, N, R, T, and Y. They were required to press the
+space bar when the lower case letter named one of the 4
+studied letters and to make no response when it did not.
+Finally a spatial memory group (spatial memory) viewed
+a pattern of three black dots for 400 ms and then
+1400 ms later a small circle appeared in the location of
+one of the dots or elsewhere on the screen ( Smith et al.,
+1996). Participants were instructed to press the spacebar
+when the circle marked the exact location of a dot and to
+make no response when it did not.
+Prior to the experimental trials all participants ﬁrst
+completed instruction and practice trials for the location
+detection task. Next the rest, continuous and letter detec-
+tion groups were instructed and given practice with the
+letter detection task (although only the letter detection
+group actually completed any letter detection trials during
+the interruption period). The two memory groups received
+instruction and practice in their respective tasks. All partic-
+ipants were then informed that they would complete loca-
+tion detection trials but that these may be interrupted by
+the task they had just practiced, interrupted by a rest, or
+that they would continue the location detection task with-
+out interruption.
+8. Results
+8.1. Target detection sensitivity
+As in experiment 1, we calculated A0, a signal detection
+metric of perceptual sensitivity, from the participant’s hit
+and false alarm rates (see Macmillan and Creelman,
+2005). The means for the ﬁve groups for each period of
+watch are displayed in Fig. 1 (error bars are standard errors
+of the mean). The ﬁrst question was whether there were
+any signiﬁcant condition differences pre-interruption. We
+therefore employed a 5 (interruption condition) by 2
+(period of watch) mixed analysis of variance for the pre-
+interruption scores. A0 declined signiﬁcantly from period
+1( M = .900) to period 2 ( M = .865), F(1, 516) = 55.27,
+p < .001, g2
+p ¼ :10. There was no signiﬁcant period by con-
+dition interaction, F(4, 516) = 2.21, p = .07, g2
+p ¼ :02, and
+there was no signiﬁcant condition main effect, F(4,
+W.S. Helton, P.N. Russell / Cognition 134 (2015) 165–173 169
+
+516) = 0.14, p = .97, g2
+p ¼ :00. While there was a signiﬁcant
+decline in perceptual sensitivity pre-interruption, there
+were no signiﬁcant condition differences pre-interruption.
+We then performed a 5 (interruption condition) by 2
+(period of watch) mixed analysis of variance for the scores
+on the periods of watch immediately prior to and post the
+interruption (periods 2 and 4). There was a signiﬁcant con-
+dition by period interaction, F(4, 516) = 11.18, p < .001,
+g2
+p ¼ :08, but neither main effect was signiﬁcant: period,
+F(1, 516) = 1.17, p = .28, g2
+p ¼ :00; interruption, F(1,
+516) = 2.04, p = .09, g2
+p ¼ :02. To follow up on the signiﬁ-
+cant interruption by period interaction and in line with
+our main theoretical intent, we then performed separate
+paired t-tests comparing the pre-interruption and post-
+interruption performance for each interruption group.
+The results of these t-tests, the effect sizes (unstandardized
+mean post-pre difference), and 95% conﬁdence intervals of
+the effects are displayed in Table 3. There was a signiﬁcant
+decrement in A0 only for the continuous condition and a
+signiﬁcant increase in A0 only for the rest condition. Also
+of consideration, however, is the relative rank order of
+the changes themselves. Given 5 conditions there are 120
+possible orders. Resource theory predicts only 2 possible
+relative orders of the 120: rest is best, then verbal memory,
+then either spatial memory or letter detection, and ﬁnally
+the continuous task. Indeed the ordered results match
+one of the a priori predicted patterns ( p = .017).
+8.2. Response time
+The mean reaction times for the ﬁve groups for each
+period of watch are displayed in Fig. 2 (error bars are stan-
+dard errors of the mean). Similar to A0 , the ﬁrst question
+was whether there were any signiﬁcant condition differ-
+ences pre-interruption. Note the degrees of freedom for
+these analyses may differ from those conducted on A0
+due to exclusion of participants who had no reaction time
+in a period due to a lack of correct detections. We
+employed a 5 (interruption condition) /C2 2 (period of
+watch) mixed analysis of variance for the pre-interruption
+means. Reaction times increased signiﬁcantly from period
+1( M = 505 ms) to period 2 ( M = 554 ms), F(1,
+513) = 350.22, p < .001, g2
+p ¼ :41. There was no signiﬁcant
+period by interruption group interaction, F(4, 513) = 0.12,
+p = .98, g2
+p ¼ :00, and there was no signiﬁcant interruption
+group main effect, F(4, 513) = 0.69, p = 0.60, g2
+p ¼ :01.
+While there was signiﬁcant increase in reaction times
+pre-interruption, there were no signiﬁcant between inter-
+ruption group differences pre-interruption.
+We then performed a 5 (interruption condition) by 2
+(period of watch) mixed analysis of variance for reaction
+times for the periods of watch immediately prior to and
+post the interruption (periods 2 and 4). There was a signif-
+icant interruption condition by period interaction, F(4,
+513) = 9.09, p < .001, g2
+p ¼ :07, a signiﬁcant main effect for
+period, F(1, 513) = 22.86, p < .001, g2
+p ¼ :04, and a signiﬁ-
+cant main effect for interruption condition, F(4,
+513) = 2.86, p = .02, g2
+p ¼ :02. To follow up on the signiﬁ-
+cant interruption condition by period interaction and in
+line with our main theoretical intent, we then performed
+separate paired t-tests comparing the pre-interruption
+and post-interruption performance for each interruption
+group. The results of these t-tests, the effect sizes (mean
+post-pre difference), and 95% conﬁdence intervals for the
+effects are displayed in Table 3 . There was a signiﬁcant
+decrease in reaction times only for the rest condition and
+Fig. 1. The mean A0 for the ﬁve conditions for the periods of watch (error bars are standard errors of the mean).
+170 W.S. Helton, P.N. Russell / Cognition 134 (2015) 165–173
+
+non-signiﬁcant change in reaction time for the Verbal con-
+dition. As in the case of A0 also of theoretical importance is
+the relative order of the changes. Given 5 conditions there
+are 120 possible orders. Resource theory predicts only 2
+possible relative orders of the 120: rest is best, then verbal
+memory, then either spatial memory or letter detection,
+and ﬁnally the continuous task. Indeed the ordered results
+match one of the a priori predicted patterns ( p = .017).
+9. Discussion
+A complete rest resulted in a signiﬁcant post break
+increase in A0 and a signiﬁcant post break decrease in reac-
+tion time. Continuous visuospatial task performance
+resulted in signiﬁcant decrease in A0 and a signiﬁcant
+increase in reaction time. In regards to the other condi-
+tions, the results were varied. The verbal match to sample
+Table 3
+Statistical results pre versus post interruption periods of watch for the ﬁve conditions.
+Condition N Pre- Post- tp M difference 95% Conﬁdence interval
+Lower Upper
+A0
+Rest 130 0.860 0.913 2.29 .024 0.053 0.034 0.072
+0.113 0.090
+Verbal memory 96 0.859 0.882 1.88 .063 0.024 /C0 0.001 0.049
+0.122 0.088
+Letter detection 95 0.867 0.871 0.37 .713 0.004 /C0 0.019 0.027
+0.123 0.127
+Spatial memory 91 0.863 0.853 0.88 .381 /C0 0.011 /C0 0.035 0.013
+0.119 0.129
+Continuous 109 0.874 0.831 3.77 .000 /C0 0.043 /C0 0.065 /C0 0.020
+0.122 0.126
+Response time (ms)
+Rest 130 557.2 545.4 5.55 .000 /C0 11.8 /C0 22.0 /C0 1.6
+76.4 64.1
+Verbal memory 96 558.300 562.010 0.42 .676 3.7 /C0 13.8 21.2
+0.101 0.098
+Spatial memory 91 544.600 562.900 2.94 .004 18.2 5.9 30.6
+0.068 0.094
+Letter detection 93 550.7 575.9 3.63 .000 25.2 11.4 38.9
+71.1 74.5
+Continuous 108 558.2 599.1 5.02 .000 40.9 24.7 57.0
+55.5 63.0
+Note: The conditions for each performance measure are rank ordered by effect size (unstandardized mean difference).
+Standard deviations are in italics.
+Fig. 2. The mean reaction times (ms) for the ﬁve interruption conditions for the periods of watch (error bars are standard errors of the mean).
+W.S. Helton, P.N. Russell / Cognition 134 (2015) 165–173 171
+
+task would be least likely to overlap with the primary vis-
+uospatial vigilance task in terms of processing resources; it
+is neither a spatial memory task nor a vigilance task. This
+task interruption did result in a nearly signiﬁcant increase
+in A0 and small insigniﬁcant change in reaction time. Per-
+haps most critical is the relative order of the effects of
+the interruption conditions on post-interruption perfor-
+mance. Based on resource theory only two possible relative
+orders can be posited a priori: rest is best, then verbal
+memory, then either spatial memory or letter detection,
+and ﬁnally the continuous task. An a priori prediction of
+2 of a possible 120 relative orders would only occur at
+p = .017, if order were truly random.
+10. Overall discussion
+There is still active debate regarding the cause of the
+vigilance decrement ( Helton and Warm, 2008 ). The domi-
+nant explanation amongst active vigilance researchers is
+based on resource theory, but this has been criticized rou-
+tinely for being circular ( Navon, 1984 ). In addition,
+resource theory is often mischaracterized; for example,
+recently it has been considered the same as generalized
+ego depletion theory ( Kurzban et al., 2013 ). Part of this
+problem may be due to resource theorists themselves not
+being clear regarding the speciﬁc nature of the information
+processing resources being depleted and failing to provide
+stronger tests of resource theory predictions. Here we have
+demonstrated that distinct and different tasks requiring
+working memory impair vigilance performance in different
+ways. Since working memory is a primary system impli-
+cated in the vigilance decrement ( Parasuraman, 1979 ),
+these tasks’ disruption of performance in comparison to a
+complete rest ﬁt with resource theory. This theoretical per-
+spective entails that completely resting the system compo-
+nents of a vigilance task is necessary for full performance
+recovery. The three interruption tasks of experiment 2, let-
+ter detection, verbal memory, and spatial memory are unli-
+kely to overlap entirely with the primary vigilance task in
+neural resource utilization. Indeed, amongst the three
+novel interruption tasks, the verbal match to sample is
+likely to overlap the least with the primary vigilance task.
+Therefore resource theory for experiment 2 would predict
+one of two relative orders: rest, verbal memory, spatial
+memory or letter detection and ﬁnally continuous. One of
+the two a priori predicted relative orders occur for both
+sensitivity and reaction time.
+An alternative perspective may be that the different
+interruption tasks not only utilize qualitatively distinct
+resources, but also may differ in the total quantity of
+resources required. The tasks may have elicited different
+levels of cognitive load. Parsing apart these possibilities
+is a goal for future research. Nevertheless, the primary
+ﬁnding, in which a complete rest is best, is supportive of
+a resource depletion explanation of the vigilance decre-
+ment. Either a qualitative difference explanation or a quan-
+titative difference explanation also matches expectations
+from a resource theory. Indeed Wickens (1976, 2008)
+himself has always been clear to point out that the multi-
+ple resource theory (MRT) account of task performance
+does not eliminate the role of overall task load. Any
+resource theory account is not just about the types of
+resources required, but also about the total amounts
+required. The vigilance decrement is probably not due to
+the requirement to simply exert wilful effort on an other-
+wise unstimulating task ( Kurzban et al., 2013 ) the deple-
+tion appears to be contingent on either objective task
+difﬁculty, the degree of speciﬁc processing overlap or
+likely, both.
+Could alternative under-load theories of the vigilance
+decrement explain the current results better than resource
+theory? Many of the alternative theories are based on con-
+cepts such as subjective boredom, task monotony, mind-
+lessness, and generalized de-arousal; these theories
+basically propose the vigilance decrement is due to task
+under-load (see Hancock, 2013 for a recent review of
+vigilance). Whether the present results cohere with these
+alternative theories or not, may depend on how these
+concepts are construed or interpreted. We, however, ﬁnd
+it difﬁcult to understand how a complete rest pause with
+a clock countdown is more mentally stimulating than per-
+forming engaging tasks that have inherently different goals
+and stimuli (such as the verbal and spatial match to sample
+tasks). Perhaps, the rest pause allowed participants to
+engage in day dreaming, which eliminated some task
+monotony. This perspective, however, does not explain
+the relative orders of the interruption effects.
+While the Letter Detection task is another vigilance task
+both the verbal match to sample and the spatial match to
+sample tasks are not vigilance tasks. Both match to sample
+memory tasks involve non-repetitive stimuli and the con-
+tinuous encoding and storage of new targets. Nevertheless,
+the spatial memory task, but not the verbal memory task,
+resulted in a signiﬁcant decrement in terms of reaction
+time and the verbal memory task resulted in a nearly sig-
+niﬁcant post-interruption increase in A0. The primary visu-
+ospatial vigilance task and the spatial match to sample task
+both make use of common spatial memory resources.
+These speciﬁc results, the relative order of the interruption
+effects, are hard to explain from a purely under-load per-
+spective. Future researchers may want to include thought
+probes or self-reports of thought states in interruption
+studies. Unfortunately, one challenge is these probes if
+embedded into the task may in of themselves trigger off-
+task thoughts. Alternatively the thought reports could be
+elicited after the total task is completed, but then would
+require retrospection which may not be veridical.
+Regardless, the present study does suggest a means of
+more closely examining alternative theories of vigilance
+by utilizing interruptions of different types during vigi-
+lance tasks. While null hypothesis signiﬁcance testing has
+received extensive criticism for encouraging weak direc-
+tionless hypotheses and impairing theoretical develop-
+ment in psychology ( Cumming, 2014; Rouder, Speckman,
+Sun, Morey, and Iverson, 2009 ), we believe the a priori rank
+ordering of effects and conﬁrmation of those orders for
+both performance metrics demonstrates resource theory’s
+relative merits. If a priori relative effect orders are pre-
+dicted for each theory and enough types of interruptions
+are utilized, then this provides a powerful test of the
+respective theories. Relative ordering of effects for inter-
+172 W.S. Helton, P.N. Russell / Cognition 134 (2015) 165–173
+
+ruptions would result in X! possible orders ( X factorial),
+where X is the number of interruption types. For example,
+if experiment 2 with ﬁve conditions were expanded to
+include another interruption condition which could be
+rank ordered, then there would be a possible 720 orders.
+This may provide a simple and useful means to examine
+the various theories of the vigilance decrement.
+References
+Ariga, A., & Lieras, A. (2011). Brief and rare mental ‘‘breaks’’ keep you
+focused: Deactivation and reactivation of task goals preempt
+vigilance decrements. Cognition, 118 , 439–443 .
+Bergum, B. O., & Lehr, D. J. (1962). Vigilance performance as a function of
+interpolated rest. Journal of Applied Psychology, 46 (6), 425–427 .
+Caggiano, D. M., & Parasuraman, R. (2004). The role of memory
+representation in the vigilance decrement. Psychological Bulletin and
+Review, 11 , 932–937 .
+Chen, Z., & Cowan, N. (2009). How verbal memory loads consume
+attention. Memory and Cognition, 37 , 829–836 .
+Cowan, N. (1995). Attention and memory: An integrated framework . New
+York: Oxford University Press .
+Cumming, G. (2014). The new statistics why and how. Psychological
+Science, 25 (1), 7–29 .
+Davies, D. R., & Parasuraman, R. (1982). The psychology of vigilance .
+London: Academic Press .
+D’Esposito, M., Detre, J. A., Alsop, D. C., Shin, R. K., Atlas, S., & Grossman, M.
+(1995). The neural basis of the central executive system of working
+memory. Nature, 378 , 279–281 .
+Fan, J., McCandliss, B. D., Fossella, J., Flombaum, J. L., & Posner, M. I. (2005).
+The activation of attention networks. NeuroImage, 26 , 71–479 .
+Gevins, A., Smith, M. E., McEvoy, L., & Yu, D. (1997). High-resolution EEG
+mapping of cortical activation related to working memory: Effects of
+task difﬁculty, type of processing, and practice. Cerebral Cortex, 7 ,
+374–385.
+Hancock, P. A. (2013). In search of vigilance: The problem of iatrogenically
+created psychological phenomena. American Psychologist, 68 , 97–109 .
+Hancock, P. A., & Warm, J. S. (1989). A dynamic model of stress and
+sustained attention. Human Factors: The Journal of the Human Factors
+and Ergonomics Society, 31 , 519–537 .
+Helton, W. S., & Russell, P. N. (2011). Working memory load and the
+vigilance decrement. Experimental Brain Research, 212 , 429–437 .
+Helton, W. S., & Russell, P. N. (2012). Brief mental breaks and content-free
+cues may not keep you focused.Experimental Brain Research, 219, 37–46.
+Helton, W. S., & Russell, P. N. (2013). Visuospatial and verbal working
+memory load: Effects on visuospatial vigilance. Experimental Brain
+Research, 224 , 429–436 .
+Helton, W. S., & Warm, J. S. (2008). Signal salience and the mindlessness
+theory of vigilance. Acta Psychologica, 129 , 18–25 .
+Hitchcock, E. M., Warm, J. S., Matthews, G., Dember, W. N., Shear, P. K.,
+Tripp, L. D., et al. (2003). Automation cueing modulates cerebral blood
+ﬂow and vigilance in a simulated air trafﬁc control task. Theoretical
+Issues in Ergonomic Science, 4 , 89–112 .
+Kane, M. J., & Engle, R. W. (2002). The role of the prefrontal cortex in
+working memory capacity, executive attention, and general ﬂuid
+intelligence: An individual differences perspective. Psychological
+Bulletin and Review, 9 , 637–671 .
+Kurzban, R., Duckworth, A., Kable, J. W., & Myers, J. (2013). An opportunity
+cost model of subjective effort and task performance. Behavioral and
+Brain Sciences, 36 , 661–679 .
+Langner, R., & Eickhoff, S. B. (2012). Sustaining attention to simple tasks: A
+meta-analytic review of the neural mechanisms of vigilant attention.
+Psychological Bulletin, 139 , 870–900 .
+Lawrence, N. S., Ross, T. J., Hoffman, R., Garavan, H., & Stein, E. A. (2003).
+Multiple neuronal networks mediate sustained attention. Journal of
+Cognitive Neuroscience, 15 , 1028–1038 .
+Lim, J., Catherine-Quevenco, F., & Kwok, K. (2013). EEG alpha activity is
+associated with individual differences in post-break improvement.
+NeuroImage, 71 , 81–89 .
+Lim, J., Wu, W., Wang, J., Detre, J. A., Dinges, D. F., & Rao, H. (2010).
+Imaging brain fatigue from sustained mental workload: An ASL
+perfusion study of the time-on-task effect. NeuroImage, 49 ,
+3426–3435.
+Mackworth, N. H. (1948). The breakdown of vigilance during prolonged
+visual search. Quarterly Journal of Experimental Psychology, 1 , 6–21.
+Macmillan, N. A., & Creelman, C. D. (2005). Detection theory: A user’s guide.
+Mahwah, NJ: Erlbaum .
+Navon, D. (1984). Resources—A theoretical soup stone? Psychological
+Review, 91 (2), 216–234 .
+Parasuraman, R. (1979). Memory load and event rate control sensitivity
+decrements in sustained attention. Science, 205 , 924–927 .
+Robertson, I. H., Manly, T., Andrade, J., Baddeley, B. T., & Yiend, J. (1997).
+Oops!: Performance correlates of everyday attentional failures in
+traumatic brain injured and normal subjects. Neuropsychologia, 35 ,
+747–758.
+Ross, H. A., Russell, P. N., & Helton, W. S. (2014). Effects of breaks and goal
+switches on the vigilance decrement. Experimental Brain Research,
+232, 1729–1737 .
+Rouder, J. N., Speckman, P. L., Sun, D., Morey, R. D., & Iverson, G. (2009).
+Bayesian t tests for accepting and rejecting the null hypothesis.
+Psychogical Bulletin and Review, 16 , 225–237 .
+Schneider, W., Eschman, A., & Zuccolotto, A. (2002). E-Prime user’s guide.
+Pittsburgh: Psychology Software Tools Inc .
+Shaw, T. H., Warm, J. S., Finomore, V., Tripp, L., Matthews, G., Weiler, E.,
+et al. (2009). Effects of sensory modality on cerebral blood ﬂow
+velocity during vigilance. Neuroscience Letters, 461 , 207–211 .
+Smith, E. E., & Jonides, J. (1995). Working memory in humans:
+neuropsychological evidence. In M. Gazzaniga (Ed.), The cognitive
+neurosciences (pp. 1009–1020). Cambridge MA: MIT Press .
+Smith, E. E., Jonides, J., & Koeppe, R. A. (1996). Dissociating verbal and
+spatial working memory using PET. Cerebral Cortex, 6 , 11–20 .
+Temple, J. G., Warm, J. S., Dember, W. N., Jones, K. S., LaGrange, C. M., &
+Matthews, G. (2000). The effects of signal salience and caffeine on
+performance, workload and stress in an abbreviated vigilance task.
+Human Factors, 42 , 183–194 .
+Warm, J. S., Parasuraman, R., & Matthews, G. (2008). Vigilance requires
+hard mental work and is stressful. Human Factors, 50 , 433–441 .
+Wickens, C. D. (1976). The effects of divided attention on information
+processing in tracking. Journal of Experimental Psychology: Human
+Perception and Performance, 2 , 1–13 .
+Wickens, C. D. (2008). Multiple resources and mental workload. Human
+Factors, 50 , 449–455 .
+W.S. Helton, P.N. Russell / Cognition 134 (2015) 165–173 173
